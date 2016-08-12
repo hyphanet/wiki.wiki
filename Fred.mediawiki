@@ -1,0 +1,3 @@
+'''Fred''' is the Freenet REference Daemon.  It is the the reference (and currently only) implementation of the [[Node protocol|Freenet Node Protocol]].  It also implements [[FCPv2|FCP]], the Freenet Client Protocol, as well as providing the [[TMCI]] and [[FProxy]] interfaces.  It can also load [[plugin]]s.
+
+{{stub}}
