@@ -24,7 +24,9 @@ There are graphical tools like [jSite](jSite "wikilink") to help you easily add 
 1.  Create a sample directory and give it a name like **mysite**, say, with a few HTML files in it, one called **index.html**.
 2.  Connect to the telnet interface by entering this at a command line: `telnet localhost 2323`
 3.  First we need to generate a cryptographic keypair. This is done randomly each time and produces two keys: one (the **private key**) for signing the files, and the other (the **public key**) for verifying the signature. Type: `MAKESSK`
-4.  This will return two strings of random-looking characters, an **Insert URI** (the private key for encrypting and signing) and a **Request URI** (for decrypting and verifying signatures). For example:
+4.  This will return two strings of random-looking characters, an **Insert URI** (the private key for encrypting and signing) and a **Request URI** (for decrypting and verifying signatures). 
+
+For example:
 
 **Insert URI:**
 
