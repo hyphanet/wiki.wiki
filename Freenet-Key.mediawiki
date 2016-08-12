@@ -1,0 +1,13 @@
+All files within Freenet are identified and requested by a '''key''', in a similar way that normal websites are identified by a domain name.
+
+The basic key types are:
+
+* [[Content Hash Key]] (CHK)
+* [[Signed Subspace Key]] (SSK)
+
+Some higher-level key types (which are built out of the basic ones) are:
+
+* [[Updateable Subspace Key]] (USK)
+* [[Keyword Signed Key]] (KSK)
+
+[[Category:Architecture]] [[Category:Storage]]
