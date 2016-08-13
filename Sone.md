@@ -1,5 +1,3 @@
-## Sone
-
 A plugin for Freenet that implements a social network (modeled after Facebook) on top of Freenet.
 
 Sone requires the [Web of Trust](Web Of Trust "wikilink") plugin to discover other users, so make sure it is loaded before running Sone. The current version of Sone (**0.9.5**) requires at least version 1468 of Freenet!
