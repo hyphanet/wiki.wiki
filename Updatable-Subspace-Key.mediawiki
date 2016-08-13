@@ -40,5 +40,3 @@ But this should be written as an SSK link instead:
   '''{{fproxy host}}/SSK@rd0SN1...ABAAE/mysite-5/'''
 
 The above described updating algorithm may change in the future.
-
-[[Category:Storage]]
