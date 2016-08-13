@@ -7,4 +7,4 @@ Some builds are set to be mandatory, which means that after a certain date, node
 
 ### Technical details
 
-* A build must go mandatory before its [[metadata]] version becomes the default - [Update Over Mandatory](UOM "wikilink") uses [[fblobs]], which uses the versioned metadata.
+* A build must go mandatory before its [[metadata]] version becomes the default - [Update Over Mandatory](Update Over Mandatory "wikilink") uses [[fblobs]], which uses the versioned metadata.
