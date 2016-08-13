@@ -14,14 +14,14 @@ To protect the anonymity of the endpoint, the hops to live are not always decrem
 
 #### Bandwidth ([source](https://www.github.com/freenet/fred-official/blob/build01410/src/freenet/node/probe/Probe.java#L557))
 
-Reports outgoing bandwidth limit in KiB/s. 
+Reports outgoing bandwidth limit in `KiB/s` 
 
-Intended ambiguity `1 KiB/s` 
+Intended ambiguity: `1 KiB/s` 
 
 
 #### Build ([source](https://www.github.com/freenet/fred-official/blob/build01410/src/freenet/node/probe/Probe.java#L566))
 
-Reports main Freenet version. 
+Reports main Freenet version
 
 #### Identifier ([source](https://www.github.com/freenet/fred-official/blob/build01410/src/freenet/node/probe/Probe.java#L569))
 
@@ -43,7 +43,7 @@ Reduced precision
 
 #### Datastore size ([source](https://www.github.com/freenet/fred-official/blob/build01410/src/freenet/node/probe/Probe.java#L607))
 
-Reports datastore size in GiB
+Reports datastore size in `GiB`
 
 Intended ambiguity: `1 GiB`
 
