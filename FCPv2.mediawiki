@@ -1,0 +1,349 @@
+{{TOC R}}
+
+==Purpose==
+
+The Freenet Client Protocol is a simple, text-based protocol designed to allow third-party applications to interact with Freenet.  Supported functionality includes:
+
+* Inserting of data into Freenet
+* Retrieval of data from Freenet
+* Querying the status of Freenet
+* Managing the other Freenet nodes that are connected to your own node.
+
+==Library Implementations==
+
+''Note:'' FCP library authors are encouraged to release their libraries under the Lesser GNU Public License.
+
+* [https://github.com/Bombe/jFCPlib jFCPLib] – Java
+* [https://github.com/freenet/pyFreenet pyFreenet] - Python; official
+* [https://github.com/kerben/ruby-fcp ruby-fcp] - Ruby
+* perlFreenet - Perl modules to access Freenet
+* CppFCPLib
+* [[FCP2lib.NET]] - (.NET- / Mono-DLL )
+
+==Access FCP from the command line==
+
+To experiment, you can connect with netcat. Example: nc 127.0.0.1 9481
+
+Start by sending [[FCPv2-ClientHello|FCPv2/ClientHello]].
+
+==History==
+
+FCP 2.0 was first supported in Freenet 0.7, and is a non-backwards compatible replacement for the original Freenet Client Protocol supported by versions of Freenet prior to 0.7.  The protocol is not backwards compatible because of the fundamental nature of the changes to Freenet 0.7 relative to previous versions of Freenet. Unlike in FCPv1, FCPv2 Client do not have to handle the [[metadata]] or reassembling [[splitfile|splitfiles]].
+
+==Transport==
+
+FCP operates over a TCP connection, typically between Freenet and another application running on the same computer.  By default, Freenet listens for FCPv2 connections on port '''9481'''. The protocol is mostly text-based, and uses the '''UTF-8''' character set encoding.
+
+==Basic Protocol Syntax==
+
+The basic unit of FCPv2 is the message, which consists of a message name, and 0 or more key-value pairs called "fields". The keys of the key-value pairs are case-sensitive, so “identity” is ''not'' the same field as “Identity.” Messages can be sent from client to server, or from server to client.  Multiple messages can be sent in either direction in pipelined fashion.
+
+An example message is show as follow:
+
+{|class="wikitable" border="1"
+! without payload !! with payload
+|-
+|
+ MessageName
+ Field1=Value1
+ Field2=Value2
+ ...
+ EndMessage 
+|
+ MessageName
+ Field1=Value1
+ Field2=Value2
+ DataLength=123
+ ...
+ Data
+ <nowiki>[...payload...]</nowiki> 
+|}
+
+If the message include some binary "payload", the message will include a field (often called '''DataLength''', or '''File.<i>N</i>.DataLength''') specifying the length of payload in bytes. The message will be ended with '''Data''' (instead of '''EndMessage''') in this case.
+
+Most messages include an ''Identifier'', which identifies the request. This is mandatory for request messages ([[FCPv2-ClientGet|ClientGet]], [[FCPv2-ClientPut|ClientPut]], [[FCPv2-SubscribeUSK|SubscribeUSK]]), but is optional for most messages and will be echoed back to the client on replies if it is present.
+
+Blank lines between messages are ignored.
+
+Lines can be terminated with ''<LF>'' or ''<CR><LF>'', but not a mixture of both. All node-to-client message break with ''<LF>''.
+
+==Messages==
+
+{|class="wikitable" border="1"
+|+Summary list of messages
+! Client to Node !! Node to Client
+|- valign="top"
+|
+* [[FCPv2-ClientHello|ClientHello]]
+----
+* [[FCPv2-ListPeer|ListPeer]] (since 1045)
+* [[FCPv2-ListPeers|ListPeers]]
+* [[FCPv2-ListPeerNotes|ListPeerNotes]]
+* [[FCPv2-AddPeer|AddPeer]]
+* [[FCPv2-ModifyPeer|ModifyPeer]]
+* [[FCPv2-ModifyPeerNote|ModifyPeerNote]]
+* [[FCPv2-RemovePeer|RemovePeer]]
+----
+* [[FCPv2-GetNode|GetNode]]
+* [[FCPv2-GetConfig|GetConfig]] (since 1027)
+* [[FCPv2-ModifyConfig|ModifyConfig]] (since 1027)
+----
+* [[FCPv2-TestDDARequest|TestDDARequest]] (since 1027)
+* [[FCPv2-TestDDAResponse|TestDDAResponse]] (since 1027)
+----
+* [[FCPv2-GenerateSSK|GenerateSSK]]
+* [[FCPv2-ClientPut|ClientPut]]
+* [[FCPv2-ClientPutDiskDir|ClientPutDiskDir]]
+* [[FCPv2-ClientPutComplexDir|ClientPutComplexDir]]
+* [[FCPv2-ClientGet|ClientGet]]
+----
+* [[FCPv2-LoadPlugin|LoadPlugin]] (since 1227)
+* [[FCPv2-ReloadPlugin|ReloadPlugin]] (since 1227)
+* [[FCPv2-RemovePlugin|RemovePlugin]] (since 1227)
+----
+* [[FCPv2-GetPluginInfo|GetPluginInfo]] (since 1075)
+* [[FCPv2-FCPPluginMessage|FCPPluginMessage]] (since 1075)
+----
+* [[FCPv2-WatchFeeds|WatchFeeds]]
+----
+* [[FCPv2-SubscribeUSK|SubscribeUSK]]
+* [[FCPv2-UnsubscribeUSK|UnsubscribeUSK]] (since 1209)
+----
+* [[FCPv2-WatchGlobal|WatchGlobal]]
+* [[FCPv2-GetRequestStatus|GetRequestStatus]]
+* [[FCPv2-ListPersistentRequests|ListPersistentRequests]]
+* [[FCPv2-RemoveRequest|RemoveRequest & RemovePersistentRequest]]
+* [[FCPv2-ModifyPersistentRequest|ModifyPersistentRequest]]
+----
+* [[FCPv2-Disconnect|Disconnect]]
+* [[FCPv2-Shutdown|Shutdown]]
+----
+* [[FCPv2-Void|Void]]
+----
+* [[FCPv2-ProbeRequest|ProbeRequest]]
+|
+* [[FCPv2-NodeHello|NodeHello]]
+* [[FCPv2-CloseConnectionDuplicateClientName|CloseConnectionDuplicateClientName]]
+----
+* [[FCPv2-Peer|Peer]]
+* [[FCPv2-PeerNote|PeerNote]]
+* [[FCPv2-EndListPeers|EndListPeers]]
+* [[FCPv2-EndListPeerNotes|EndListPeerNotes]]
+* [[FCPv2-PeerRemoved|PeerRemoved]]
+----
+* [[FCPv2-NodeData|NodeData]]
+* [[FCPv2-ConfigData|ConfigData]] (since 1027)
+----
+* [[FCPv2-TestDDAReply|TestDDAReply]] (since 1027)
+* [[FCPv2-TestDDAComplete|TestDDAComplete]] (since 1027)
+----
+* [[FCPv2-SSKKeypair|SSKKeypair]]
+* [[FCPv2-PersistentGet|PersistentGet]]
+* [[FCPv2-PersistentPut|PersistentPut]]
+* [[FCPv2-PersistentPutDir|PersistentPutDir]]
+* [[FCPv2-URIGenerated|URIGenerated]]
+* [[FCPv2-PutSuccessful|PutSuccessful]]
+* [[FCPv2-PutFetchable|PutFetchable]]
+* [[FCPv2-DataFound|DataFound]]
+* [[FCPv2-AllData|AllData]]
+* [[FCPv2-StartedCompression|StartedCompression]]
+* [[FCPv2-FinishedCompression|FinishedCompression]]
+* [[FCPv2-SimpleProgress|SimpleProgress]]
+* [[FCPv2-ExpectedHashes|ExpectedHashes]] (since 1254)
+* [[FCPv2-ExpectedMIME|ExpectedMIME]] (since 1307)
+* [[FCPv2-ExpectedDataLength|ExpectedDataLength]] (since 1307)
+* [[FCPv2-CompatibilityMode|CompatibilityMode]] (since 1254)
+* [[FCPv2-EndListPersistentRequests|EndListPersistentRequests]]
+* [[FCPv2-PersistentRequestRemoved|PersistentRequestRemoved]] (since 1016)
+* [[FCPv2-PersistentRequestModified|PersistentRequestModified]] (since 1016)
+* [[FCPv2-SendingToNetwork|SendingToNetwork]] (since 1207)
+* [[FCPv2-EnterFiniteCooldown|EnterFiniteCooldown]] (since 1365)
+* [[FCPv2-GeneratedMetadata|GeneratedMetadata]] (since 1380)
+----
+* [[FCPv2-PutFailed|PutFailed]]
+* [[FCPv2-GetFailed|GetFailed]]
+* [[FCPv2-ProtocolError|ProtocolError]]
+* [[FCPv2-IdentifierCollision|IdentifierCollision]]
+* [[FCPv2-UnknownNodeIdentifier|UnknownNodeIdentifier]]
+* [[FCPv2-UnknownPeerNoteType|UnknownPeerNoteType]]
+* [[FCPv2-SubscribedUSK|SubscribedUSK]]
+* [[FCPv2-SubscribedUSKUpdate|SubscribedUSKUpdate]]
+* [[FCPv2-SubscribedUSKSendingToNetwork|SubscribedUSKSendingToNetwork]] (since 1365)
+* [[FCPv2-SubscribedUSKRoundFinished|SubscribedUSKRoundFinished]] (since 1365)
+----
+* [[FCPv2-PluginInfo|PluginInfo]] (since 1075)
+* [[FCPv2-PluginRemoved|PluginRemoved]] (since 1227)
+* [[FCPv2-FCPPluginReply|FCPPluginReply]] (since 1075)
+----
+* [[FCPv2-ProbeBandwidth|ProbeBandwidth]]
+* [[FCPv2-ProbeBuild|ProbeBuild]]
+* [[FCPv2-ProbeError|ProbeError]]
+* [[FCPv2-ProbeIdentifier|ProbeIdentifier]]
+* [[FCPv2-ProbeLinkLengths|ProbeLinkLengths]]
+* [[FCPv2-ProbeLocation|ProbeLocation]]
+* [[FCPv2-ProbeRefused|ProbeRefused]]
+* [[FCPv2-ProbeRejectStats|ProbeRejectStats]]
+* [[FCPv2-ProbeStoreSize|ProbeStoreSize]]
+* [[FCPv2-ProbeUptime|ProbeUptime]]
+|}
+
+
+===Persistence and the Global Queue===
+
+[[FCPv2-ProbeRequest|ProbeRequest]] and [[FCPv2-ProbeRequest|ProbeRequest]] messages (collectively: "requests") have a '''Persistence''' field:
+
+{| border="1"
+|-
+|'''Persistence=connection'''
+|request is not persistent, will be dropped if the client connection is lost; default
+|-
+|'''Persistence=reboot'''
+|request will persist across client connection drops, but will be lost if the node is restarted
+|-
+|'''Persistence=forever'''
+|request will persist forever; the node will write it to a plaintext file on disk, and restart it if the node is restarted
+|}
+
+If a request is persistent (i.e. ''Persistence=reboot'' or ''Persistence=forever'') the client will be notified when the follow events occur:
+
+{|class="wikitable" border="1"
+|-
+! Event                            !! Message for [[FCPv2-ClientGet|ClientGet]]  !! Message for [[FCPv2-ClientPut|ClientPut]]
+|-
+| request started
+| '''[[FCPv2-PersistentGet|PersistentGet]]'''
+| '''[[FCPv2-PersistentPut|PersistentPut]]''' 
+|-
+| request complete
+| '''[[FCPv2-DataFound|DataFound]]''' (followed by '''[[FCPv2-AllData|AllData]]''' if  ''ReturnType=direct'')
+| '''[[FCPv2-PutSuccessful|PutSuccessful]]'''
+|-
+| request failed / canceled
+| '''[[FCPv2-GetFailed|GetFailed]]'''
+| '''[[FCPv2-PutFailed|PutFailed]]'''
+|-
+| compression started (only if specified by the ''Verbose'' field)
+| N/A
+| '''[[FCPv2-StartedCompression|StartedCompression]]'''
+|-
+| compression finished (only if specified by the ''Verbose'' field)
+| N/A
+| '''[[FCPv2-FinishedCompression|FinishedCompression]]'''
+|-
+| progress (only if specified by the ''Verbose'' field)
+| '''[[FCPv2-SimpleProgress|SimpleProgress]]'''
+| '''[[FCPv2-SimpleProgress|SimpleProgress]]'''
+|}
+
+Requests can be assigned to the '''Global Queue''', by setting ''Global=true'' when starting them. The idea with the global queue is to have a single queue which all interested FCP apps (e.g. [[FUQID]]) can watch, and which all FCP apps can assign downloads to (e.g. [[Frost]] or [[FProxy]] queuing a download to the global queue so that the user gets the benefit of his preferred download manager interface). All apps have full control of all downloads on the global queue; they can remove them, list them, and receive notifications about them:
+
+ ClientPut
+ URI=CHK@
+ UploadFrom=disk
+ Filename=/home/toad/debian-sarge-dvd1.iso
+ Identifier=sarge-disk-1
+ ClientToken=This is the debian sarge dvd number 1
+ Global=true
+ EndMessage
+
+This queues an insert on the global queue. Clients do not receive notifications about requests on the global queue, even if they started the request, unless they ask for them with a [[FCPv2-WatchGlobal|WatchGlobal]] message. Once watch-the-global-queue is enabled, they will receive status updates about all requests on the global queue, and if they do [[FCPv2-ListPersistentRequests|ListPersistentRequests]], they will see both their own queued persistent requests and those queued to the global persistent requests queue.
+
+===Priority classes===
+
+Several priority classes are supported:
+
+{|class="sortable wikitable" border="1"
+! Value !! Message
+|-
+|0 || Maximum priority: anything more important than Fproxy
+|-
+|1 || (Very High) Interactive priority class: Fproxy
+|-
+|2 || (High) Semi-interactive priority class: Fproxy immediate-mode (not to disk) large file downloads
+|-
+|3 || (Medium) Updatable site checks
+|-
+|4 || (Low) Bulk offline splitfile fetches (usually to disk)
+|-
+|5 || (Very Low) Prefetch priority class
+|-
+|6 || Pause (will not fetch)
+|-
+|}
+
+For [[FCPv2-ClientGet|ClientGet]] messages, the default priority depends on the ''ReturnType'':
+
+{|class="sortable wikitable" border="1"
+|-
+! ReturnType !! default priority 
+|-
+| ''none'' || 5
+|-
+| ''disk'' || 4
+|-
+| ''direct'' || 2
+|}
+
+For [[FCPv2-ClienPut|ClientPut]] messages, the default priority class is ''2''. In Freenet 0.7 at present, inserts and requests do not compete directly with one another, nor do ''SSK''s with ''CHK''s; they are scheduled separately because of their different performance characteristics.
+
+===Verbosity Bitmask===
+
+Bitmask used by Messages like [[FCPv2-ClientGet|ClientGet]] and [[FCPv2-WatchGlobal|WatchGlobal]]
+
+{|class="sortable wikitable" border="1"
+|-
+! Bit !! Value !! Description
+|-
+| - || - || report when complete (Not a flag, always on)
+|-
+| 1 || 1 || [[FCPv2-SimpleProgress|SimpleProgress]] messages
+|-
+| 2 || 2 || [[FCPv2-SendingToNetwork|SendingToNetwork]] messages
+|-
+| 3 || 4 || [[FCPv2-CompatibilityMode|CompatibilityMode]] messages (since 1255)
+|-
+| 4 || 8 || [[FCPv2-ExpectedHashes|ExpectedHashes]] messages (since 1255)
+|-
+| 5 || 16 || ???
+|-
+| 6 || 32 || [[FCPv2-ExpectedMIME|ExpectedMIME]] messages (since 1307)
+|-
+| 7 || 64 || [[FCPv2-ExpectedDataLength|ExpectedDataLength]] messages (since 1307)
+|}
+
+Example:
+ SimpleProgress + CompatibilityMode + ExpectedDataLength
+ = 1 + 4 + 64
+ = 69
+ = 1 0 0 0 1 0 1 (Binary representation)
+   ^ ^ ^ ^ ^ ^ ^
+   7 6 5 4 3 2 1 (Bit position number)
+
+===Data Types===
+
+summary of data types used in FCP:
+
+* Boolean
+* Byte amount
+* Floating point number
+* Number
+* String
+* String list
+* Time
+* Time interval
+* User input string
+
+==Error Handling==
+
+===Protocol Error Codes===
+See [[FCPv2/ProtocolError#Protocol Error Codes]].
+
+===Fetch Error Codes===
+See [[FCPv2/GetFailed#Fetch Error Codes]].
+
+===Insert Error Codes===
+See [[FCPv2/PutFailed#Insert Error Codes]].
+
+==Relevant Links==
+
+* [https://emu.freenetproject.org/pipermail/tech/2006-January/000538.html Matthew's introductory post to Tech mailing list]
