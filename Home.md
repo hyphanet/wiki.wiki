@@ -22,7 +22,7 @@ This is a migration / rewrite of the original [wiki](https://wiki.freenetproject
 
 * [[FCPv2|Freenet Client Protocol (FCP) 2.0]]
 
-* [Freenet papers](Papers "wikilink")
+* [Researhc papers](Papers "wikilink")
 
 * [[Plugin API]]
 
@@ -54,7 +54,7 @@ This is a migration / rewrite of the original [wiki](https://wiki.freenetproject
 
 ### About
 
-[[People]]
+* [[People]]
 
 ### Links
 
