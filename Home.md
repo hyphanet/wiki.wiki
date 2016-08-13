@@ -12,7 +12,7 @@ This is a migration / rewrite of the original [wiki](https://wiki.freenetproject
 
 * [[Using Freenet]]
 
-* [[FAQ|Frequently asked questions]]
+* [[FAQ]]
 
 * [[Program files|Important files]]
 
