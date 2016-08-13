@@ -1,5 +1,3 @@
-## FMS (Freenet Message System)
-
 The most popular forum system on Freenet.  
 
 It's not part of the official Freenet codebase because it is written in C++, which is not as secure as Java, and because there has been no official review of its code.
