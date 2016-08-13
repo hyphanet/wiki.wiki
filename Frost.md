@@ -12,7 +12,7 @@ Frost's protocol uses [KSK](Keyword Signed Key "wikilink")'s to provide a global
 
 The protocol in use is not hardened against spam attacks, many boards are often not reachable due to heavy DOS attacks or spam.
 
-# External links
+## External links
 
 * [Official website](http://jtcfrost.sourceforge.net/)
 * [Sourceforge page](https://sourceforge.net/projects/jtcfrost/)
