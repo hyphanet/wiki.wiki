@@ -10,7 +10,7 @@ We have been working on it for some time and have some ideas how to improve this
 
 * Ultimately, [[long term requests]] may help, but only if you are prepared to wait.
 
-Analysis work suggests that mostly there is enough capacity, the problem is that data is stored as opposed to cached (see: ([[Two level datastore]]) on nodes that then go offline, either because they are [[Low uptime nodes|low uptime]] or because they leave the network.
+Analysis work suggests that mostly there is enough capacity, the problem is that data is stored as opposed to cached (see: [[Two level datastore]]) on nodes that then go offline, either because they are [[Low uptime nodes|low uptime]] or because they leave the network.
 
 Data persistence can also be boosted practically speaking in the client layer:
 
