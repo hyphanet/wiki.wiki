@@ -9,3 +9,7 @@ Currently FUQID offers the greatest control over both inserts and downloads of a
 The latest releases of FUQID will be posted to the `fuqid` board on FMS. 
 
 If you have questions about FUQID please direct them to the FMS board.
+
+## External links
+
+The [FUQID freesite](http://127.0.0.1:8888/USK@LESBxzEDERhGWQHl1t1av7CvZY9SZKGbCnsD7txqX0I,nP0CHuKvlbVzcrnz79TEd22E56IbKj-KHB-W8HHi9dM,AQACAAE/Fuqid/-1/)
