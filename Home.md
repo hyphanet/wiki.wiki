@@ -22,7 +22,7 @@ This is a migration / rewrite of the original [wiki](https://wiki.freenetproject
 
 * [[FCPv2|Freenet Client Protocol (FCP) 2.0]]
 
-* [Researhc papers](Papers "wikilink")
+* [Research papers](Papers "wikilink")
 
 * [[Plugin API]]
 
