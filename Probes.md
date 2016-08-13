@@ -59,7 +59,7 @@ Reports percentage update over the last 7 days
 
 Intended ambiguity one hour
 
-### Implementation
+## Implementation
 
 Probes are started over [FCP](FCPv2 "wikilink"), at which point they are forwarded from the local node. Requests received from remote nodes are also forwarded. With the exceptions of FCP messages and DMT messages, the probe code is in the `freenet.node.probe` package.
 
