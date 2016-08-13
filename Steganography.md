@@ -56,12 +56,12 @@ A possible steganographic transport for Freenet.
 
 From a Frost message:
 
-`----- tCA@YPwrSbAJjj8297lo5bdELe08se0 ----- 2008.01.15 - 12:02:42GMT -----`
-`I just had a cute thought, assume freenet has been banned and ISPs shut down anyone with unexplained traffic.`
-`What's a legitimage high-bandwidth 24/7 connection between two home users? It's a webcam feed!`
-`So, every survivor installs a webcam, points it at something inconspicous, a bunny in a cage for example,`
-`and encodes freenet traffic in the noise of the (naturally noisy) webcam video. And there you have an innocent`
-`social network of bunny admirers, where every member has several webcam feeds in the web browser 24/7.`
+    ----- tCA@YPwrSbAJjj8297lo5bdELe08se0 ----- 2008.01.15 - 12:02:42GMT -----
+    I just had a cute thought, assume freenet has been banned and ISPs shut down anyone with unexplained traffic.
+    What's a legitimage high-bandwidth 24/7 connection between two home users? It's a webcam feed!
+    So, every survivor installs a webcam, points it at something inconspicous, a bunny in a cage for example,
+    and encodes freenet traffic in the noise of the (naturally noisy) webcam video. And there you have an innocent
+    social network of bunny admirers, where every member has several webcam feeds in the web browser 24/7.
 
 It might be best to use a relatively old and low quality compression method for this like [MPEG-1](http://en.wikipedia.org/wiki/MPEG-1). One of the ways to hide data would be to add the data as coefficients to the DCT block after quantization.
 
