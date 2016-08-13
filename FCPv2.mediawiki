@@ -22,7 +22,7 @@ The Freenet Client Protocol is a simple, text-based protocol designed to allow t
 
 ==Access FCP from the command line==
 
-To experiment, you can connect with netcat. Example: nc 127.0.0.1 9481
+To experiment, you can connect with netcat. Example: <code>nc 127.0.0.1 9481</code>
 
 Start by sending [[FCPv2-ClientHello|FCPv2/ClientHello]].
 
