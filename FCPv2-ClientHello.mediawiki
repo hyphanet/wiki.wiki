@@ -19,11 +19,11 @@ A '''ClientHello''' message must be the first message sent from the client to th
 |-
 |Name
 |Arbitrary string, on one line
-|{{Yes}}
+|'''yes'''
 |A name to uniquely identify the client to the node. This is used for persistence, so a client can see the same local queue if it disconnects and then reconnects. If a connection is attempted with the same name as an existing connection, the first connection will be disconnected with a [[FCPv2/CloseConnectionDuplicateClientName|CloseConnectionDuplicateClientName]] message.
 |-
 |ExpectedVersion
 |style="color:green" | 2.0
-|{{Yes}}
+|'''yes'''
 |The version of [[FCP]] to expect. In this case it will always be 2.0, but in the future clients may want to check if the node supports later versions. We do not do anything with ExpectedVersion yet, but it may be verified in the future.
 |}
