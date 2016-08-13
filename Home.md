@@ -1,6 +1,8 @@
 ## The Freenet Project Wiki
 
-This is a migration / rewrite of the original [wiki](https://wiki.freenetproject.org). Please see [[contributing to the wiki]] for ideas on how you can help! :)
+This is a very new migration / rewrite of the Freenet Project [wiki](https://wiki.freenetproject.org), which was a migration of the [old wiki](https://old-wiki.freenetproject.org/). 
+
+If you want to help, please see [[contributing to the wiki]] for ideas :)
 
 ### Support
 
