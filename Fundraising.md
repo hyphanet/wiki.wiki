@@ -122,7 +122,7 @@ Notice: They want projects to be endorsed by someone who works at Mozilla. operh
 
 Government program to fund "project concepts and capacity to manage projects that support Internet freedom." They have a **minimum funding amount of $500,000** and a maximum of **$2,500,000**. 
 
-'''Deadline: February 1, 2016. ''' 
+**Deadline: February 1, 2016.**
 
 **Notice:** Writing an application which fulfills the requirements could be weeks of work. 
 
