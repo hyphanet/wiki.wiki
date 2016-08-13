@@ -3,6 +3,8 @@ This FAQ is being migrated / cleaned up from the FAQ on the [website](http://fre
 
 ## Table of Contents
 
+**Note:** This TOC is generated manually as Github does not do it automatically
+
 * [General](#general)
   * [What is Freenet?](#what-is-freenet)
   * [How is Freenet different to Tor? Can I access Google/Facebook/etc through Freenet?](#how-is-freenet-different-to-tor-can-i-access-googlefacebooketc-through-freenet)
