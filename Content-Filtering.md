@@ -26,6 +26,6 @@ To prevent this, FProxy will:
 
 ### Issues
 
-Content filtering can sometimes break the layout or functionality of a freesite. This is most commonly encountered when mirroring public websites in Freenet as freesites. As a result, changes to the markup or css may be necessary. 
+Content filtering can sometimes break the layout or functionality of a [[freesite]]. This is most commonly encountered when mirroring public websites in Freenet as freesites. As a result, changes to the markup or css may be necessary. 
 
 Pages that depend on Javascript for layout will not work if they do not fallback gracefully. If that is not possible, the page should be statically rendered to HTML + CSS before being inserted as a freesite.
