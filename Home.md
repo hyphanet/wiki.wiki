@@ -22,7 +22,7 @@ If you want to help, please see [[contributing to the wiki]] for ideas :)
 
 * [[Building from source]]
 
-* [[FCPv2|Freenet Client Protocol (FCP) 2.0]]
+* [Freenet Client Protocol (FCP) 2.0](FCPv2 "wikilink")
 
 * [Research papers](Papers "wikilink")
 
