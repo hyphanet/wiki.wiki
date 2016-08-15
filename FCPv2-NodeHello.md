@@ -1,4 +1,4 @@
-This message is the reply to the [[ClientHello|FCPv2/ClientHello]] message used to initialize an FCP connection. Upon success, the node tells us what version it is, what protocol version it's using, whether testnet mode is enabled, and how many and what compression codecs are currently supported (this is important with the [[StartedCompression|FCPv2/StartedCompression]] message).
+A **NodeHello** message is the reply to the [[ClientHello|FCPv2/ClientHello]] message used to initialize an FCP connection. Upon success, the node tells us what version it is, what protocol version it's using, whether testnet mode is enabled, and how many and what compression codecs are currently supported (this is important with the [[StartedCompression|FCPv2/StartedCompression]] message).
 
 ## Example
 ```
