@@ -1,6 +1,4 @@
-{{FCP}}
-
-A '''ClientHello''' message must be the first message sent from the client to the node on any given connection. The node will respond with a {{Lsib|NodeHello}} message.  No other messages are allowed to be sent to the node before the '''ClientHello''' is sent.
+A '''ClientHello''' message must be the first message sent from the client to the node on any given connection. The node will respond with a [[FCPv2/NodeHello|NodeHello]] message.  No other messages are allowed to be sent to the node before the '''ClientHello''' is sent.
 
 ==Example==
 
@@ -27,3 +25,6 @@ A '''ClientHello''' message must be the first message sent from the client to th
 |'''yes'''
 |The version of [[FCP]] to expect. In this case it will always be 2.0, but in the future clients may want to check if the node supports later versions. We do not do anything with ExpectedVersion yet, but it may be verified in the future.
 |}
+
+==Response==
+* [[FCPv2/NodeHello|NodeHello]]
