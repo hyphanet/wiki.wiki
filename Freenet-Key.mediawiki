@@ -9,5 +9,3 @@ Some higher-level key types (which are built out of the basic ones) are:
 
 * [[Updateable Subspace Key]] (USK)
 * [[Keyword Signed Key]] (KSK)
-
-[[Category:Architecture]] [[Category:Storage]]
