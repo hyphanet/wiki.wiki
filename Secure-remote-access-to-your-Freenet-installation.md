@@ -5,9 +5,10 @@ The safest way to access your Freenet installation remotely from another machine
 1. A working Freenet installation
 2. SSH running as a server on the Freenet machine
     * This should be the default on Linux, BSDs
-        * If it isn't enabled already, try running `service ssh start` or `service sshd start`
+        * If it isn't enabled already, try running:
+            * `service ssh start` or `service sshd start`
     * On macOS, you may need to turn it on:
-        * Look at System Preferences -> Sharing -> Remote Login
+        * Look at **System Preferences -> Sharing -> Remote Login**
 3. An SSH client available on the other machine(s)
     * Linux, BSD, and macOS all usually come with OpenSSH preinstalled, which should be fine
     * For Windows you will need to install [PuTTY](http://www.putty.org/) or another SSH client
