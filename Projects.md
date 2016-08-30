@@ -107,13 +107,13 @@ External
 
 -   [freesitemgr](https://github.com/freenet/lib-pyFreenet) - A console-based Freesite insertion utility. Similar to jSite. Part of lib-pyFreenet.
 
--   [egit-freenet](egit-freenet "wikilink") - Git over Freenet - distributed source code management system. See also: [Fork-and-merge DSCM](Fork-and-merge_DSCM "wikilink").
+-   [egit-freenet](egit-freenet "wikilink") - Git over Freenet - distributed source code management system. See also: [Fork-and-merge DSCM](Fork-and-merge-DSCM "wikilink").
 
--   [gitocalypse](gitocalypse "wikilink") - Git over Freenet - distributed source code management system. See also: [Fork-and-merge DSCM](Fork-and-merge_DSCM "wikilink").
+-   [gitocalypse](gitocalypse "wikilink") - Git over Freenet - distributed source code management system. See also: [Fork-and-merge DSCM](Fork-and-merge-DSCM "wikilink").
 
 -   [Icicle](https://github.com/louboco/Icicle) - Control a Freenet node from an Android device
 
--   [Infocalypse](Infocalypse "wikilink") - Mercurial over Freenet - distributed source code management system. See also: [Fork-and-merge DSCM](Fork-and-merge_DSCM "wikilink").
+-   [Infocalypse](Infocalypse "wikilink") - Mercurial over Freenet - distributed source code management system. See also: [Fork-and-merge DSCM](Fork-and-merge-DSCM "wikilink").
 
 -   [jSite](JSite "wikilink") - a tool for uploading HTML sites into Freenet.
 
@@ -175,7 +175,7 @@ Further lists of projects, sorted by their type
 These should contain the same projects as this page. In addition, they will tell more details about the goal of the given type of software, and explain each of the solutions in more detail.
 
 -   [Distro packages](Distro-Packages "wikilink") - installers for various operating systems.
--   [Fork-and-merge DSCM](Fork-and-merge_DSCM "wikilink") - distributed source code management systems.
+-   [Fork-and-merge DSCM](Fork-and-merge-DSCM "wikilink") - distributed source code management systems.
 -   Forkable scalable [B-tree indexes](B-tree-index "wikilink") - key building block for searches
 -   [IRC over Freenet](IRC-over-Freenet "wikilink") - likely to be quite slow for some time!
 -   [Wiki over Freenet](Wiki-over-Freenet "wikilink") - there are several prototype implementations and several approaches.
