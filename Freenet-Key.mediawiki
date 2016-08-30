@@ -7,5 +7,5 @@ The basic key types are:
 
 Some higher-level key types (which are built out of the basic ones) are:
 
-* [[Updateable Subspace Key]] (USK)
+* [[Updatable Subspace Key]] (USK)
 * [[Keyword Signed Key]] (KSK)
