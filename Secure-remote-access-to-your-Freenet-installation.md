@@ -17,9 +17,11 @@ The safest way to access your Freenet installation remotely from another machine
 
 On Linux this is very easy.
 
-Just open a terminal, and run the following command **with the correct username and ip address**:
+Just open a terminal, and run the following command:
 
-    ssh -L 8888:127.0.0.1:8888 -L 9481:127.0.0.1:9481 -N user@freenetip
+**Note: replace "user" and "freenet_ip" with the correct username and ip address of your Freenet machine**:
+
+    ssh -L 8888:127.0.0.1:8888 -L 9481:127.0.0.1:9481 -N user@freenet_ip
 
 Now you should be able to open FProxy: http://127.0.0.1:8888
 
