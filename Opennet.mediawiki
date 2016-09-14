@@ -35,6 +35,6 @@ This was a known problem with Freenet 0.5, and it led to it being blocked by the
 
 Furthermore, [[mobile attacker source tracing]] is much easier, which might allow tracing content authors fairly easily with limited resources (inserting stuff as SSK and never reinserting helps with this), and connecting to every node on the network and surveilling them is probably feasible with moderate resources (probably affordable for a large corporation even with a largish network). We're working on it!
 
-For a breakdown of possible attacks on Opennet, see [[Opennet_attacks]].
+For a breakdown of possible attacks on Opennet, see [[Opennet-Attacks]].
 
 [[Category:Architecture]]
