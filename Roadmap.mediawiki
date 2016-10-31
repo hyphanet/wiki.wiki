@@ -140,6 +140,29 @@ Proposed point release focusing on darknet: security, usability, functionality. 
 ;Other filters
 :PDF files are really important for e.g. leaked documents. They are also potentially compromising on many different levels. A basic PDF filter sufficient for most purposes could probably be implemented relatively easily, although full support would be a fairly large project (the spec is monstrous!). OpenOffice files and so on might be a possibility but would be a big job. Javascript filtering is possible in theory, see the jobs page, but would be a huge task and not without residual risk.
 
+=0.10=
+
+==Likely features==
+
+;[[Passive requests]]
+:Essential in the long term for scalable chat applications, but also a big enhancement in themselves.
+
+;[[Long-term requests]]
+:An extension of passive requests, allowing for data to move while the originator is offline. Strongly dependant on capacity based load management. Big step towards [[HardStego]] i.e. non-real-time transports.
+
+;[[Capacity-based load management]]
+:New load management in 0.8 goes some way towards this. But for it to really shine, and to enable long term requests, we need to have, on darknet connections, a very large capacity for long-term requests.
+
+;[[Secure bursting]]
+:Send all the requests (or inserts) at once, and they are routed immediately (and passed around efficiently, often in a single message). Then the data is transferred over a longer period. Timeouts occur on the overall structure not the individual requests. Hence we beat [[mobile-attacker source tracing]] even if we are doing large predictable (re)inserts.
+
+;[[Rendezvous tunnels]]
+:Encrypted tunnels, quite expensive but not strictly source routed, but provide an anonymity set comparable to the whole network, used by paranoid users who don't trust their peers and for the "top blocks" i.e. the predictable part of an insert.
+
+;[[Transport plugins]]
+:Worth seriously considering, very popular on uservoice. No real security gain except on darknet though, and probably quite a bit of work.
+
+
 =See also=
 
 * [https://bugs.freenetproject.org/roadmap_page.php Roadmap] on the bug tracker.
