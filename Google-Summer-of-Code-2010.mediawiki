@@ -51,7 +51,7 @@
 
 ; The two low level issues above are probably a single GSoC project. 
 
-You can see some work on this here: [[User:Evanbd/New Packet Format Proposal]] or here: [[Node_protocol#New_Protocol]].
+You can see some work on this [[Node_Protocol#new-protocol|here]].
 
 ; Improve Build Process Integrity
 
