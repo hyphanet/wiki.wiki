@@ -101,7 +101,14 @@ Using the Google Guice framework would probably help this a lot as well.
 
 {{GSoC project metadata|mentors=ArneBab|difficulty=4/10}}
 
-operhiem1 addressed the infrastructure parts of this project in Google Summer of Code 2013 by extending the [http://mercurial.selenic.com/wiki/Infocalypse Infocalypse] plugin. He simplified sharing code anonymously to: `hg clone freenet:ID/reponame; cd repo; (hack); hg push freenet:MyID/reponame; hg fn-pull-request; hg fn-check-notifications`
+operhiem1 addressed the infrastructure parts of this project in Google Summer of Code 2013 by extending the [http://mercurial.selenic.com/wiki/Infocalypse Infocalypse] plugin. He simplified sharing code anonymously to: 
+
+* hg clone freenet:ID/reponame
+* cd repo
+* (hack)
+* hg push freenet:MyID/reponame
+* hg fn-pull-request
+* hg fn-check-notifications`
 
 But there are still lots of rough edges, and discovery of repositories inside freenet is pretty hard.
 
