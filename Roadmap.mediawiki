@@ -52,6 +52,41 @@ Jfniki is probably worth making official, provided it is in an appropriate form 
 
 ==Features that would be useful and aren't too difficult==
 
+=0.8.5=
+
+Proposed point release focusing on darknet: security, usability, functionality. No doubt many small unrelated things will creep in too.
+
+==Likely features: DARKNET!==
+
+;Fix the Pitch Black attack
+:This is essential if there is going to be any serious use of darknet. Oskar has a proposal but nobody has simulated it yet. See bug 3919. Might be worth trying to get something published once this is sorted out.
+
+;Connect to FOAFs
+:This could dramatically improve performance on darknet especially for newbies, making it worthwhile to get on freenet via a single friend.
+
+;Proper invites
+:Probably including an installer, one-time tokens which can be used to get connected. Probably would include several friends to try to avoid NAT and uptime problems.
+
+;Option to see friends of a friend and upgrade them to friends if you know them
+:Obviously all these things would be optional (overall opt-out and have a visibility level for each friend), but this is exactly how "conventional" social networks grow. This could help a lot. We would also want to tell the user when his friends add new friends - provided they are public. Upgrading a friend of a friend to a friend would probably require out of band password verification for security.
+
+;Share downloads and bookmarks persistently and good user interface for friends, friends of a friend, files, bookmarks etc.
+:Maybe more like social networking interface. Show name, connection status, recent direct messages, bookmarks, files, etc, status message if any etc... Some sort of summary on the friends page, detail with all the files etc on one or more separate pages. Mark each of our downloads, uploads and bookmarks with a trust level so that we can share them if we want to. Provide the ability to search our friends' public downloads. 
+
+;Fast downloads from friends
+:Once we've found a file in a friend's downloads, we should be able to download it both from Freenet and from that friend, and from other friends too. This will be on a different level to bloom filter sharing as it probably won't be in their datastores.
+
+;Bloom filter sharing (darknet only)
+:This will very likely lead to serious exploits on opennet, but is quite viable on darknet. There are some questions over exactly how to implement it of course - sharing the new format slot filters might allow censorship attacks for instance, so we might need to keep, or generate regularly, chopped up bloom filters.
+
+;Much better friend to friend chat
+:Fairly important IMHO. Maybe social network like - private messages plus public forum/wall etc.
+
+==Postponed features from 0.8==
+
+;Clean up freenet-ext.jar
+:This should be split up more fully. infinity0 has done some work on this. We already have the infrastructure to deploy and update separate jar files for different components. Taking full advantage of this will allow us to deploy code depending on more recent jars, such as some of the filters that haven't been merged yet. Solving this properly will require finding a general purpose solution for how to safely build code that uses Maven.
+
 
 ==See also==
 
