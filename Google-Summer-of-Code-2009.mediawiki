@@ -64,5 +64,3 @@ At a minimum it would be useful to publish a procedure that third parties can us
 == Weird stuff ==
 
 Various people have suggested a P2PBackup "backup" system over Freenet. Clearly Freenet cannot provide reliable data storage, so this is something of a contradiction in terms. However, a means to provide full system snapshots would be feasible: It would be unreliable for "unpopular" files (files not on many systems), but it might be possible to identify such files automatically and back them up on limited paid-for external backup space and/or hardcopy. For "popular" files, which many people have on their systems, it could be useful and relatively reliable.
-
-[[Category:Project]]
