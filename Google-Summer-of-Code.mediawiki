@@ -1,0 +1,27 @@
+=== Past experience ===
+
+We have been involved in 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013 and 2014; in 2006, 2007, 2009, 2010 we had lots of students, most of whom achieved something of value, and a few of whom became volunteer developers for Freenet. In 2008, we had only one student, who failed because of external issues. 
+
+If you want to apply, please join us [https://freenetproject.org/help.html#irc in IRC] and start by contributing a bug fix or minor feature.
+
+Students will be required to communicate publicly on the mailing lists — at least with weekly progress reports — and where appropriate via IRC, the wiki and so on. Your mentor is there for you, but talking only to your mentor is inefficient and doesn't result in being part of the project community. We want to treat you as a developer (which means a valued volunteer), while giving whatever help is possible and needed.
+
+=== Your own Project Ideas ===
+
+Please do not be limited by the below list. Your own proposals will be considered. You might also want to look at [http://freenet.uservoice.com/pages/general the uservoice page] or [[Wiki/Hackathon|the hackathon ideas page]].
+
+To succeed in your project, you will have get it released, so plan small enough.
+
+<noinclude>
+* <big>'''[[/2016|2016]]'''</big>
+* [[/2015|2015]]
+* [[/2014|2014]]
+* [[/2013|2013]]
+* [[/2012|2012]]
+* [[/2011|2011]]
+* [[/2010|2010]]
+* [[/2009|2009]]
+* [http://wiki.freenetproject.org/SummerOfCode2008 2008]
+* [http://wiki.freenetproject.org/SummerOfCode2007 2007]
+* [http://wiki.freenetproject.org/SummerOfCode2007 2006]
+</noinclude>
