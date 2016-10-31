@@ -17,7 +17,7 @@ You can simply start exploring Freenet. If you run into difficulty, see:
 
 You might also be interested in reading some of these:
 
-* [[Frequently asked questions]]
+* [[Frequently asked questions|FAQ]]
 * [[Freenet philosophy]]
 * [[Publishing a freesite]]
 * [[Moving an Installation]]
