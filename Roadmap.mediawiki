@@ -88,8 +88,6 @@ Proposed point release focusing on darknet: security, usability, functionality. 
 :This should be split up more fully. infinity0 has done some work on this. We already have the infrastructure to deploy and update separate jar files for different components. Taking full advantage of this will allow us to deploy code depending on more recent jars, such as some of the filters that haven't been merged yet. Solving this properly will require finding a general purpose solution for how to safely build code that uses Maven.
 
 
-==See also==
+=See also=
 
 * [https://bugs.freenetproject.org/roadmap_page.php Roadmap] on the bug tracker.
-
-[[Category:Project]]
