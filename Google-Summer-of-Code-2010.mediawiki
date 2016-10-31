@@ -51,7 +51,7 @@
 
 ; The two low level issues above are probably a single GSoC project. 
 
-You can see some work on this [[Node_Protocol|here]].
+You can see some work on this [[Node Protocol#new-protocol|here]].
 
 ; Improve Build Process Integrity
 
