@@ -65,4 +65,4 @@ The installer and helpers are coded in [AutoHotkey](http://autohotkey.com/).
 
 ### Problems?
 
-You can [[ask for help|Support]] or [[report|Reporting bugs]] any installation problems or bugs.
+You can [ask for help(https://freenetproject.org/help.html#support) or [[report|Reporting bugs]] any installation problems or bugs.
