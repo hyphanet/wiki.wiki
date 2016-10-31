@@ -10,11 +10,15 @@ The tasks are split into categories, sorted from '''high level''' (web interface
 
 == Web interface ==
 
-; Improve workflows in the web interface: There is much to do to make it more user friendly. There many small annoyances linked from [https://bugs.freenetproject.org/view.php?id=2585 this bug report]. These hurt usability, but the list is not exhaustive: you will find more by simply using the interface and fixing what irks you. A recent but not very detailed, professional mockup focusing on the homepage is here: [https://emu.freenetproject.org/freenet-ui-mockup-pupok-1.pdf]. 
+; Improve workflows in the web interface
+
+: There is much to do to make it more user friendly. There many small annoyances linked from [https://bugs.freenetproject.org/view.php?id=2585 this bug report]. These hurt usability, but the list is not exhaustive: you will find more by simply using the interface and fixing what irks you. A recent but not very detailed, professional mockup focusing on the homepage is here: [https://emu.freenetproject.org/freenet-ui-mockup-pupok-1.pdf]. 
 
 An older [http://doc-fr.freenetproject.org/Fproxy_mockup detailed suggestion] might also be an inspiration. There was quite a bit of work on this in 2012 though the project didn't succeed; it's worth looking at the devl archives etc.
 
-; Get the web-pushing mode working well: A previous Summer of Code student built the web-pushing ajax/comet/GWT system, which does things like showing progress on pages with lots of images to speed things up when browser connections are limited, and live updating of the downloads page etc. This is rather buggy especially on slow browsers, and tends to lock up, so fixing this, improving it and then extending it to other areas (e.g. Freetalk) would be interesting. Obviously rewriting the whole web interface with a different toolkit would need a different Comet solution, but we'd like to have something like this.
+; Get the web-pushing mode working well 
+
+: A previous Summer of Code student built the web-pushing ajax/comet/GWT system, which does things like showing progress on pages with lots of images to speed things up when browser connections are limited, and live updating of the downloads page etc. This is rather buggy especially on slow browsers, and tends to lock up, so fixing this, improving it and then extending it to other areas (e.g. Freetalk) would be interesting. Obviously rewriting the whole web interface with a different toolkit would need a different Comet solution, but we'd like to have something like this.
 
 == Plugins and applications ==
 
