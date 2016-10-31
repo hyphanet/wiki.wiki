@@ -87,6 +87,58 @@ Proposed point release focusing on darknet: security, usability, functionality. 
 ;Clean up freenet-ext.jar
 :This should be split up more fully. infinity0 has done some work on this. We already have the infrastructure to deploy and update separate jar files for different components. Taking full advantage of this will allow us to deploy code depending on more recent jars, such as some of the filters that haven't been merged yet. Solving this properly will require finding a general purpose solution for how to safely build code that uses Maven.
 
+=0.9=
+
+==Likely features==
+
+;[[New user interface]]
+:Ian is very keen on this. It will make extensive use of Javascript and may or may not require it, this is still under debate. It is likely a large enough project that it will be a 0.9 feature rather than 0.8.
+
+;[[Bloom filter]] sharing
+:Should improve performance significantly on darknet, and also provide a way to soak up extra bandwidth on fast connections, reducing the possibilities for traffic analysis. Whether it will be significant on opennet is not yet clear: It is possible to exchange bloom filters with long-term opennet peers, it is pointless if they are not long term however...
+
+;Web-pushing
+:Sashee's Summer of Code project, which features dynamic updating of parts of the UI and which loads all inline images at once and shows progress for each (thus solving the browser connection limit problem), is merged but disabled by default because of a design flaw resulting in losing events and thus stalling (especially on slow browsers). It would be a very good idea to fix this and get it on by default. It will remain optional.
+
+;Keepalive related stuff
+:The Keepalive plugin supports monitoring files' availability and reinserting them. We need better integration with this. In particular, we should keep the top block as a binary blob, so that SSK-based splitfiles can be reinserted easily. Also, it should be possible to trigger Keepalive or similar (reinserts etc) from either the download or upload page. Further, we probably need some sort of probe request to allow checking for availability while bypassing nearby caches.
+
+;Time-based protection
+:A relatively small insert could be sent with a flag indicating not to route the request to any node added after a particular time (the limiting factor would be how long ago that time was). This would beat mobile attacker source tracing for reinserts (although of course it remains possible between inserts). The real solution, either rendezvous tunnels or secure bursting (broadcast all requests at once and then stream the data afterwards, requires capacity based load management, probably only works on darknet), will be implemented in 0.10.
+
+;More work on Library
+:The Library search plugin needs to be reliable and very fast. It also needs to deal with stop words (and in e.g. Chinese, stop characters) efficiently. There are various options for this on the bug tracker. Most notably, prefetching the top layer or two, aggregating stop words/chars with adjacent words, and structuring the on-freenet format so that we only need to fetch a whole node if the fetch of the single block we need fails (although we will fetch some of the other blocks anyway for redundancy), which should mean we can do a search in approximately one block per layer.
+
+;Integrate Freemail
+:We need better integrated Freemail, so you can send a private reply to a public message.
+
+;Fix the Pitch Black attack
+:This should have already been fixed.
+
+;Filesharing tools
+:Once Library is working well, basic distributed file search based on WoT would not be all that difficult. This is worth seriously considering.
+
+;[[Multi-Hash Key]]s
+:Redundancy in the top block. Splitfiles (any file that doesn't fit in 32KB compressed) have 100% redundancy - we insert N data blocks, and then another N check blocks, and within a segment (128 blocks), we can reconstruct all the blocks from any 128. But above all this there is usually a single CHK block. While this is probably more popular than the lower blocks, there is still a very real possibility of it getting stuck in a black hole, or being hard to fetch after a while: we initially push data to 24 nodes' caches, but it will only persist in the store on 3 nodes, and they might be offline.  However, there is data to suggest that improvements to inserts can get the same effect but without the disruptive new key type.
+
+;Pause mode
+:and a system tray icon to trigger it. This is popular on uservoice but given the fast bootstrapping we are now seeing on opennet it probably isn't necessary.
+
+;More updater changes and more secure deployment
+:Various ideas for this on the bug tracker e.g. separate the keys needed to activate a release from the actual SSK to insert it.
+
+;Freetalk
+:[[Freetalk]] is now an official plugin, which can be loaded easily. It will eventually be bundled, with the user encouraged to create an identity during or shortly after install. Freetalk requires significant work on optimisations as well as some usability work. Mostly these rest relate to CPU, database and disk usage of Freetalk, in particular WoT and Freetalk need to communicate in an event-driven manner (currently it does a lot of unnecessary database access and can lose identities and then get them back, which is very bad for usability).
+
+:IMHO (Toad), it will be necessary to buffer writes in such a way that transactions can be aggregated while maintaining consistency and the ability to rollback, via a custom IoAdapter. What could be a lot more serious is the effect on the wider Freenet of a lot of WebOfTrust/Freetalk users (a significantly larger userbase than FMS, which we can reasonably expect if we bundle Freetalk). RecentlyFailed request quenching, and new packet format, have been implemented and should help to reduce the overhead of polling. Hopefully we won't need full passive requests just yet.
+
+==More content filters==
+
+;More audio/video filters
+:We need more content filters. Matroska/VP8 would be a good start. Unfortunately getting the documentation for H.264 is rather expensive, so we will probably stick with open formats for now, but VP8 is a huge improvement over Theora. Many organisations inserting video are able to re-encode it without too much trouble. Also, sajack's work includes the beginnings of a playback UI initially capable of streaming and which could be extended to play back only those parts we've downloaded i.e. skip segments that didn't download. We also need a filter for FLAC.
+
+;Other filters
+:PDF files are really important for e.g. leaked documents. They are also potentially compromising on many different levels. A basic PDF filter sufficient for most purposes could probably be implemented relatively easily, although full support would be a fairly large project (the spec is monstrous!). OpenOffice files and so on might be a possibility but would be a big job. Javascript filtering is possible in theory, see the jobs page, but would be a huge task and not without residual risk.
 
 =See also=
 
