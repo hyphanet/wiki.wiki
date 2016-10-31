@@ -156,4 +156,4 @@ Tahrir is a sister project to Freenet, incorporating some of the same ideas, alt
 
 == How to sign up ==
 
-You can sign up between Marth 10th and March 21st on [https://google-melange.appspot.com/ the Google Summer of Code page].
+You can sign up between March 10th and March 21st on [https://google-melange.appspot.com/ the Google Summer of Code page].
