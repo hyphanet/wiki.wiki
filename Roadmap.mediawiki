@@ -162,6 +162,31 @@ Proposed point release focusing on darknet: security, usability, functionality. 
 ;[[Transport plugins]]
 :Worth seriously considering, very popular on uservoice. No real security gain except on darknet though, and probably quite a bit of work.
 
+=1.0=
+
+==Important work==
+
+;Lots of debugging!
+
+;Consider a proper, separated, clean, stable plugins API.
+
+;Lots of work on the UI.
+
+;More content filters if possible.
+
+=Post-1.0=
+
+==Possible features==
+
+;Plugin sandboxing
+:This is probably post-1.0.
+
+;Javascript filtering
+:This is probably post-1.0 - or never (given that securing Javascript is an open research question).
+
+;Long-term requests with offline support
+:This *might* be post-1.0. It could build upon the [https://d6.gnutella2.info/freenet/USK@MYLAnId-ZEyXhDGGbYOa1gOtkZZrFNTXjFl1dibLj9E,Xpu27DoAKKc8b0718E-ZteFrGqCYROe7XBBJI57pB4M,AQACAAE/Shoeshop/2/ shoeshop plugin].
+
 
 =See also=
 
