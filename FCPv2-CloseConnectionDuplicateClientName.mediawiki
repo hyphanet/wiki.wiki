@@ -1,0 +1,10 @@
+{{FCP}}
+
+==CloseConnectionDuplicateClientName==
+
+Indicates that this connection is being closed because another connection has been opened with the same client Name. The latter takes precedence, because the reason it was opened might be that the first connection was broken.
+
+==Example==
+
+ CloseConnectionDuplicateClientName
+ EndMessage
