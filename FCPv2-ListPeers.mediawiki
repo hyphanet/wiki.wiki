@@ -1,0 +1,41 @@
+{{FCP}}
+
+'''ListPeers''' asks the Freenet node for a list of other Freenet nodes connected directly to you ([[Peer]]s).
+
+This message is replied to using [[FCPv2-Peer|Peer]].
+
+==Example==
+
+ ListPeers
+ WithMetadata=true
+ WithVolatile=false
+ EndMessage
+
+==Details==
+
+{|class="sortable wikitable" border="1" cellspacing="0" cellpadding="4"
+|-
+!Field
+!Possible values
+!Mandatory
+!Default
+!Description
+|-
+|Identifier
+|
+|no
+|
+|Identifier for the request; this lets you match the Peer reply to this request.
+|-
+|WithMetadata
+|[true,'''false''']
+|no
+|false
+|If true, the metadata subtree be included in the returned fieldset for each peer
+|-
+|WithVolatile
+|[true,'''false''']
+|no
+|false
+|If true, the volatile status information will be included in the returned fieldset for each peer
+|}
