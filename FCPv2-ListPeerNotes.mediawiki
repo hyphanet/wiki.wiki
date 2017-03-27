@@ -1,0 +1,27 @@
+{{FCP}}
+
+'''ListPeerNotes''' lists the peer notes for a given peer of your Freenet node.
+
+This message is replied to with [[FCPv2-PeerNote|PeerNote]] and finished with [[FCPv2-EndListPeerNotes|EndListPeerNotes]].
+
+==Example==
+
+ ListPeerNotes
+ NodeIdentifier=[UB] UberNode
+ EndMessage
+
+==Details==
+{|class="sortable wikitable" border="1" cellspacing="0" cellpadding="4"
+|-
+!Field
+!Possible values
+!Mandatory
+!Default
+!Description
+|-
+|NodeIdentifier
+|<nowiki><name> | <identity> | <ip>:<port></nowiki>
+|yes
+|
+|The node name, identity or IP:port pair of the peer to list the peer notes of.
+|}
