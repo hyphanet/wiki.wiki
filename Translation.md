@@ -48,6 +48,7 @@ Please add yourself to the list if you start working on a translation.
 | Japanese  | koriiroxx on Freenode <korii.roxx@gmail.com> | Started |
 | Norwegian | ??                                           | ??      |
 | Polish    | ??                                           | ??      |
+| Portuguese| manuelarodsilva <manuela.silva@sky.com       | 43%     |
 | Russian   | NightAn <rdp21122012@gmail.com>              | ??      |
 | Slovak    | ??                                           | ??      |
 | Swedish   | ??                                           | ??      |
