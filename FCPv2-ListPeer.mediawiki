@@ -1,0 +1,41 @@
+{{FCP}}
+
+'''ListPeer''' asks the Freenet node for the details of a given Freenet node connected directly to it (in a [[FCPv2-Peer|Peer]] message). If the node can not find the requested node, an [[FCPv2-UnknownNodeIdentifier|UnknownNodeIdentifier]] message is sent.
+
+==Example (build 1134)==
+
+ ListPeer
+ NodeIdentifier=[UB] UberNode
+ WithVolatile=false
+ WithMetadata=true
+ EndMessage
+
+==Details==
+{|class="sortable wikitable" border="1" cellspacing="0" cellpadding="4"
+|-
+!Field
+!Possible values
+!Mandatory
+!Default
+!Description
+|-
+|NodeIdentifier
+|<nowiki><name>|<identity>|<ip>:<port></nowiki>
+|yes
+|
+|The node name (except for [[Opennet]] peers), identity or IP:port pair of the peer to be modified.
+|-
+|WithMetadata
+|[true,'''false''']
+|no
+|false
+|When true, additional metadata is added to the output of the Peer reply sent by the node.
+|-
+|WithVolatile
+|[true,'''false''']]
+|no
+|false
+|When true, additional volatile data is added to the output of the Peer reply sent by the node.
+|}
+
+See [[FCPv2-Peer|Peer]] for the corresponding reply.
