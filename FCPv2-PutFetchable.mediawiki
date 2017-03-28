@@ -1,0 +1,11 @@
+{{FCP}}
+
+'''PutFetchable''' is sent from the Freenet node to a client program and indicates the partial completion of an insert: Enough data has been inserted into Freenet that the key should now be fetchable. The [[URI]] should be present.
+
+==Example==
+
+ PutFetchable
+ Global=true
+ Identifier=My Identifier
+ URI=KSK@blah
+ EndMessage
