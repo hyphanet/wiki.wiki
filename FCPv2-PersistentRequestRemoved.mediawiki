@@ -20,11 +20,11 @@
 |-
 |Identifier
 |
-|{{Yes}}
+|yes
 |
 |-
 |Global
 |[true,false]
-|{{Yes}}
+|yes
 |
 |}
