@@ -1,0 +1,15 @@
+{{FCP}}
+
+'''SSKKeypair''' is a message sent from the Freenet node to a client program in response to the client issuing a {{Lsib|GenerateSSK}} command.
+
+==Example==
+
+ SSKKeypair
+ InsertURI=freenet:SSK@AKTTKG6YwjrHzWo67laRcoPqibyiTdyYufjVg54fBlWr,AwUSJG5ZS-FDZTqnt6skTzhxQe08T-fbKXj8aEHZsXM/
+ RequestURI=freenet:SSK@BnHXXv3Fa43w~~iz1tNUd~cj4OpUuDjVouOWZ5XlpX0,AwUSJG5ZS-FDZTqnt6skTzhxQe08T-fbKXj8aEHZsXM,AQABAAE/
+ Identifier=My Identifier from GenerateSSK
+ EndMessage
+
+The <code>InsertURI</code> contains the private key, it is the [[URI]] you should use when inserting.
+The <code>RequestURI</code> contains the public key, it is the [[URI]] you should distribute for people to request from.
+It is possible to quickly go from the private key to the public key (by [[FCPv2/ClientPut|inserting]] something with <code>GetCHKOnly=true</code> with the <code>privkey</code>, the node will tell you the corresponding pubkey request URI) but not vice versa.
