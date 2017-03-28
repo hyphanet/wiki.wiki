@@ -1,0 +1,12 @@
+{{FCP}}
+
+'''DataFound''' indicates a successful fetch of the key, but does not actually include the data.
+
+==Example==
+
+ DataFound
+ Global=true // only shown if true
+ Identifier=Request Number One
+ Metadata.ContentType=text/plain;charset=utf-8
+ DataLength=37261
+ EndMessage
