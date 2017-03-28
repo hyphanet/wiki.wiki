@@ -1,0 +1,34 @@
+{{FCP}}
+
+'''TestDDAResponse''' should be sent *AFTER* a {{Lsib|TestDDAReply}} message is received. The node will respond with a {{Lsib|TestDDAComplete}} message.
+
+==Example==
+
+ TestDDAResponse
+ Directory=/tmp/
+ ReadContent=Content read from the  "read" file
+ EndMessage
+
+==Details==
+{|class="sortable wikitable" border="1" cellspacing="0" cellpadding="4"
+|-
+!Field
+!Possible values
+!Mandatory
+!Description
+|-
+|Directory
+|Arbitrary string, on one line... 
+|{{Yes}}
+|It has to be the same as the one sent in {{Lsib|TestDDARequest}}. The directory files you want to access reside in. The node will send a protocol error error code if it doesn't know about it.
+|-
+|ReadContent
+|UTF8 String
+|{{Yes}} if WantRead has been specified
+|The content of the file your client has read from the ReadFilename
+|}
+
+==Implementation Notes==
+The FCP client *HAS TO* clean up the files it creates; The node will cleanup files it has created.
+You can retry to enable [[DDA]] requests more than once for either the same or a different directory. Only last test result will be taken into account.
+If you enabled <code>WantWriteAccess</code> your FCP client should have created the file *before* you send this message.
