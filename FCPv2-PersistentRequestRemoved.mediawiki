@@ -1,0 +1,30 @@
+{{FCP}}
+
+'''PersistentRequestRemoved''' a response from the node replying to a [[FCPv2/RemoveRequest|RemoveRequest/RemovePersistentRequest]] message, and confirming that the request was removed from either the global queue or from the local queue.
+
+==Example==
+
+ PersistentRequestRemoved
+ Identifier=My Identifier
+ Global=true
+ EndMessage
+
+==Details==
+
+{|class="sortable wikitable" border="1" cellspacing="0" cellpadding="4"
+|-
+!Field
+!Possible values
+!Always sent
+!Description
+|-
+|Identifier
+|
+|{{Yes}}
+|
+|-
+|Global
+|[true,false]
+|{{Yes}}
+|
+|}
