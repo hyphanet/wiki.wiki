@@ -1,0 +1,8 @@
+{{FCP}}
+
+'''EndListPersistentRequests''' indicates the end of a list of persistent requests that was initiated by a {{Lsib|ListPersistentRequests}} message.
+
+==Example==
+
+ EndListPersistentRequests
+ EndMessage
