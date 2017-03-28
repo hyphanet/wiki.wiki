@@ -1,0 +1,27 @@
+{{FCP|PersistentPutDir.java}}
+
+'''PersistentPutDir''' is the message returned for a {{Lsib|ClientPutDiskDir}} or {{Lsib|ClientPutComplexDir}} message, or when the client sends a {{Lsib|ListPersistentRequests}} message. It is similar to {{Lsib|PersistentPut}}, for obvious reasons.
+
+==Example==
+
+ PersistentPutDir
+ Identifier=Insert-1
+ URI=CHK@
+ Verbosity=0
+ PriorityClass=1
+ Global=false
+ MaxRetries=3
+ Files.2.Filename=/root/something.txt
+ Files.2.Name=something.txt
+ Files.2.DataLength=5035
+ Files.2.UploadFrom=disk
+ Files.2.Metadata.ContentType=text/plain
+ Files.0.Name=hello.txt
+ Files.0.DataLength=6
+ Files.0.UploadFrom=direct
+ Files.0.Metadata.ContentType=text/plain
+ Files.1.Name=goodbye.txt
+ Files.1.DataLength=8
+ Files.1.UploadFrom=direct
+ Files.1.Metadata.ContentType=text/plain
+ EndMessage
