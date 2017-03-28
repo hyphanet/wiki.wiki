@@ -1,0 +1,13 @@
+{{FCP}}
+
+'''PersistentRequestModified''' is the node replying to a {{Lsib|ModifyPersistentRequest}} message, and confirming the modified values. <code>Identifier</code> is the identifier of the modified request, <code>Global</code> indicates if the request is on the global queue (<code>Global=true</code>) or on a local queue (<code>Global=false</code>).
+<code>ClientToken</code> and [[FCPv2#Priority classes|<code>PriorityClass</code>]] are optional and are only set for values that were really changed. At least one of them is set in the message. If one of them is omitted then this value did not change, compared to the old value that was contained in a {{Lsib|PersistentGet}} or {{Lsib|PersistentPut}} message.
+
+==Example==
+
+ PersistentRequestModified
+ Identifier=My Identifier
+ Global=true
+ ClientToken=new client token
+ PriorityClass=5
+ EndMessage
