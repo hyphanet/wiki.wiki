@@ -1,6 +1,6 @@
 {{FCP}}
 
-'''TestDDAComplete''' is a message from a node initiated by a {{Lsib|TestDDAResponse}} message from the client.  Temporary files the node has created will be cleaned up. The client has to take care of his belongings.
+'''TestDDAComplete''' is a message from a node initiated by a [[FCPv2/TestDDAResponse|TestDDAResponse]] message from the client.  Temporary files the node has created will be cleaned up. The client has to take care of his belongings.
 
 ==Example==
 
