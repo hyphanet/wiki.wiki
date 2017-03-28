@@ -1,0 +1,9 @@
+{{FCP}}
+'''StartedCompression''' indicates that your Freenet node has started an attempt to compress the data with the specified codec.
+
+==Example==
+
+ StartedCompression
+ Identifier=Insert-1
+ Codec=0
+ EndMessage
