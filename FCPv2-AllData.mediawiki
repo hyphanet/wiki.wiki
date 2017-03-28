@@ -2,9 +2,9 @@
 
 '''AllData''' is a message from the node returning data from the node.
 
-For a {{Lsib|ClientGet}} with <code>ReturnType=direct</code>, the data is returned directly to the client, all at once, using the '''AllData''' message. Obviously in many situations this will not be desirable, hence the other ReturnType options.
+For a [[FCPv2/ClientGet|ClientGet]] with <code>ReturnType=direct</code>, the data is returned directly to the client, all at once, using the '''AllData''' message. Obviously in many situations this will not be desirable, hence the other ReturnType options.
 
-Persistent direct requests will not send this immediately on completion of the request; see {{Lsib|GetRequestStatus}}.
+Persistent direct requests will not send this immediately on completion of the request; see [[FCPv2/GetRequestStatus|GetRequestStatus]].
 
 ==Example==
 
