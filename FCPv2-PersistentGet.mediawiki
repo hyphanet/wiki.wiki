@@ -1,6 +1,6 @@
 {{FCP|PersistentGet.java}}
 
-'''PersistentGet''' is a message from the node replying to a {{Lsib|ClientGet}} message, confirming the details of the request (possibly for clients other than the one that issued the {{Lsib|ClientGet}}, if it is on the {{Lsct|FCPv2|Persistence and the Global Queue|global queue}}).
+'''PersistentGet''' is a message from the node replying to a [[FCPv2/ClientGet|ClientGet]] message, confirming the details of the request (possibly for clients other than the one that issued the [[FCPv2/ClientGet|ClientGet]], if it is on the [[FCPv2#Persistence and the Global Queue|global queue]]).
 
 ==Example==
 
@@ -31,49 +31,49 @@
 |-
 |[[URI]]
 |align="left"|A freenet URI
-|{{Yes}}
+|yes
 |
 |
 |The URI of the Freenet file being downloaded e.g. KSK@gpl.txt.
 |-
 |Identifier
 |align="left"|Arbitrary text
-|{{Yes}}
+|yes
 |
 |
 |A string to uniquely identify to the client the file you are receiving.
 |-
 |[[FCPv2#Verbosity Bitmask|Verbosity]]
 |align="left"|Bitmask
-|{{No}}
+|no
 |0
 |
 |
 *0: report when complete
-*1: {{lsub|..|SimpleProgress}} messages
-*2: {{lsub|..|SendingToNetwork}} messages
-*4: {{lsub|..|CompatibilityMode}} messages (since 1255)
-*8: {{lsub|..|ExpectedHashes}} messages (since 1255)
-*32: {{lsub|..|ExpectedMIME}} messages (since 1307)
-*64: {{lsub|..|ExpectedDataLength}} messages (since 1307)
+*1: [[FCPv2/SimpleProgress|SimpleProgress]] messages
+*2: [[FCPv2/SendingToNetwork|SendingToNetwork]] messages
+*4: [[FCPv2/CompatibilityMode|CompatibilityMode]] messages (since 1255)
+*8: [[FCPv2/ExpectedHashes|ExpectedHashes]] messages (since 1255)
+*32: [[FCPv2/ExpectedMIME|ExpectedMIME]] messages (since 1307)
+*64: [[FCPv2/ExpectedDataLength|ExpectedDataLength]] messages (since 1307)
 |-
 |MaxSize
 |align="left"|A positive integer
-|{{No}}
+|no
 |
 |
 |Maximum size of returned data in bytes.
 |-
 |MaxRetries
 |align="left"|An integer, -1 to ?
-|{{No}}
+|no
 |0
 |
 |Number of times the node will automatically retry to get the data. -1 means retry forever, and will use [[ULPR]]s to maintain the request efficiently.
 |-
 |[[FCPv2#Priority classes|PriorityClass]]
 |align="left"|[0..'''4'''..6]
-|{{No}}
+|no
 |4 (Bulk offline splitfile fetches, usually to disk)
 |
 |How to prioritize the download.
@@ -82,74 +82,74 @@
 |-
 |[[FCPv2#Persistence and the Global Queue|PersistenceType]]
 |align="left"|['''connection''',reboot,forever]
-|{{No}}
+|no
 |connection
 |
 |Whether the download stays on the queue across new client connections, Freenet restarts, or forever. (Duplicated as PersistenceType for backward compatibility; that will be removed eventually).
 |-
 | Persistence
 |align="left"|['''connection''',reboot,forever]
-|{{No}}
+|no
 |connection
 |
 |Duplicate of attribute Persistance for backward compatibility; will be removed eventually
 |-
 |ClientToken
 |align="left"|An arbitrary string
-|{{No}}
+|no
 |
 |
-|Arbitrary string that the client set in {{lsub|..|ClientGet}}, to record its own state e.g. what to do with the download (note that you should not rely on this for security as other clients might be able to change it).
+|Arbitrary string that the client set in [[FCPv2/ClientGet|ClientGet]], to record its own state e.g. what to do with the download (note that you should not rely on this for security as other clients might be able to change it).
 |-
 |Global
 |align="left"|[true,'''false''']
-|{{No}}
+|no
 |false
 |
 |Whether the download is visible on the global queue or not.
 |-
 |Started
 |align="left"|[true,'''false''']
-|{{No}}
+|no
 |false
 |
 |Whether the download has started yet.
 |-
 |ReturnType
 |align="left"|['''direct''',disk,none]
-|{{No}}
+|no
 |direct
 |
 |
-*<span style="color:green">direct</span>: return the data directly to the client via an {{lsub|..|AllData}} message, once we have all of it. (For persistent requests, the client will get a {{lsub|..|DataFound}} message but must send a {{lsub|..|GetRequestStatus}} to ask for the {{lsub|..|AllData}}).
+*<span style="color:green">direct</span>: return the data directly to the client via an [[FCPv2/AllData|AllData]] message, once we have all of it. (For persistent requests, the client will get a [[FCPv2/DataFound|DataFound]] message but must send a [[FCPv2/GetRequestStatus|GetRequestStatus]] to ask for the [[FCPv2/AllData|AllData]]).
 *<span style="color:green">none</span>: don't return the data at all, just fetch it to the node and tell the client when we have finished.
-*<span style="color:green">disk</span>: write the data to disk.  If you download to disk, you have to do a {{lsub|..|TestDDARequest}}.
+*<span style="color:green">disk</span>: write the data to disk.  If you download to disk, you have to do a [[FCPv2/TestDDARequest|TestDDARequest]].
 *In the future, <span style="color:green">chunked</span> may also be supported (return it in segments as they are ready), but this is not yet implemented. 
 |-
 |BinaryBlob
 |align="left"|[true,'''false''']
-|{{No}}
+|no
 |
 |
 |If true, return the data blocks required to fetch this site as a [[binary blob]] (.fblob) file.
 |-
 |RealTime
 |align="left"|[true,'''false''']
-|{{No}}
+|no
 |false
 |
 |Whether to fetch the data with the [[real-time flag]] set to realtime (true) or bulk (false). (since 1311)
 |-
 |Filename
 |align="left"|A filename with full path
-|{{Yes}}
+|yes
 |
 |<code>ReturnType</code> is <span style="color:green">disk</span>
 |Name and path of the file where the download is to be stored.
 |-
 |TempFilename
 |A filename with full path
-|{{No}}
+|no
 |
 |<code>ReturnType</code> is <span style="color:green">disk</span>
 |Name and path of a temporary file where the partial download is to be stored.
