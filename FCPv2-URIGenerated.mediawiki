@@ -1,0 +1,10 @@
+{{FCP}}
+
+'''URIGenerated''' indicates the final [[URI]] of the data inserted; this may not be the same as the original URI, which could have been '''[[Content Hash Key|CHK]]@''' ("insert this as a CHK and tell me what its CHK is"), or an [[SSK]] using a private key.
+
+==Example==
+
+ URIGenerated
+ Identifier=hello
+ URI=freenet:KSK@something-1-2
+ EndMessage
