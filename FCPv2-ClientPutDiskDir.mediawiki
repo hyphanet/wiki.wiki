@@ -10,7 +10,7 @@
  CHK@NOSdw7FF88S....4BgOPxSPqv~bNg7YsgM,AAEC--8/subdir/file4.ogg
  CHK@NOSdw7FF88S....4BgOPxSPqv~bNg7YsgM,AAEC--8/foo/bar/file5.pdf
 
-Most of the fields below have the same usage as in {{Lsib|ClientPut}}.
+Most of the fields below have the same usage as in [[FCPv2/ClientPut|ClientPut]].
 
 ==Example==
 
@@ -44,15 +44,15 @@ Most of the fields below have the same usage as in {{Lsib|ClientPut}}.
 |-
 |Identifier
 |Arbitrary text string
-|{{Yes}}
+|yes
 |
 |This is just for client to be able to identify files that have been inserted.
 |-
 |[[FCPv2#Persistence and the Global Queue|Global]]
 |[true,'''false''']
-|{{No}}
+|no
 |false
-|Whether the insert is visible on the global queue or not. If you set this as true, you should probably do a {{lsub|..|WatchGlobal}}, or you won't get any {{lsub|..|PutSuccessful}} / {{lsub|..|PutFailed}} message
+|Whether the insert is visible on the global queue or not. If you set this as true, you should probably do a [[FCPv2/WatchGlobal|WatchGlobal]], or you won't get any [[FCPv2/PutSuccessful|PutSuccessful]] / [[FCPv2/PutFailed|PutFailed]] message
 |-
 |[[URI]]
 |
@@ -61,77 +61,77 @@ Most of the fields below have the same usage as in {{Lsib|ClientPut}}.
 	<span style="color:green">SSK@<i>privateKey/docname-1</i></span><br/>
 	<span style="color:green">USK@<i>privateKey/docname/0/</i></span>
   
-|{{Yes}}
+|yes
 |
 |The type of key to insert. When inserting an [[SSK]] key, you explicitly specifiy the version number. For a [[USK]] key, use a zero and it should automatically use the correct version number.
 |-
 |ClientToken
 |Arbitrary string
-|{{No}}
+|no
 |
-|Returned to the client in the {{lsub|..|PersistentPut}} message if this is a persistent request.
+|Returned to the client in the [[FCPv2/PersistentPut|PersistentPut]] message if this is a persistent request.
 |-
 |Codecs
 |a comma separated list of either names or ids
-|{{No}}
+|no
 |
-|The node will try to compress the data with the given codec(s).  If more then one codec is given the node will try to find the best in the given order.  The node tells the supported codecs in the {{lsub|..|NodeHello}} message.  This setting was introduced in 1231.
+|The node will try to compress the data with the given codec(s).  If more then one codec is given the node will try to find the best in the given order.  The node tells the supported codecs in the [[FCPv2-NodeHello|NodeHello]] message.  This setting was introduced in 1231.
 |-
 |DontCompress
 |[true,'''false''']
-|{{No}}
+|no
 |false
 |Hint to node: don't try to compress the data, it's already compressed
 |-
 |Filename
 |
-|{{Yes}}
+|yes
 |
 |The absolute name of the directory that is to be inserted
 |-
 |GetCHKOnly
 |[true,'''false''']
-|{{No}}
+|no
 |false
 |If set to true, it won't actually insert the data, just return the key it would generate.  If the key is [[USK]], you may want to transform it into a [[SSK]] to prevent the node spending time searching for an unused index.
 |-
 |MaxRetries
 |align="left"|Integer -1 to 999999+?
-|{{No}}
+|no
 |0
 |Number of times to retry if the first time doesn't work. -1 means retry forever.
 |-
 |[[FCPv2#Priority classes|PriorityClass]]
 |[0..'''2'''..6]
-|{{No}}
+|no
 |2 (Semi-interactive priority class)
 |How to prioritize the insert.
 |-
 |Verbosity
 |Bitmask
-|{{No}}
+|no
 |0
-|Allows additional insertion status updates beyond the standard {{lsub|..|PutSuccessful}} and {{lsub|..|PutFailed}} updates.
-*bit 0: send {{lsub|..|SimpleProgress}} messages
-*bit 3: send {{lsub|..|ExpectedHashes}} message
-*bit 8: send {{lsub|..|PutFetchable}} message
-*bit 9: send {{lsub|..|StartedCompression}} and {{lsub|..|FinishedCompression}} messages
+|Allows additional insertion status updates beyond the standard [[FCPv2/PutSuccessful|PutSuccessful]] and [[FCPv2/PutFAiled|PutFailed]] updates.
+*bit 0: send [[FCPv2/SimpleProgress|SimpleProgress]] messages
+*bit 3: send [[FCPv2/ExpectedHashes|ExpectedHashes]] message
+*bit 8: send [[FCPv2/PutFetchable|PutFetchable]] message
+*bit 9: send [[FCPv2/StartedCompression|StartedCompression]] and [[FCPv2/FinishedCompression|FinishedCompression]] messages
 |-
 |[[FCPv2#Persistence and the Global Queue|Persistence]]
 |['''connection''',reboot,forever]
-|{{No}}
+|no
 |connection
 |Whether the insert stays on the queue across new client connections, Freenet restarts, or forever
 |-
 |TargetFilename
 |A filename (no slashes)
-|{{No}}
+|no
 |<code>site</code>
 |Filename to be appended to a [[Content Hash Key|CHK]] insert. Technically it creates a one-file manifest with this filename pointing to the file being uploaded. Ignored for all types other than CHK since other types have human-readable filenames anyway. Empty means no filename.
 |-
 |EarlyEncode
 |[true,'''false''']
-|{{No}}
+|no
 |false
 |See [[EarlyEncode]]
 |-
@@ -143,67 +143,67 @@ Most of the fields below have the same usage as in {{Lsib|ClientPut}}.
 |-
 |ExtraInsertsSingleBlock
 |Integer >= 0
-|{{No}}
+|no
 |2 (from 1297)
 |Insert single blocks (not blocks above splitfiles, and not blocks in splitfiles) additional times. Testing has shown that a value of 2 (3 inserts total) can dramatically improve data persistence. We are still trying to figure out why.
 |-
 |ExtraInsertsSplitfileHeaderBlock
 |Integer >=0
-|{{No}}
+|no
 |2
 |Insert blocks above splitfiles additional times. E.g. the CHK at the top of a splitfile, the CHK you actually fetch, is a single block. The splitfile itself has redundancy but the top block doesn't. So we insert it multiple times (3 by default) to improve the number of nodes it gets stored on. Tests show this dramatically improves data persistence, we are still trying to figure out why.
 |-
 |CompatibilityMode
 |[COMPAT_CURRENT, COMPAT_1250_EXACT, COMPAT_1250, COMPAT_1251, COMPAT_1255, COMPAT_1468]
-|{{No}}
+|no
 |COMPAT_CURRENT
 |Insert the data in a way that is identical to how older nodes inserted it, not taking advantage of improvements in the metadata format, so that we can generate the same CHK and do reinserts, so that the old keys still work. COMPAT_1250 actually uses the 1251 version of even segment splitting, but doesn't add an extra block to smaller segments (so doesn't cause pre-1250 nodes to crash); COMPAT_1250_EXACT inserts segments of exactly 128 blocks except for the last one, so inserts exactly the same as older nodes. 1251 introduces even segment splitting (with extra blocks for sub-128 block segments), 1254 introduces better even segment splitting and a variety of other changes e.g. hashes, single splitfile key. It is likely that 1255 will include further metadata changes for large files.
 |-
 |LocalRequestOnly
 |['''true''',false]
-|{{No}}
+|no
 |False
 |If true, data will be inserted into the datastore, not sent to the network. Only useful for testing, as nobody will be able to find the data; also unsafe in that it inserts local content directly to your store.
 |-
 |OverrideSplitfileCryptoKey
 |256 bit key in hex
-|{{No}}
+|no
 |
 |If set, the bottom layer of any splitfiles inserted will be encrypted using this key, rather than a key derived from the hash of the content. This is useful for reinserting data that was inserted to an SSK. SSKs automatically use a random key for the bottom layer splitfile as of 1254, unless CompatibilityMode is set to an earlier version. Note that upper layers (i.e. multi-level metadata) are still encrypted according to the data hash; they are not predictable so there is no need to complicate matters.
 |-
 |RealTimeFlag
 |align="left"|[true,'''false''']
-|{{No}}
+|no
 |false
 |Whether to fetch the data with the [[real-time flag]] set to realtime (true) or bulk (false). (since 1311)
 |-
 |AllowUnreadableFiles
 |[true,'''false''']
-|{{No}}
+|no
 |false
-|If <code>false</code>, unreadable files (e.g. files with insufficient permissions) are skipped; if <code>true</code>, unreadable files will result in a {{Lsib|ProtocolError}} with a <code>Code</code> of <code>9</code>.
+|If <code>false</code>, unreadable files (e.g. files with insufficient permissions) are skipped; if <code>true</code>, unreadable files will result in a [[FCPv2/ProtocolError|ProtocolError]] with a <code>Code</code> of <code>9</code>.
 |-
 |includeHiddenFiles
 |[true,'''false''']
-|{{No}}
+|no
 |false
 |Whether to include hidden files or not. On UNIX systems files with a leading dot (<code>.</code>) are hidden, on Windows systems files can have special attributes.
 |-
 |DefaultName
 |
-|{{No}}
+|no
 |auto-detected
 |The name of the file to return when the empty path (<code>SSK@key/site-edition/</code>) is requested, comparable to an <code>index.html</code> on a normal web server. If none is specified, <code>index.html</code>, <code>index.htm</code>, <code>default.html</code>, and <code>default.htm</code> are searched for in the inserted directory, first case-sensitive, then case-insensitive; the first one to be found is used. Otherwise there will be no default file, and users with a browser will receive an error page.
 |-
 |WriteToClientCache
 |[true, false]
-|{{No}}
+|no
 |false
 |
 |-
 |IgnoreUSKDatehints
 |[true, false]
-|{{No}}
+|no
 |false
 |If <code>true</code>, does not insert USK date hints.
 |}
