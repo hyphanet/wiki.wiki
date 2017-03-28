@@ -1,0 +1,15 @@
+{{FCP}}
+
+'''TestDDAComplete''' is a message from a node initiated by a {{Lsib|TestDDAResponse}} message from the client.  Temporary files the node has created will be cleaned up. The client has to take care of his belongings.
+
+==Example==
+
+ TestDDAComplete
+ Directory=/tmp/
+ ReadDirectoryAllowed=true
+ WriteDirectoryAllowed=true
+ EndMessage
+
+==Implementation notes==
+
+Fields will appear only if the corresponding check has been requested
