@@ -1,0 +1,19 @@
+{{FCP|PersistentPut.java}}
+
+'''PersistentPut''' is a message from the node replying to a {{Lsib|ClientPut}} and confirming the details or the request (possibly for clients other than the one that issued the {{Lsib|ClientPut}}, if it is on the {{Lsct|FCPv2|Persistence and the Global Queue|global queue}})
+
+==Example==
+
+ Identifier=Insert-1
+ URI=CHK@
+ PrivateURI=CHK@
+ Verbosity=0
+ PriorityClass=1
+ UploadFrom=disk
+ Filename=/home/toad/blah.html
+ TargetFilename=blah.html
+ Metadata.ContentType=text/html
+ Global=false
+ DataLength=1024
+ MaxRetries=3
+ EndMessage
