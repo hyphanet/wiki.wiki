@@ -1,0 +1,10 @@
+{{FCP}}
+
+==SendingToNetwork==
+
+This indicates that a download cannot be met entirely from the datastore and requests are being made to fetch blocks from the rest of the Freenet network.
+
+==Example==
+
+ SendingToNetwork
+ EndMessage
