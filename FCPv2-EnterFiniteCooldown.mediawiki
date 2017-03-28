@@ -4,13 +4,11 @@
 
 ==Example==
 
-<code><pre>
-EnterFiniteCooldown
-Identifier=fetch1
-Global=false
-WakeupTime=1302717306123
-End
-</pre></code>
+ EnterFiniteCooldown
+ Identifier=fetch1
+ Global=false
+ WakeupTime=1302717306123
+ End
 
 ==Details==
 
