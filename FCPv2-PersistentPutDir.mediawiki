@@ -1,6 +1,6 @@
 {{FCP|PersistentPutDir.java}}
 
-'''PersistentPutDir''' is the message returned for a {{Lsib|ClientPutDiskDir}} or {{Lsib|ClientPutComplexDir}} message, or when the client sends a {{Lsib|ListPersistentRequests}} message. It is similar to {{Lsib|PersistentPut}}, for obvious reasons.
+'''PersistentPutDir''' is the message returned for a [[FCPv2/ClientPutDiskDir|ClientPutDiskDir]] or [[FCPv2/ClientPutComplexDir|ClientPutComplexDir]] message, or when the client sends a [[FCPv2/ListPersistentRequests|ListPersistentRequests]] message. It is similar to [[FCPv2/PersistentPut|PersistentPut]], for obvious reasons.
 
 ==Example==
 
