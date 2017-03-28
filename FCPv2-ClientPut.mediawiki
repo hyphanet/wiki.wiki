@@ -29,7 +29,7 @@ A filename may be specified using the <code>TargetFilename</code> option. This i
  LocalRequestOnly=false
  EndMessage
 
-{|class="sortable wikitable" border="1" cellspacing="0" cellpadding="4">
+{|class="sortable wikitable" border="1" cellspacing="0" cellpadding="4"
 |-
 !Field
 !Possible values
