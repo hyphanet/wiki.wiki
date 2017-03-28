@@ -1,6 +1,6 @@
 {{FCP}}
 
-'''TestDDAResponse''' should be sent *AFTER* a {{Lsib|TestDDAReply}} message is received. The node will respond with a {{Lsib|TestDDAComplete}} message.
+'''TestDDAResponse''' should be sent *AFTER* a [[FCPv2/TestDDAReply|TestDDAReply]] message is received. The node will respond with a [[FCPv2/TestDDAComplete|TestDDAComplete]] message.
 
 ==Example==
 
@@ -19,12 +19,12 @@
 |-
 |Directory
 |Arbitrary string, on one line... 
-|{{Yes}}
-|It has to be the same as the one sent in {{Lsib|TestDDARequest}}. The directory files you want to access reside in. The node will send a protocol error error code if it doesn't know about it.
+|yes
+|It has to be the same as the one sent in [[FCPv2/TestDDARequest|TestDDARequest]]. The directory files you want to access reside in. The node will send a protocol error error code if it doesn't know about it.
 |-
 |ReadContent
 |UTF8 String
-|{{Yes}} if WantRead has been specified
+|no if WantRead has been specified
 |The content of the file your client has read from the ReadFilename
 |}
 
