@@ -1,0 +1,20 @@
+{{FCP}}
+
+'''TestDDAReply''' is a message from the node initiated by a {{Lsib|TestDDARequest}} message from the client.
+
+You '''MUST''' send a {{Lsib|TestDDAResponse}} message after getting it otherwise the node won't clean up the temporary files it has created.
+
+==Example==
+
+ TestDDAReply
+ Directory=/tmp/
+ ReadFilename=/tmp/testr.tmp
+ WriteFilename=/tmp/testw.tmp
+ ContentToWrite=RANDOM
+ EndMessage
+
+==Details==
+
+If you send a {{Lsib|TestDDARequest}} with <code>WantWriteDirectory=true</code>, then you will have to write <code>ContentToWrite</code> into the file <code>WriteFilename</code> (to prove that you're allowed to write here).
+
+If you send a {{Lsib|TestDDARequest}} with <code>WantReadDirectory=true</code>, then you will have to read <code>ReadFilename</code> (to prove that you're allowed to read here).
