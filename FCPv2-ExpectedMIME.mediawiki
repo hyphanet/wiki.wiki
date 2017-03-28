@@ -1,0 +1,11 @@
+{{FCP}}
+
+'''ExpectedMIME''' is sent when we have a reasonable idea what the final MIME type of the data we are downloading will be. This is wrong occasionally.
+
+==Example==
+
+ ExpectedMIME
+ Identifier=Fetch-1
+ Global=true
+ Metadata.ContentType=text/plain
+ EndMessage
