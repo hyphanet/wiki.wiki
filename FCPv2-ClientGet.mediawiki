@@ -2,7 +2,7 @@
 
 ==ClientGet==
 
-After a '''ClientGet''' the node will respond with a {{Lsib|PersistentGet}} message (also you can receive this message if you are watching the {{Lsct|FCPv2|Persistence and the Global Queue|global queue}} and another node send this message).
+After a '''ClientGet''' the node will respond with a [[FCPv2/PersistentGet|PersistentGet]] message (also you can receive this message if you are watching the [[FCPv2#Persistence and the Global Queue|global queue]] and another node send this message).
 
 ==Example==
 
@@ -35,70 +35,70 @@ After a '''ClientGet''' the node will respond with a {{Lsib|PersistentGet}} mess
 |-
 |IgnoreDS
 |align="left"|[true,'''false''']
-|{{No}}
+|no
 |false
 |
 |Do we ignore the datastore? In the old FCP this was called RemoveLocalKey.
 |-
 |DSonly
 |align="left"|[true,'''false''']
-|{{No}}
+|no
 |false
 |
 |Check only in our local datastore for the file i.e. don't ask other nodes if they have the file. (~= htl 0)
 |-
 |[[URI]]
 |align="left"|A freenet URI
-|{{Yes}}
+|yes
 |
 |
 |The URI of the freenet file you want to download e.g. KSK@sample.txt, CHK@zfwLW...Dvs,AAEC--8/
 |-
 |Identifier
 |align="left"|Arbitrary text
-|{{Yes}}
+|yes
 |
 |
 |A string to uniquely identify to the client the file you are receiving.
 |-
 |[[FCPv2#Verbosity Bitmask|Verbosity]]
 |align="left"|Bitmask
-|{{No}}
+|no
 |0
 |
 |
 *0: report when complete
-*1: {{lsub|..|SimpleProgress}} messages
-*2: {{lsub|..|SendingToNetwork}} messages
-*4: {{lsub|..|CompatibilityMode}} messages (since 1255)
-*8: {{lsub|..|ExpectedHashes}} messages (since 1255)
-*32: {{lsub|..|ExpectedMIME}} messages (since 1307)
-*64: {{lsub|..|ExpectedDataLength}} messages (since 1307)
+*1: [[FCPv2/SimpleProgress|SimpleProgress]] messages
+*2: [[FCPv2/SendingToNetwork|SendingToNetwork]] messages
+*4: [[FCPv2/CompatibilityMode|CompatibilityMode]] messages (since 1255)
+*8: [[FCPv2/ExpectedHashes|ExpectedHashes]] messages (since 1255)
+*32: [[FCPv2/ExpectedMIME|ExpectedMIME]] messages (since 1307)
+*64: [[FCPv2/ExpectedDataLength|ExpectedDataLength]] messages (since 1307)
 |-
 |MaxSize
 |align="left"|A positive integer
-|{{No}}
+|no
 |
 |
 |Maximum size of returned data in bytes.
 |-
 |MaxTempSize
 |align="left"|A positive integer
-|{{No}}
+|no
 |
 |
 |Maximum size of intermediary data in bytes.
 |-
 |MaxRetries
 |align="left"|An integer, -1 to ?
-|{{No}}
+|no
 |0
 |
 |Number of times the node will automatically retry to get the data. -1 means retry forever, and will use [[ULPR]]s to maintain the request efficiently.
 |-
 |[[FCPv2#Priority classes|PriorityClass]]
 |align="left"|[0..'''4'''..6]
-|{{No}}
+|no
 |4 (Bulk offline splitfile fetches, usually to disk)
 |
 |How to prioritize the download.
@@ -107,81 +107,81 @@ After a '''ClientGet''' the node will respond with a {{Lsib|PersistentGet}} mess
 |-
 |[[FCPv2#Persistence and the Global Queue|Persistence]]
 |align="left"|['''connection''',reboot,forever]
-|{{No}}
+|no
 |connection
 |
 |Whether the download stays on the queue across new client connections, Freenet restarts, or forever
 |-
 |ClientToken
 |align="left"|An arbitrary string
-|{{No}}
+|no
 |
 |
-|Returned in {{lsub|..|PersistentGet}}, a hint to the client, so the client doesn't need to maintain its own state. [FIXME: how does this differ from Identifier?]
+|Returned in [[FCPv2/PersistentGet|PersistentGet]], a hint to the client, so the client doesn't need to maintain its own state. [FIXME: how does this differ from Identifier?]
 |-
 |Global
 |align="left"|[true,'''false''']
-|{{No}}
+|no
 |false
 |
 |Whether the download is visible on the global queue or not.
 |-
 |ReturnType
 |align="left"|['''direct''',disk,none]
-|{{No}}
+|no
 |direct
 |
 |
-*<span style="color:green">direct</span>: return the data directly to the client via an {{lsub|..|AllData}} message, once we have all of it. (For persistent requests, the client will get a {{lsub|..|DataFound}} message but must send a {{lsub|..|GetRequestStatus}} to ask for the {{lsub|..|AllData}}).
+*<span style="color:green">direct</span>: return the data directly to the client via an [[FCPv2/AllData|AllData]] message, once we have all of it. (For persistent requests, the client will get a [[FCPv2/DataFound|DataFound]] message but must send a [[FCPv2/GetRequestStatus|GetRequestStatus]] to ask for the [[FCPv2/AllData|AllData]]).
 *<span style="color:green">none</span>: don't return the data at all, just fetch it to the node and tell the client when we have finished.
-*<span style="color:green">disk</span>: write the data to disk.  If you download to disk, you have to do a {{lsub|..|TestDDARequest}}.
+*<span style="color:green">disk</span>: write the data to disk.  If you download to disk, you have to do a [[FCPv2/TestDDARequest|TestDDARequest]].
 *In the future, <span style="color:green">chunked</span> may also be supported (return it in segments as they are ready), but this is not yet implemented. 
 |-
 |BinaryBlob
 |align="left"|[true,'''false''']
-|{{No}}
+|no
 |
 |
 |If true, return the data blocks required to fetch this site as a [[binary blob]] (.fblob) file.
 |-
 |FilterData
 |align="left"|[true,'''false''']
-|{{No}}
+|no
 |false
 |
 |Whether to run the fetched content through the content filters.
 |-
 |AllowedMIMETypes
 |List of allowed MIME types (no parameters)
-|{{No}}
+|no
 |
 |
 |If set, only allow certain MIME types in the returned data. If the data is of a MIME type which isn't listed, the request will fail with a <code>WRONG_MIME_TYPE</code> error (code 29) as soon as it realizes this.
 |-
 |Filename
 |align="left"|A filename with full path
-|{{Yes}}
+|yes
 |
 |<code>ReturnType</code> is <span style="color:green">disk</span>
 |Name and path of the file where the download is to be stored.
 |-
 |TempFilename
 |A filename with full path
-|{{No}}
+|no
 |
 |<code>ReturnType</code> is <span style="color:green">disk</span>
 |Name and path of a temporary file where the partial download is to be stored.
 |-
 |RealTimeFlag
 |align="left"|[true,'''false''']
-|{{No}}
+|no
 |false
 |
 |Whether to fetch the data with the [[real-time flag]] set to realtime (true) or bulk (false). (since 1311)
 |-
 |InitialMetadata.DataLength
 |Length of the trailing field in bytes (long)
-|{{No}}
+|no
 |0
 |
 |If nonzero, fetch from metadata instead of from a URI. The metadata will be after the EndMessage/Data, and will be the specified length. (since 1380)
