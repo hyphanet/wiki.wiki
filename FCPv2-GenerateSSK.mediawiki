@@ -1,8 +1,8 @@
 {{FCP}}
 
-'''GenerateSSK''' asks the node to generate us an [[SSK]] keypair. The response will come back in a {{Lsib|SSKKeypair}} message.
+'''GenerateSSK''' asks the node to generate us an [[SSK]] keypair. The response will come back in a [[FCPv2/SSKKeypair|SSKKeypair]] message.
 
-The [[FCPv2/Identifier|Identifier]] does not have to be unique. No {{Lsib|IdentifierCollision}} is send if the identifier collides with the identifier of a get / put request or the identifier of another request to generate a [[SSK]].
+The [[FCPv2/Identifier|Identifier]] does not have to be unique. No [[FCPv2/IdentifierCollision|IdentifierCollision]] is send if the identifier collides with the identifier of a get / put request or the identifier of another request to generate a [[SSK]].
 
 ==Example==
 
@@ -22,7 +22,7 @@ The [[FCPv2/Identifier|Identifier]] does not have to be unique. No {{Lsib|Identi
 |-
 |[[FCPv2/Identifier|Identifier]]
 |String
-|{{No}}
+|no
 |
 |
 |}
