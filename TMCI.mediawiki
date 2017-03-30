@@ -1,3 +1,0 @@
-The '''Text Mode Client Interface''' or TMCI is a simple telnet interface to the node.  It provides easy ways to insert and fetch data, and interact with the node ([[fred]]).  It is mostly used for debugging purposes, though there are some actions that available through TMCI but not [[FCPv2|FCP]].
-
-[[Category:Client]]
