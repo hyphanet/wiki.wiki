@@ -7,4 +7,4 @@ You access a simple manifest using a Freenet key:
 
 A simple manifest is *usually* used for implementing freesites.
 
-See [Freenet Keys](Freenet-Keys "wikilink") and [Containers](Containers "wikilink") for more info. Containers behave the same way as simple manifests and in fact use simple manifests internally, but are a powerful optimization used by the node to speed up inserting and fetching FreeSites.
+See [[Freenet Keys|Freenet-Key]] and [[Containers|Containers]] for more info. Containers behave the same way as simple manifests and in fact use simple manifests internally, but are a powerful optimization used by the node to speed up inserting and fetching FreeSites.
