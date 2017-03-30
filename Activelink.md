@@ -54,4 +54,4 @@ Second, it means that the container file is more widely available, not all visit
 
 As a result, those sites' container files are more popular and therefore better distributed through the network, making them load faster. 
 
-And lastly, when browsing a freesite, the users [[node]] will start checking for updates to the freesite by looking for newer editions of the [USK](Updatable Subspace Key "wikilink").
+And lastly, when browsing a freesite, the users [[node]] will start checking for updates to the freesite by looking for newer editions of the [[Updatable Subspace Key|Updatable-Subspace-Key]].
