@@ -1,6 +1,6 @@
 ## The Freenet Project Wiki
 
-This is a very new migration / rewrite of the Freenet Project [wiki](https://wiki.freenetproject.org), which was a migration of the [old wiki](https://old-wiki.freenetproject.org/). 
+This is a very new migration / rewrite of the older Freenet Project wiki, which was a migration of the [even older wiki](https://old-wiki.freenetproject.org/). 
 
 If you want to help, please see [[contributing to the wiki]] for ideas :)
 
@@ -22,9 +22,9 @@ If you want to help, please see [[contributing to the wiki]] for ideas :)
 
 * [[Building from source]]
 
-* [Freenet Client Protocol (FCP) 2.0](FCPv2 "wikilink")
+* [[Freenet Client Protocol (FCP) 2.0|FCPv2]]
 
-* [Research papers](Papers "wikilink")
+* [[Research papers|Papers]]
 
 * [[Plugin API]]
 
@@ -61,5 +61,5 @@ If you want to help, please see [[contributing to the wiki]] for ideas :)
 ### Links
 
 * [Freenet website](https://www.freenetproject.org/)
-* [Contact us](Contact "wikilink")
+* [[Contact us|Contact]]
 * [Freenet on Github](https://www.github.com/freenet/)
