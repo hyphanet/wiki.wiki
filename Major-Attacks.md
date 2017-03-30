@@ -14,7 +14,7 @@ As far as tracing goes, the other major attack basis is to see lots of requests 
 
 [[MAST]] and some other attacks rely on being able to announce to a chosen target location.
 
-MAST and other "real time" attacks rely on being able to identify blocks when you see them, not after the fact. Hence we insert bulk data as CHKs with random encryption keys, so if the user doesn't do stupid things, the attacker only gets samples for the predictable top block ([SSK](Signed Subspace Key "wikilink")) (of a file or a freesite upload), and chat posts (again SSK).
+MAST and other "real time" attacks rely on being able to identify blocks when you see them, not after the fact. Hence we insert bulk data as CHKs with random encryption keys, so if the user doesn't do stupid things, the attacker only gets samples for the predictable top block ([[SSK|Signed-Subspace-Key]]) (of a file or a freesite upload), and chat posts (again SSK).
 
 ### Blocking
 
