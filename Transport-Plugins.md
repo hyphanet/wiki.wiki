@@ -10,14 +10,14 @@ We would also like it to be able to run over HTTP, in order to jump over applica
 
 And we would like to be able to disguise Freenet traffic as something else. 
 
-Voice over IP (possibly parasitic), streaming (e.g. [RTP](http://en.wikipedia.org/wiki/Real-time_Transport_Protocol), but we'd want to mimic a specific application e.g. RealPlayer), HTTP, [bunnycams](Steganography#Bunnycams "wikilink"), VPN, etc are all of interest. This would mean that [traffic flow analysis](traffic flow analysis "wikilink") is the only way to identify Freenet traffic.
+Voice over IP (possibly parasitic), streaming (e.g. [RTP](http://en.wikipedia.org/wiki/Real-time_Transport_Protocol), but we'd want to mimic a specific application e.g. RealPlayer), HTTP, [[bunnycams|Steganography#Bunnycams]], VPN, etc are all of interest. This would mean that [[traffic flow analysis|Traffic-Flow-Analysis]] is the only way to identify Freenet traffic.
 
-In the long term, it should be possible to run Freenet over [high latency steganographic transports](Steganography "wikilink").
+In the long term, it should be possible to run Freenet over [[high latency steganographic transports|Steganography]].
 
 This will take a fair amount of work.
 
 It should be as easy as reasonably possible to create a transport plugin, the node should do as much as possible of the hard work. Hence we will need a new set of crypto protocols for link setup and packing, unpacking and authenticating messages on a stream-based transport (e.g. TCP); for stream-based transports, we will need support for much smaller packets (see e.g. [message level streams](https://bugs.freenetproject.org/view.php?id=2214)) and the ability to turn off retransmission when registering a packet-based transport plugin (at which point we would also specify acceptable packet size and probably likely latency as well). We will also need the ability to deal with multiple connections between two nodes, and various other things.
 
-This was planned for post-1.0, but its wild popularity on [uservoice](Suggestions "wikilink") suggests quite a number of users need it to get through nasty firewalls.
+This was planned for post-1.0, but its wild popularity on [uservoice](https://freenet.uservoice.com/forums/8861-general) suggests quite a number of users need it to get through nasty firewalls.
 
 Tor has an equivalent mechanism documented [here](https://www.torproject.org/docs/pluggable-transports.html.en).
