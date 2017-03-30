@@ -4,7 +4,7 @@ The address of an SSK site looks something like this (the middle has been choppe
 
     http://127.0.0.1:8888/SSK@CxRxWs...BAAE/mysite-4/
 
-The random-looking text in the middle is a pointer to the public key, and also a symmetric key used for privacy. The **mysite** part is a word chosen by the site creator, and the **4** is the version of the site. The version number is incremented each time you create a new version of the site and insert it into Freenet. We use this approach because it is not currently possible to update data in Freenet, nor is this likely in the near or medium term. [Updateable Subspace Keys](Updateable_Subspace_Key "wikilink") (USKs) make this even more transparent to the end user.
+The random-looking text in the middle is a pointer to the public key, and also a symmetric key used for privacy. The **mysite** part is a word chosen by the site creator, and the **4** is the version of the site. The version number is incremented each time you create a new version of the site and insert it into Freenet. We use this approach because it is not currently possible to update data in Freenet, nor is this likely in the near or medium term. [[Updatable Subspace Keys|Updatable-Subspace-Key]] make this even more transparent to the end user.
 
 Here's an example of an address of a real SSK site in Freenet. It should be a Freenet stress-testing page:
 
@@ -19,7 +19,7 @@ SSK links have largely been superseded by USK links, which are based on SSKs but
 Example
 -------
 
-There are graphical tools like [jSite](jSite "wikilink") to help you easily add freesites to Freenet, but for pedagogical purposes we will use the [telnet interface](TMCI) to show how the process of adding an SSK freesite works step by step.
+There are graphical tools like [[jSite]] to help you easily add freesites to Freenet, but for pedagogical purposes we will use the [[telnet interface|TMCI]] to show how the process of adding an SSK freesite works step by step.
 
 1.  Create a sample directory and give it a name like **mysite**, say, with a few HTML files in it, one called **index.html**.
 2.  Connect to the telnet interface by entering this at a command line: `telnet localhost 2323`
@@ -46,7 +46,7 @@ How SSKs work
 
 1.  The author generates a cryptographic keypair: a **private key** for signing files and a **public key** for verifying the signature.
 2.  The author also generates a single **symmetric key** (one that is used for both encrypting and decrypting).
-3.  When a file is inserted into Freenet, it is encrypted with the **symmetric key** and signed with the **private key**. The signature is stored with the file. Nodes don't store the **symmetric key**, only the **public key** part of the SSK, as an index to the data. This is so they can [plausibly deny](Plausible_deniability "wikilink") knowledge of the data on their node.
+3.  When a file is inserted into Freenet, it is encrypted with the **symmetric key** and signed with the **private key**. The signature is stored with the file. Nodes don't store the **symmetric key**, only the **public key** part of the SSK, as an index to the data. This is so they can [[plausibly deny|Plausible-Deniability]] knowledge of the data on their node.
 4.  The SSK is made up of a **hash** of the **public key**, and the **symmetric key**. The hash of the public key acts as the index to the data for searching purposes. Also, the actual public key is stored with the data. This is so that Freenet nodes can verify the signature when the SSK file comes into their node, and also so that clients can verify the signature when retrieving the file. The symmetric key is so that clients can decrypt the file.
 
 The gory details: algorithms
