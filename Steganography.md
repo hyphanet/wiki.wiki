@@ -1,4 +1,4 @@
-Long term, we need Freenet to be usable in [hostile environments](Hostile Environments "wikilink") where it may be actively attacked. 
+Long term, we need Freenet to be usable in [[Hostile Environments]] where it may be actively attacked. 
 
 This means using [[Darknet]], but it also means that Freenet traffic must be hard to identify through traffic monitoring.
 
@@ -10,7 +10,7 @@ This means using [[Darknet]], but it also means that Freenet traffic must be har
 
 ### Darknet
 
-Freenet 0.5 can also be identified quickly by [node harvesting](Node Harvesting "wikilink"). An attacker can run a hacked node and quickly identify every node, because Freenet 0.5 is strictly an [[Opennet]]. 
+Freenet 0.5 can also be identified quickly by [[node harvesting|Node Harvesting]]. An attacker can run a hacked node and quickly identify every node, because Freenet 0.5 is strictly an [[Opennet]]. 
 
 Freenet 0.7 supports both [[Darknet]] and Opennet functionality, and will warn users when running Opennet that they should get some Darknet peers, or their node will be not only harvestable, but also much easier to attack.
 
@@ -18,13 +18,13 @@ Freenet 0.7 supports both [[Darknet]] and Opennet functionality, and will warn u
 
 Although Freenet 0.7 does not have fixed session bytes, it can still be identified relatively easily, by its packet size, and by the fact that it isn't any other known protocol (obviously this has a significant cost of potentially blocking other traffic).
 
-So, once we have [transport plugins](Transport Plugins "wikilink"), we can have plugins that impersonate specific other traffic types.
+So, once we have [[transport plugins|Transport-Plugins]], we can have plugins that impersonate specific other traffic types.
 
 We can also have "trap-door" transports on TCP. Freenet can for example proxy an HTTP port; normally it goes through to the local webserver, but when the magic word is sent, it turns into a TCP-based FNP connection.
 
 ### Suggestions
 
-At this point, the big threat is [traffic flow analysis](traffic flow analysis "wikilink").
+At this point, the big threat is [[traffic flow analysis|traffic-flow-analysis]].
 
 How do we beat it? 
 
@@ -38,7 +38,7 @@ However I'm not going to take no for an answer. Here are some possibilities:
 
 * Parasitic transports. Using the video stream from a call, but only connecting when a call is actually made, for example.
 
-Physical rendezvous, aka Freenet over [Sneakernet](Sneakernet "wikilink"). Either you carry a which wirelessly exchanges with your peers' PDA when you are in the same room (see Pocket Switched Networking [here](http://www.cl.cam.ac.uk/~ph315/) and [here](http://www.cl.cam.ac.uk/research/srg/netos/haggle/), for example), or you exchange boxes of disks - in person, periodically transporting a whole bunch of boxes, sticking a DVD in a dead letter box, sending them through the mail etc. Flash memory cards have become small, cheap, high capacity, and fast - see [Sneakernet](https://en.wikipedia.org/wiki/Sneakernet).
+Physical rendezvous, aka Freenet over [Sneakernet](https://en.wikipedia.org/wiki/Sneakernet). Either you carry a which wirelessly exchanges with your peers' PDA when you are in the same room (see Pocket Switched Networking [here](http://www.cl.cam.ac.uk/~ph315/) and [here](http://www.cl.cam.ac.uk/research/srg/netos/haggle/), for example), or you exchange boxes of disks - in person, periodically transporting a whole bunch of boxes, sticking a DVD in a dead letter box, sending them through the mail etc. Flash memory cards have become small, cheap, high capacity, and fast.
 
 WiFi, [optical](http://ronja.twibright.org/), laser links etc. Possible to detect of course, but a lot harder to analyse than the commercial internet. Can be highly directional while still being hidden from obvious view. The downside is that even with wifi these things must be highly directional and probably rooftop mounted for good range/performance. And long range is very difficult (possible with high power 802.11a for example, but only because it's licensed!).
 
@@ -46,7 +46,7 @@ A list of existing Steganography Tools: http://steganography.daniellerch.me/p/so
 
 ### A better alternative
 
-Using Freenet traffic himself as steganographic basis. At present, Freenet users are a conspicuous group of people, who have one problem or another with the locally valid laws. Freenet needs a legal main use. [integration into operating systems](OS Integration "wikilink") may create this legal main use. By increasing data security, Freenet has the opportunity to become a wildly accepted computer technology.
+Using Freenet traffic himself as steganographic basis. At present, Freenet users are a conspicuous group of people, who have one problem or another with the locally valid laws. Freenet needs a legal main use. [[integration into operating systems|OS-Integration]] may create this legal main use. By increasing data security, Freenet has the opportunity to become a wildly accepted computer technology.
 
 ### Possible transports
 
