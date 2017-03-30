@@ -1,10 +1,10 @@
 A plugin for Freenet that implements a social network (modeled after Facebook) on top of Freenet.
 
-Sone requires the [Web of Trust](Web Of Trust "wikilink") plugin to discover other users, so make sure it is loaded before running Sone. The current version of Sone (**0.9.5**) requires at least version 1468 of Freenet!
+Sone requires the [[Web Of Trust]] plugin to discover other users, so make sure it is loaded before running Sone. The current version of Sone (**0.9.5**) requires at least version 1468 of Freenet!
 
 ### FCP Interface
 
-Since version 0.6.5 Sone features an FCP interface that can be used by arbitrary applications to access Sone. As per usual, FCP requests to a plugin have to be sent using the [FCPPluginMessage](FCPv2/FCPPluginMessage "wikilink") message, using a `PluginName` of `net.pterodactylus.sone.main.SonePlugin`.
+Since version 0.6.5 Sone features an FCP interface that can be used by arbitrary applications to access Sone. As per usual, FCP requests to a plugin have to be sent using the [[FCPPluginMessage|FCPv2-FCPPluginMessage]] message, using a `PluginName` of `net.pterodactylus.sone.main.SonePlugin`.
 
 All Sone commands require an identifier (using the `Identifier` field name) that will be sent back in replies to make it possible to associate replies with requests. If a message contains multiple elements of the same sort (e.g. a list of posts), the fields contain a index (subsequently referred to as “*n*”) that is sequential and starts with `0`.
 
