@@ -1,8 +1,8 @@
 ## Freetalk
 
-A [plugin](plugin "wikilink") for Freenet that provides a spam-resistant system for discussion forums, similar to usenet or many web forums. 
+A [[plugin]] for Freenet that provides a spam-resistant system for discussion forums, similar to usenet or many web forums. 
 
-It uses the [Web of Trust](Web Of Trust "wikilink") plugin for obtaining identities from which to download messages.
+It uses the [[Web of Trust|Web-Of-Trust]] plugin for obtaining identities from which to download messages.
 
 ### Installation
 
@@ -12,7 +12,7 @@ It uses the [Web of Trust](Web Of Trust "wikilink") plugin for obtaining identit
 
 * Activate `advanced mode` by using the `Switch to advanced mode` link on the bottom of the web interface
 
-* Load the [Web of Trust](Web Of Trust "wikilink") plugin. Freetalk uses it for obtaining identities from which to download messages. You can access it at the `Community` menu which appears on the web interface.
+* Load the [[Web of Trust|Web-Of-Trust]] plugin. Freetalk uses it for obtaining identities from which to download messages. You can access it at the `Community` menu which appears on the web interface.
 
 * Load the Freetalk plugin itself. You can access it at the `Forums` menu of the web interface.
 
@@ -56,8 +56,8 @@ Due to the above reasons, it was decided to finish it with a single trust value 
 
 ### Links
 
-[Freetalk development](Freetalk Development "wikilink")
+[[Freetalk development|Freetalk-Development]]
 
-[Web Of Trust development](Web Of Trust Development "wikilink")
+[[Web Of Trust development|Web-Of-Trust-Development]]
 
 [Source code](http://github.com/freenet/plugin-Freetalk-staging)
