@@ -144,7 +144,7 @@ Proposed point release focusing on darknet: security, usability, functionality. 
 
 ==Likely features==
 
-;[[Passive requests]]
+;[[Passive-Request|Passive requests]]
 :Essential in the long term for scalable chat applications, but also a big enhancement in themselves.
 
 ;[[Long-term requests]]
@@ -159,7 +159,7 @@ Proposed point release focusing on darknet: security, usability, functionality. 
 ;[[Rendezvous tunnels]]
 :Encrypted tunnels, quite expensive but not strictly source routed, but provide an anonymity set comparable to the whole network, used by paranoid users who don't trust their peers and for the "top blocks" i.e. the predictable part of an insert.
 
-;[[Transport plugins]]
+;[[Transport-Plugins|Transport plugins]]
 :Worth seriously considering, very popular on uservoice. No real security gain except on darknet though, and probably quite a bit of work.
 
 =1.0=
