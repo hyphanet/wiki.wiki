@@ -8,7 +8,7 @@ The project was started in 2001, and has been under decentralized development si
 
 It is written in Java, using an AWT interface, and runs under Windows, macOS and Linux.
 
-Frost's protocol uses [KSK](Keyword Signed Key "wikilink")'s to provide a globally writable location for messages and file sharing metadata.  
+Frost's protocol uses [[KSKs|Keyword-Signed-Key]] to provide a globally writable location for messages and file sharing metadata.  
 
 The protocol in use is not hardened against spam attacks, many boards are often not reachable due to heavy DOS attacks or spam.
 
