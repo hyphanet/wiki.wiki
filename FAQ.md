@@ -326,13 +326,13 @@ See [net neutrality](http://en.wikipedia.org/wiki/Network_neutrality) and [the E
 
 ### What is darknet?
 
-A [darknet](darknet "wikilink"), for Freenet purposes, is a network where node connections are created manually by the users of the nodes via invitations. These connections should be made on the basis of mutual trust, friendship, or acquaintance. If they are, then the network should have a small world topology and routing will work, especially since darknet peers are more or less permanent. If the connections are made completely at random, then the network topology will be wrong, and routing will not work.
+A [[darknet]], for Freenet purposes, is a network where node connections are created manually by the users of the nodes via invitations. These connections should be made on the basis of mutual trust, friendship, or acquaintance. If they are, then the network should have a small world topology and routing will work, especially since darknet peers are more or less permanent. If the connections are made completely at random, then the network topology will be wrong, and routing will not work.
 
 In darknet mode, Freenet uses location swapping to create a routable network. Unlike opennet, darknet connections are outside of the control of the node. However, the underlying social network will have the correct topology, and so will the resultant darknet. Location swapping is used to assign routable location to nodes on the network.
 
 ### What is opennet?
 
-An [opennet](opennet "wikilink"), for Freenet purposes, is a network where connections are automatically created by the node. The node comes prepackaged with a list of seed nodes to which the node may connect. Once a connection is established between the node and the seed nodes, the seed nodes provide a list of more nodes to connect to, and they do they same, etc. This process happens continually while the node is running, without any user intervention.
+An [[opennet]], for Freenet purposes, is a network where connections are automatically created by the node. The node comes prepackaged with a list of seed nodes to which the node may connect. Once a connection is established between the node and the seed nodes, the seed nodes provide a list of more nodes to connect to, and they do they same, etc. This process happens continually while the node is running, without any user intervention.
 
 ### Security: How should I connect to the network?
 
@@ -349,7 +349,7 @@ Administration
 
 ### Where is my data stored?
 
-See [Program files](Program_files "wikilink").
+See [[Program files|Program-Files]].
 
 Security
 --------
