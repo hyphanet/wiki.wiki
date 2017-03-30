@@ -15,13 +15,17 @@ Copied from old wiki: [[http://wiki.freenetproject.org/OpennetAttacks]]
 ### Harvesting
 
 First off, you can [[Node harvesting]] harvest opennet. This means you can block the entire network at a national firewall, or find all the nodes currently in your jurisdiction and go bust their owners. This alone is enough to make opennet unsuitable for hostile environments.
+
 Countermeasures:
+
 - None! All you can do is live in a country where Freenet isn't illegal / attacked by ISPs.
 
 ### Mobile attacker source tracing
 
 Another interesting attack is a global key-based search ([[Mobile attacker source search attack]]). Basically you assume that routing works (it does most of the time, or Freenet won't scale), and use that to calculate the set of nodes that could have made the request. Slowly you narrow down the possible areas of the network, and connect to nodes closer and closer to your target, until you have found it.
+
 Countermeasures:
+
 - Premix routing or rendezvous tunnels should help a lot.
 
 ### Connect to everyone
