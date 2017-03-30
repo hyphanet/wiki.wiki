@@ -18,7 +18,7 @@ MAST and other "real time" attacks rely on being able to identify blocks when yo
 
 ### Blocking
 
-Opennet can be harvested, because it constantly exchanges references in path folding. Hence it is possible to identify all, or most, nodes fairly quickly. This is "harvesting"; these can then be blocked by IP. Even worse, bootstrapping onto opennet relies on a limited set of "[[seednode]]s". Even if we try to only give out a limited set to each user (CAPTCHA or IP), it will be possible to find all of them fairly easily.
+Opennet can be harvested, because it constantly exchanges references in path folding. Hence it is possible to identify all, or most, nodes fairly quickly. This is "harvesting"; these can then be blocked by IP. Even worse, bootstrapping onto opennet relies on a limited set of [[seednode|Opennet#seed-node]]s. Even if we try to only give out a limited set to each user (CAPTCHA or IP), it will be possible to find all of them fairly easily.
 
 It may be possible to block the protocol. Stego will help with this. Traffic flow analysis can identify even stego'ed darknet connections, but may produce false positives and/or be relatively costly and/or produce collateral damage (e.g. blocking other non-targeted p2p services, such as Skype).
 
