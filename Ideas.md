@@ -8,31 +8,31 @@ The most popular ideas on Uservoice were:
 
 #### Write a killer filesharing application
 
-See [Filesharing](Filesharing "wikilink"). 
+See [[Filesharing]]. 
 
-Currently Freenet has poor file [searching](Library "wikilink") and poor [data persistence](data_persistence "wikilink").
+Currently Freenet has poor file [[searching|Library]] and poor [[data persistence|Data-Persistence]].
 
 #### One GUI for all
 
-This was originally a plea for a dedicated browser for Freenet, but IMHO the main issue is getting more functionality into the web interface and avoiding any clunkiness caused by its being a web interface. See [Freetalk](Freetalk "wikilink") and [FlogHelper](FlogHelper "wikilink").
+This was originally a plea for a dedicated browser for Freenet, but IMHO the main issue is getting more functionality into the web interface and avoiding any clunkiness caused by its being a web interface. See [[Freetalk]] and [[FlogHelper]].
 
-#### [Add a 'pause' feature](Pause_mode "wikilink")
+#### [[Add a 'pause' feature|Pause-Mode]]
 
 This has been planned for a while, the most important issue from the comments appears to be getting the node back up to speed quickly after a pause.
 
-#### Implement [reinsert on demand](Reinsert_on_demand "wikilink")
+#### Implement [[reinsert on demand|Reinsert-On-Demand]]
 
-This is closely related to [Filesharing](Filesharing "wikilink") and [data persistence](data_persistence "wikilink").
+This is closely related to [[Filesharing]] and [[data persistence|Data-Persistence]]
 
 #### Use port 80,443,53,1863 for communication
 
-This seems to be about [transport plugins](transport_plugins "wikilink"). 
+This seems to be about [[transport plugins|Transport-Plugins]]. 
 
 Many people can't use Freenet because they can't use encrypted UDP, they may only be able to use TCP or even HTTP.
 
 #### Make FMS/Freetalk part of the Freenet project 
 
-A working messaging system (FMS/Freetalk) could be included in the core Freenet project and some fraction of time could be dedicated to it.
+A working messaging system ([[FMS]] or [[Freetalk]]) could be included in the core Freenet project and some fraction of time could be dedicated to it.
 
 Currently the lack of a working, trusted, bundled messaging system contrasts with good usability of core Freenet. This is an issue for end users and harms user retention, because communities cannot exist without messaging. (Some people stopped running Freenet node altogether since Frost is unavailable).
 
@@ -42,7 +42,7 @@ As a minimum, Freenet devs could review FMS/Freenet specs and publish an officia
 
 Ideally, Matthew could spend some time (say ~3 months) working on the messaging system. This could be a good alternative to the (proposed) diversion of donations to other projects. I am sure that most people would appreciate the trade-off: getting a working messaging system, even if core Freenet schedule is delayed few months.
 
-Any suggestions for alternatives to uservoice would be very helpful. Please add them here. The obvious thing is a bug tracker with a voting system, but our current [bug tracker](bug_tracker "wikilink") is rather intimidating and unfriendly.
+Any suggestions for alternatives to uservoice would be very helpful. Please add them here. The obvious thing is a bug tracker with a voting system, but our current [bug tracker](https://bugs.freenetproject.org/) is rather intimidating and unfriendly.
 
 ### Network security
 
@@ -52,7 +52,7 @@ We cannot practically use onion routing on [[Darknet]], but rendezvous tunnels m
 
 ### Social applications
 
-Distributed revision control over Freenet looks to be a very interesting area of research. Source code, wiki's, all manner of things can be run on a fork-merge model, with only the changed files inserted. The project to convert wikipedia dumps into git repositories with history is an interesting precedent, although it can't be incorporated directly as it is not written in Java and Java git support is quite poor at the moment. And all this can connect to the web of trust. See also [Fork-and-merge DSCM](Fork-and-merge_DSCM "wikilink") and [Wiki over Freenet](Wiki_over_Freenet "wikilink").
+Distributed revision control over Freenet looks to be a very interesting area of research. Source code, wiki's, all manner of things can be run on a fork-merge model, with only the changed files inserted. The project to convert wikipedia dumps into git repositories with history is an interesting precedent, although it can't be incorporated directly as it is not written in Java and Java git support is quite poor at the moment. And all this can connect to the web of trust. See also [[Fork-and-merge DSCM|Fork-and-merge-DSCM]] and [[Wiki over Freenet|Wiki-Over-Freenet]].
 
 ### Application security
 
