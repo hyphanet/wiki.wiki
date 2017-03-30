@@ -10,13 +10,13 @@ A wiki over Freenet would be really awesome. In fact it could be a killer app. B
 The obvious solutions for the latter two problems are:
 
 -   Central "server" with an edit queue. One user publishes a wiki, the plugin allows users to edit pages and then send him the diffs. He can decide whether or not to merge proposed changes, and publish an updated version.
--   Fork-and-merge approach. Any user who edits the wiki automatically creates their own fork, reinserting the changed pages and their parents right up the tree. This is an application of [fork-and-merge DSCMs](fork-and-merge_DSCM "wikilink"). The fork can (mostly) automatically track the original, and users can merge changes from each others' trees, mostly automatically.
+-   Fork-and-merge approach. Any user who edits the wiki automatically creates their own fork, reinserting the changed pages and their parents right up the tree. This is an application of [[fork-and-merge DSCMs|fork-and-merge-DSCM]]. The fork can (mostly) automatically track the original, and users can merge changes from each others' trees, mostly automatically.
 
 Scaling issues can be resolved with [B-tree indexes](https://en.wikipedia.org/wiki/B-tree#An_index_speeds_the_search), which are efficiently forkable so fit well with the fork-and-merge approach. However, we probably want published wiki's to be accessible via [[FProxy]] without the wiki plugin, which will require either new metadata or support in FProxy for b-tree indexes.
 
 In any case, we will need some way to protect from spam. Options:
 
--   Use [Web of Trust](Web-of-Trust "wikilink") identities, and always edit under a pseudonym. Use WoT to announce forks.
+-   Use [[Web of Trust|Web-of-Trust]] identities, and always edit under a pseudonym. Use WoT to announce forks.
 -   Allow truly anonymous one-off contributions, either using a temporary WoT identity or using a separate per-contribution introduction system such as CAPTCHAs.
 
 The fork-and-merge approach creates a new tree so if the tree is to be maintained it really requires a persistent identity, as with the first approach.
