@@ -1,6 +1,6 @@
 All files within Freenet are identified and requested by a **key**, in a similar way that normal websites are identified by a domain name.
 
-###[[Content Hash Key]]
+#### [[Content Hash Key|Content-Hash-Key]]
 
 The most fundamental key type. 
 
@@ -8,7 +8,7 @@ All files over **1KiB** are ultimately divided into one or more **32KiB** CHKs.
 
 CHK filenames are determined only by their contents. 
 
-###[[Signed Subspace Key]]
+#### [[Signed Subspace Key|Signed-Subspace-Key]]
 
 The other basic key type. 
 
@@ -16,21 +16,23 @@ These combine a public key with a human-readable filename, and allow for freesit
 
 Some higher-level key types (which are built out of the basic ones) are:
 
-###[[Keyword Signed Key]]
+#### [[Keyword Signed Key|Keyword-Signed-Key]]
 
 A variant of SSKs, where everything is determined by a simple human readable filename (e.g. `KSK@sample.txt`). 
 
 These are spammable, meaning that other users can insert a different file under the same name. However they are convenient in some cases.
 
-###[[Updatable Subspace Key]]
+#### [[Updatable Subspace Key|Updatable-Subspace-Key]]
 
-A form of updatable keys especially useful for freesites and ARKs.
+A form of updatable keys especially useful for freesites and [[ARKs|Address-Resolution-Key]].
 
-###Technical Details
+### Technical Details
 
 Keys may carry either metadata or data.
 
-If a key carries metadata, it may specify:
+#### metadata
+
+If a key contains metadata, it may specify:
 
 * A redirect to another key
 
@@ -46,4 +48,4 @@ If a key carries metadata, it may specify:
 
 * True metadata, such as the MIME type of the data which will be returned, combined with any of the above
 
-See also: [Single File Manifests](Single-File-Manifests "wikilink")
+See also: [[Single File Manifests|Single-File-Manifests]]
