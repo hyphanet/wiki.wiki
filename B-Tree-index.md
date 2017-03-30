@@ -1,24 +1,24 @@
-### Forkable scalable B-Tree indexes
+## Forkable scalable B-Tree indexes
 
-Since infinity0's Summer of Code 2009 work, Library includes code to read and write a new type of index based on btrees. This can be on-disk or on-Freenet. 
+Since infinity0's Summer of Code 2009 work, Library includes code to read and write a new type of index based on b-trees. This can be on-disk or on-Freenet. 
 
 It is a scalable structure: It does not rely on gigantic manifests, everything refers to everything else via CHKs, although in future we might include the top-level [[splitfile]] metadata instead (this would cost us some fan-out but improve reliability). 
 
-The on-Freenet form is forkable, i.e. it is possible to make a few changes and then only reinsert the leaf blocks that have been changed, and the middle and top blocks above them, without reinserting the entire index. This is an important property for [fork-and-merge DSCMs](fork-and-merge-DSCM "wikilink"): You can fork somebody else's tree (whatever that tree happens to be) without having to reinsert the whole thing. 
+The on-Freenet form is forkable, i.e. it is possible to make a few changes and then only reinsert the leaf blocks that have been changed, and the middle and top blocks above them, without reinserting the entire index. This is an important property for [[fork-and-merge DSCMs|fork-and-merge-DSCM]]: You can fork somebody else's tree (whatever that tree happens to be) without having to reinsert the whole thing. 
 
 Another important function is that Library has the ability to merge a whole pile of stuff, sorted, at once, in an efficient manner (rewriting only those blocks that have been changed, visiting each one only once, and thus minimizing seeks).
 
-####Important applications
+### Important applications
 
-#####Search indexes
+#### Search indexes
 
-Freesite indexes are already rather large. The main scaling problem at the moment is that [XMLSpider](XMLSpider "wikilink") takes around a week to write the index from its database. This is because of all the seeking involved. 
+Freesite indexes are already rather large. The main scaling problem at the moment is that [[XMLSpider]] takes around a week to write the index from its database. This is because of all the seeking involved. 
 
 We are in the process of fixing this with the new index format and the new Spider plugin, which buffers a bunch of pages and then selectively updates what needs to be updated on Freenet. The new indexes should also be much faster to search from the client side. 
 
-In the future, we will also have distributed search based on the [Web of Trust](Web-of-Trust "wikilink"), which hopefully will include human-maintained indexes of files as well as freesites.
+In the future, we will also have distributed search based on the [[Web of Trust|Web-of-Trust]], which hopefully will include human-maintained indexes of files as well as freesites.
 
-#####Databases
+#### Databases
 
 Anywhere you need a scalable on-Freenet database (in the sense of a keyword lookup i.e. a flat file scalable map), you can use one of these. 
 
@@ -36,22 +36,21 @@ This is remarkably close to what we'd have on Freenet: We can't guarantee that a
 
 One unique difficulty with Freenet is there are no multi-user databases, or at least it's a very bad idea - fork-and-merge is the order of the day. But this is only an extreme case of merging data from multiple databases that may or may not be up to date.
 
-#####[Fork-and-merge DSCMs](Fork-and-merge-DSCM "wikilink")
+#### [[Fork-and-merge DSCMs|Fork-and-merge-DSCM]]
 
 Freenet already supports Git and Mercurial reasonably well, since they can both publish to a standard web server. 
 
 However for huge repositories, the ability to fork a repository without reinserting the whole thing could become very important (this can be solved for Mercurial using the infocalypse extension).
 
-#####[Wiki over Freenet](Wiki-over-Freenet "wikilink")
+#### [[Wiki over Freenet|Wiki-over-Freenet]]
 
 Wikipedia-scale wikis over Freenet would be a very interesting application. 
 
 There are various ways to implement this, but most of them require efficient keyword lookups and the ability to make changes and republish without reinserting the whole thing and without just pushing a diff either (since a diff would have to be relative to somebody else's tree). 
 
-Of course, in the meantime, smaller wiki's using similar principles are enormously helpful, see [Jfniki](Jfniki "wikilink").  
+Of course, in the meantime, smaller wiki's using similar principles are enormously helpful, see [Jfniki](http://127.0.0.1:8888/USK@kRM~jJVREwnN2qnA8R0Vt8HmpfRzBZ0j4rHC2cQ-0hw,2xcoQVdQLyqfTpF2DpkdUIbHFCeL4W~2X1phUYymnhM,AQACAAE/jfniki_releases/20/).
 
-Planned optimizations
----------------------
+### Planned optimizations
 
 Some major optimizations have been proposed. These are on the bug tracker:
 
