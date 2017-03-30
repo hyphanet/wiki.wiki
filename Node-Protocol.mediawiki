@@ -68,5 +68,3 @@ The receiver detects duplicate packets by keeping a bitmap of received payload n
 === Coalescing ===
 
 In the current code, hold acknowledgements and messages for up to 100ms before sending. In future it would be useful to be able to make this a function of the round-trip time, so we need an accurate delay time in the packets. Also, some messages may be less urgent than others.
-
-[[Category:Communication]]
