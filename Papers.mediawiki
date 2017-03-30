@@ -40,5 +40,3 @@ Disclaimer: Currently, a reference only appears in one section. However, ideas a
 == Other peer to peer stuff ==
 
 ; 2007 [http://tools.ietf.org/html/rfc4981 RFC4981]: A literature survey of p2p networks focusing on robustness. Talks about all sorts of p2p's, including various DHT variants, and various keyword search systems. Freenet (and FASD) are criticized on the grounds that 1000 nodes needs 20 hops for fetching average data but hundreds of hops for the bottom quartile; this is based on very old published Freenet papers, modern Freenet will likely be much better than this; WE NEED TO GET THE PAPER OUT! Some interesting stuff on distributed keyword search, also explains why mapping physical/IP locations to network locations is unpopular ("Proximity Identifier Selection"); this may be relevant to attempts to assign darknet locations on [[Sneakernet]].
-
-[[Category:Theory]] [[Category:Documentation]]
