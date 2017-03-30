@@ -6,4 +6,4 @@ Large files do not remain retrievable for very long. Even small files can disapp
 
 ### [[Searching|Library]]
 
-Currently Freenet itself does not provide any useful file searching system. We provide [[Library]], which searches freesites, but this is based on centralized indexes. Ideally we would have a distributed, spam resistant, fast [[Web of trust|WoT]]-based search system.
+Currently Freenet itself does not provide any useful file searching system. We provide [[Library]], which searches freesites, but this is based on centralized indexes. Ideally we would have a distributed, spam resistant, fast [[Web Of Trust]]-based search system.
