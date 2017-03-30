@@ -1,8 +1,8 @@
 The **Web of Trust** plugin (WoT) implements a web of trust, similar to Advogato or other systems, primarily for filtering out spam. This is a network of pseudonymous identities, each of which can trust or distrust other identities. When a new identity is created, it obtains identities through the "seed identities" (an obvious point of failure, but unavoidable just as seednodes are unavoidable, short of personal introductions that might give the game away), and then solves a CAPTCHA challenge from an identity a few hops away from the seed. This gets it onto the Web of Trust with 0 trust, making it visible but only just. It is then necessary to get other identities to trust the new identity, so that it can introduce further identities, and so that it can't be blocked by one identity distrusting it.
 
-The main purpose of WoT is to make [Freetalk](Freetalk "wikilink") work, by making introduction costly and filtering out bad identities while introducing good identities. But it is also a convenient way to manage and announce your own pseudonymous identities, connect to those you trust, and discover those further away. It is used by [FlogHelper](FlogHelper "wikilink"), currently just to track identities, but in future to announce flogs and allow them to be accessed from the user's identity page and hence from a post from them in Freetalk. It will eventually be used by [distributed searching](Library "wikilink").
+The main purpose of WoT is to make [[Freetalk]] work, by making introduction costly and filtering out bad identities while introducing good identities. But it is also a convenient way to manage and announce your own pseudonymous identities, connect to those you trust, and discover those further away. It is used by [[FlogHelper]], currently just to track identities, but in future to announce flogs and allow them to be accessed from the user's identity page and hence from a post from them in Freetalk. It will eventually be used by [[distributed searching|Library]].
 
-There are ongoing flamewars (or rather “trust wars”) on [FMS](FMS "wikilink") (which is based on a similar web of trust) because some people do not use FMS’ web of trust to mark spammers but also to block suspected pedophiles and other people with digressing opinions.
+There are ongoing flamewars (or rather “trust wars”) on [[FMS]] (which is based on a similar web of trust) because some people do not use FMS’ web of trust to mark spammers but also to block suspected pedophiles and other people with digressing opinions.
 
 *Notice:* Web of Trust is not related in any way to the popular Firefox extension with the same name. Using that tool together with Freenet would actually void your anonymity, as it reports the sites you visit to the company behind it!
 
@@ -65,7 +65,7 @@ This will give you your private keys. Public keys can be retrieved by inserting 
 See also
 --------
 
-[Web Of Trust development](Web_Of_Trust_development "wikilink")
+[[Web Of Trust development|Web-Of-Trust-Development]]
 
 External Links
 --------------
@@ -73,5 +73,3 @@ External Links
 -   [Source code](http://github.com/freenet/plugin-WoT-staging)
 -   [Pre-compiled binaries (RC)](http://downloads.freenetproject.org/alpha/plugins/WebOfTrust/)
 -   [Pre-compiled binaries (pre-RC)](http://downloads.freenetproject.org/alpha/plugins/WoT/)
-
-<Category:Applications> <Category:Plugins>
