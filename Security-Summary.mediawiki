@@ -83,5 +83,3 @@ The Frost message boards system is not part of Freenet proper, however some Free
 All in all, Freenet 0.7's security leaves much room for improvement, but in many ways is probably an improvement on 0.5. On a true darknet, whole classes of attacks are far more difficult and there is the possibility of hiding the network and running it in hostile environments where 0.5 may have been blocked very cheaply.
 
 Click here[[History of attacks]] for information on actual attacks which we think have been carried out.
-
-[[Category:Security]]
