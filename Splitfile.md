@@ -1,10 +1,10 @@
 Used for any large file on Freenet.  
 
-[CHK](Content-Hash-Key "wikilink") keys are limited to **32KiB**, so when larger files are inserted into Freenet, they must be split up and the individual pieces inserted as separate CHK keys. A metadata document called a **splitfile** is created which lists all the CHKs for individual pieces of the file, and that splitfile then becomes the actual key used to retrieve the file from Freenet.
+[[CHK|Content-Hash-Key]] keys are limited to **32KiB**, so when larger files are inserted into Freenet, they must be split up and the individual pieces inserted as separate CHK keys. A metadata document called a [[splitfile]] is created which lists all the CHKs for individual pieces of the file, and that splitfile then becomes the actual key used to retrieve the file from Freenet.
 
 ### Inserts
 
-Because individual blocks are unreliable, splitfiles use forward error correction ([FEC](Forward-Error-Correction "wikilink)).  
+Because individual blocks are unreliable, splitfiles use forward error correction ([[FEC|Forward-Error-Correction]]).  
 
 During an insert, the data is first broken into **32KiB** blocks, and then an equal number of check blocks are created to go with them.  
 
