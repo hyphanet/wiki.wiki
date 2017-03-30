@@ -58,7 +58,7 @@ See [here](http://emu.freenetproject.org/~svn-build/l10n/) for string updates.
 Windows Installer
 -----------------
 
-Translations for the Windows installer are managed in the project's [wininstaller-innosetup](https://github.com/freenet/wininstaller-innosetup) repository on GitHub. You can either open a pull request with new or updated translations, or send them to the [devl mailing list](Contact#Mailing_lists "wikilink").
+Translations for the Windows installer are managed in the project's [Windows Installer](https://github.com/freenet/wininstaller-innosetup) repository on GitHub. You can either open a pull request with new or updated translations, or send them to the [[devl mailing list|Contact#Mailing_lists]].
 
 **[List of existing translations](https://github.com/freenet/wininstaller-innosetup/tree/master/translations)**
 
@@ -96,6 +96,6 @@ To translate the Linux installer, please do as following:
 Mac Installer
 -------------
 
-To translate new parts of the Mac Installer/Tray App or refine existing translations, just edit the translations on the [Transifex page](https://www.transifex.com/otf/freenet/mac-installer-tray/) for it, then send a message to the [devl mailing list](Contact#Mailing_lists "wikilink").
+To translate new parts of the Mac Installer/Tray App or refine existing translations, just edit the translations on the [Transifex page](https://www.transifex.com/otf/freenet/mac-installer-tray/) for it, then send a message to the [[devl mailing list|Contact#Mailing_lists]].
 
 Finally, send the file to `devl@freenetproject.org`
