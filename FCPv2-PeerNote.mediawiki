@@ -1,0 +1,12 @@
+'''PeerNote''' is sent by the Freenet node to a client program in response to a [[FCPv2-ListPeerNotes|ListPeerNotes]] or a [[FCPv2-ModifyPeerNote|ModifyPeerNote]] message.
+
+It provides a peer note of a peer of the node. The <code>NoteText</code> is encoded using Freenet’s modified Base64 encoding.
+
+==Example==
+
+ PeerNote
+ Identifier=foo
+ NodeIdentifier=[UB] UberNode
+ NoteText=VWJlck5vZGUgKHVudGlsIEkgaGF2ZSByZWFsIHBlZXJzKQ==
+ PeerNoteType=1
+ EndMessage
