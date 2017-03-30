@@ -117,6 +117,4 @@ Now what?
 
 So far, we have downloaded jSite, we have learned how we can use it to upload freesites into the Freenet distributed storage, and also that it is important to back up a folder called .jSite. Now what?
 
-Now you can investigate some other applications Freenet provides on the [Applications](Applications "wikilink") page.
-
-<Category:Applications>
+Now you can investigate some other applications Freenet provides on the [[Applications]] page.
