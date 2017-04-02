@@ -18,7 +18,7 @@ The Freenet Client Protocol is a simple, text-based protocol designed to allow t
 * [https://github.com/kerben/ruby-fcp ruby-fcp] - Ruby
 * perlFreenet - Perl modules to access Freenet
 * CppFCPLib
-* [[FCP2lib.NET]] - (.NET- / Mono-DLL )
+* [https://github.com/FreeApophis/fcp2lib.NET FCP2lib.NET] - (.NET- / Mono-DLL )
 
 ==Access FCP from the command line==
 
