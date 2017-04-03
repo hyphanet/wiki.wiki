@@ -33,7 +33,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[Application Patterns](https://wiki.freenetproject.org/Application_Patterns "Application Patterns")|
 |[Applications](https://wiki.freenetproject.org/Applications "Applications")|
 |[Base64](https://wiki.freenetproject.org/Base64 "Base64")|
-|[Bulk-flag](https://wiki.freenetproject.org/Bulk-flag "Bulk-flag")|
 |[Bunnycams](https://wiki.freenetproject.org/Bunnycams "Bunnycams")|
 |[Cancer nodes](https://wiki.freenetproject.org/Cancer_nodes "Cancer nodes")|
 |[Coding style](https://wiki.freenetproject.org/Coding_style "Coding style")|
