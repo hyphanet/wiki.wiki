@@ -93,7 +93,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[FCPv2/WatchGlobal](https://wiki.freenetproject.org/FCPv2/WatchGlobal "FCPv2/WatchGlobal")|
 |[FLIP](https://wiki.freenetproject.org/FLIP "FLIP")|
 |[Filesharing box](https://wiki.freenetproject.org/Filesharing_box "Filesharing box")|
-|[Freekiwiki](https://wiki.freenetproject.org/Freekiwiki "Freekiwiki")|
 |[Freemail](https://wiki.freenetproject.org/Freemail "Freemail")|
 |[Freenet UX](https://wiki.freenetproject.org/Freenet_UX "Freenet UX")|
 |[Global Queue](https://wiki.freenetproject.org/Global_Queue "Global Queue")|
