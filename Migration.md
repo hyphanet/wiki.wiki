@@ -35,7 +35,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[Connection Setup Protocol](https://wiki.freenetproject.org/Connection_Setup_Protocol "Connection Setup Protocol")|
 |[DVCS with Web of Trust Infocalypse](https://wiki.freenetproject.org/DVCS_with_Web_of_Trust_Infocalypse "DVCS with Web of Trust Infocalypse")|
 |[Darknet usability](https://wiki.freenetproject.org/Darknet_usability "Darknet usability")|
-|[Egit-freenet](https://wiki.freenetproject.org/Egit-freenet "Egit-freenet")|
 |[FCP2lib.NET](https://wiki.freenetproject.org/FCP2lib.NET "FCP2lib.NET")|
 |[FCPv2/ConfigData](https://wiki.freenetproject.org/FCPv2/ConfigData "FCPv2/ConfigData")|
 |[FCPv2/Disconnect](https://wiki.freenetproject.org/FCPv2/Disconnect "FCPv2/Disconnect")|
