@@ -103,7 +103,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[Ideasphp/Cabeceros de Forja](https://wiki.freenetproject.org/Ideasphp/Cabeceros_de_Forja "Ideasphp/Cabeceros de Forja")|
 |[Infocalypse](https://wiki.freenetproject.org/Infocalypse "Infocalypse")|
 |[Inverse passive request](https://wiki.freenetproject.org/Inverse_passive_request "Inverse passive request")|
-|[Jfniki](https://wiki.freenetproject.org/Jfniki "Jfniki")|
 |[Manifest](https://wiki.freenetproject.org/Manifest "Manifest")|
 |[Minimalist UI theme](https://wiki.freenetproject.org/Minimalist_UI_theme "Minimalist UI theme")|
 |[Mobile attacker source search attack](https://wiki.freenetproject.org/Mobile_attacker_source_search_attack "Mobile attacker source search attack")|
