@@ -2,7 +2,7 @@
 
 This is a very new migration / rewrite of the older Freenet Project wiki, which was a migration of the [even older wiki](https://old-wiki.freenetproject.org/). 
 
-If you want to help, please see [[contributing to the wiki]] for ideas :)
+If you want to help with the move, see the [[Migration]] page. 
 
 ### Support
 
