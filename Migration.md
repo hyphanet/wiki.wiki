@@ -140,19 +140,14 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 
 |Old-old wiki pages|
 |--- |
-|[Activelink](https://old-wiki.freenetproject.org/Activelink)|
-|[ActualAttacks](https://old-wiki.freenetproject.org/ActualAttacks)|
-|[AdaFN](https://old-wiki.freenetproject.org/AdaFN)|
 |[AddressResolutionKey](https://old-wiki.freenetproject.org/AddressResolutionKey)|
 |[AddressResolutionKeys](https://old-wiki.freenetproject.org/AddressResolutionKeys)|
 |[AnotherBoardSystem](https://old-wiki.freenetproject.org/AnotherBoardSystem)|
 |[AnotherFreenetIndexFormat](https://old-wiki.freenetproject.org/AnotherFreenetIndexFormat)|
 |[applications](https://old-wiki.freenetproject.org/applications)|
-|[ARK](https://old-wiki.freenetproject.org/ARK)|
 |[ArneBab](https://old-wiki.freenetproject.org/ArneBab)|
 |[AvailablePlugins](https://old-wiki.freenetproject.org/AvailablePlugins)|
 |[BackingUpFreenet](https://old-wiki.freenetproject.org/BackingUpFreenet)|
-|[Base64](https://old-wiki.freenetproject.org/Base64)|
 |[BigSoCProjects](https://old-wiki.freenetproject.org/BigSoCProjects)|
 |[BinaryBlobs](https://old-wiki.freenetproject.org/BinaryBlobs)|
 |[BuildingFreenetInstaller](https://old-wiki.freenetproject.org/BuildingFreenetInstaller)|
@@ -323,7 +318,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[FreenetFCP2p0Feed](https://old-wiki.freenetproject.org/FreenetFCP2p0Feed)|
 |[FreenetFCP2p0TextFeed](https://old-wiki.freenetproject.org/FreenetFCP2p0TextFeed)|
 |[FreenetFCP2p0URIFeed](https://old-wiki.freenetproject.org/FreenetFCP2p0URIFeed)|
-|[FreenetFCPSpec2Point0](https://old-wiki.freenetproject.org/FreenetFCPSpec2Point0)|
 |[FreenetFCPSpec2Point0Todo](https://old-wiki.freenetproject.org/FreenetFCPSpec2Point0Todo)|
 |[FreenetFINs](https://old-wiki.freenetproject.org/FreenetFINs)|
 |[FreenetFProxy](https://old-wiki.freenetproject.org/FreenetFProxy)|
@@ -404,7 +398,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[HighScores](https://old-wiki.freenetproject.org/HighScores)|
 |[HomePage](https://old-wiki.freenetproject.org/HomePage)|
 |[HopsToLive](https://old-wiki.freenetproject.org/HopsToLive)|
-|[HostileEnvironments](https://old-wiki.freenetproject.org/HostileEnvironments)|
 |[How](https://old-wiki.freenetproject.org/How)|
 |[HowToCreateAThawPlugin](https://old-wiki.freenetproject.org/HowToCreateAThawPlugin)|
 |[HowToProfileFred](https://old-wiki.freenetproject.org/HowToProfileFred)|
@@ -538,11 +531,8 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[TheDefinitiveSpiderPlugin](https://old-wiki.freenetproject.org/TheDefinitiveSpiderPlugin)|
 |[TimeUpdatableKeys](https://old-wiki.freenetproject.org/TimeUpdatableKeys)|
 |[Toad](https://old-wiki.freenetproject.org/Toad)|
-|[TrafficFlowAnalyis](https://old-wiki.freenetproject.org/TrafficFlowAnalyis)|
-|[TrafficFlowAnalysis](https://old-wiki.freenetproject.org/TrafficFlowAnalysis)|
 |[TranslationFAQ](https://old-wiki.freenetproject.org/TranslationFAQ)|
 |[Translations](https://old-wiki.freenetproject.org/Translations)|
-|[TransportPlugins](https://old-wiki.freenetproject.org/TransportPlugins)|
 |[TreePassiveRequests](https://old-wiki.freenetproject.org/TreePassiveRequests)|
 |[TruePersistentPassiveRequests](https://old-wiki.freenetproject.org/TruePersistentPassiveRequests)|
 |[TurtleRequest](https://old-wiki.freenetproject.org/TurtleRequest)|
