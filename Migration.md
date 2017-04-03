@@ -100,7 +100,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[IRC meeting/2010-12-16](https://wiki.freenetproject.org/IRC_meeting/2010-12-16 "IRC meeting/2010-12-16")|
 |[Ideasphp/Cabeceros de Forja](https://wiki.freenetproject.org/Ideasphp/Cabeceros_de_Forja "Ideasphp/Cabeceros de Forja")|
 |[Infocalypse](https://wiki.freenetproject.org/Infocalypse "Infocalypse")|
-|[Manifest](https://wiki.freenetproject.org/Manifest "Manifest")|
 |[Minimalist UI theme](https://wiki.freenetproject.org/Minimalist_UI_theme "Minimalist UI theme")|
 |[Mobile attacker source search attack](https://wiki.freenetproject.org/Mobile_attacker_source_search_attack "Mobile attacker source search attack")|
 |[New load management](https://wiki.freenetproject.org/New_load_management "New load management")|
