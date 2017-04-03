@@ -115,7 +115,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[Simulator](https://wiki.freenetproject.org/Simulator "Simulator")|
 |[Thaw](https://wiki.freenetproject.org/Thaw "Thaw")|
 |[Threat model](https://wiki.freenetproject.org/Threat_model "Threat model")|
-|[Turtle request](https://wiki.freenetproject.org/Turtle_request "Turtle request")|
 |[UI revamp](https://wiki.freenetproject.org/UI_revamp "UI revamp")|
 |[URI](https://wiki.freenetproject.org/URI "URI")|
 |[Web Interface](https://wiki.freenetproject.org/Web_Interface "Web Interface")|
