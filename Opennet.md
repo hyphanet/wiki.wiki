@@ -47,7 +47,16 @@ You need to be:
 
 #### Announcement 
 
-Nodes join opennet by connecting to [[seed nodes|Opennet#seed-node]] and sending announcements.  These announcements are sent to other nodes, which accept them to make a connection to the new node.
+Nodes join opennet by connecting to [[seed nodes|Opennet#seed-node]] and sending announcements.  These announcements are sent to other nodes, which accept them to make a connection to the new node:
+
+##### Process
+
+1) A new node connects to a seednode using [[FNP|node protocol]]
+2) The new node sends an announcement request including it's own [[noderef|node reference]]
+3) The request is routed through the seednode's peers towards the [[location]] of the node
+4) Other opennet nodes that receive the announcement request can send their own noderef back to the new node, or send an explicit "not wanted" message
+
+Announcement should continue for a full 18+ HTL "hops", at the end the `totalAdded` + `totalNotWanted` replies received by the new node should be >= 18.
 
 Once on the network, a continuous process of [[connection churn]] is used to maintain the correct [[network topology]].  The [[location]] of a node on opennet remains fixed, and it attempts to form connections to other nodes appropriate to its location.  The connection churn happens through the [[path folding]] mechanism.
 
