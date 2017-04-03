@@ -4,7 +4,7 @@ Anyone with a Github account can contribute
 
 ## Migration
 
-Currently the biggest job is to migrate content from the old wikis. See [Freenet Wiki:Migration](https://wiki.freenetproject.org/Freenet_Wiki:Migration) for an overview and more details.
+Currently the biggest job is to migrate content from the old wikis. See [[Migration]] for an overview and more details.
 
 ## Misc
 
