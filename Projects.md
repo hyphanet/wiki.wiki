@@ -107,7 +107,7 @@ External
 
 - [freesitemgr](https://github.com/freenet/lib-pyFreenet) - A console-based Freesite insertion utility. Similar to jSite. Part of lib-pyFreenet.
 
-- [[egit-freenet]] - Git over Freenet - distributed source code management system. See also: [[Fork-and-merge DSCM|Fork-and-merge-DSCM]].
+- [egit-freenet](http://j16sdiz.github.io/egit-freenet/) - Git over Freenet - distributed source code management system. See also: [[Fork-and-merge DSCM|Fork-and-merge-DSCM]].
 
 - [[gitocalypse]] - Git over Freenet - distributed source code management system. See also: [[Fork-and-merge DSCM|Fork-and-merge-DSCM]].
 
