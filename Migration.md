@@ -135,7 +135,7 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[X-Vine](https://wiki.freenetproject.org/X-Vine "X-Vine")|
 
 
-# Old-old wiki migration
+### Old-old wiki migration
 
 This is a list of all pages that were in the "old wiki", the one we used prior to the Github migration.
 
