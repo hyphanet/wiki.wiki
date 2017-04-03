@@ -108,7 +108,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[Mobile attacker source search attack](https://wiki.freenetproject.org/Mobile_attacker_source_search_attack "Mobile attacker source search attack")|
 |[Network settings](https://wiki.freenetproject.org/Network_settings "Network settings")|
 |[New load management](https://wiki.freenetproject.org/New_load_management "New load management")|
-|[Oskar](https://wiki.freenetproject.org/Oskar "Oskar")|
 |[Persistence](https://wiki.freenetproject.org/Persistence "Persistence")|
 |[Potential attackers](https://wiki.freenetproject.org/Potential_attackers "Potential attackers")|
 |[Premix routing](https://wiki.freenetproject.org/Premix_routing "Premix routing")|
