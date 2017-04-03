@@ -173,7 +173,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[CreatingFreenetWebsites](https://old-wiki.freenetproject.org/CreatingFreenetWebsites)|
 |[CreatingFreenetWebsitesSe](https://old-wiki.freenetproject.org/CreatingFreenetWebsitesSe)|
 |[CurrentLoadManagement](https://old-wiki.freenetproject.org/CurrentLoadManagement)|
-|[DarkNet](https://old-wiki.freenetproject.org/DarkNet)|
 |[DarknetAttacks](https://old-wiki.freenetproject.org/DarknetAttacks)|
 |[DarknetCell](https://old-wiki.freenetproject.org/DarknetCell)|
 |[deDebianLiveCD](https://old-wiki.freenetproject.org/deDebianLiveCD)|
@@ -414,7 +413,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[IRCLog090807Swapping](https://old-wiki.freenetproject.org/IRCLog090807Swapping)|
 |[JavascriptFilter](https://old-wiki.freenetproject.org/JavascriptFilter)|
 |[JFki](https://old-wiki.freenetproject.org/JFki)|
-|[jSite](https://old-wiki.freenetproject.org/jSite)|
 |[jSiteHowTo](https://old-wiki.freenetproject.org/jSiteHowTo)|
 |[keys](https://old-wiki.freenetproject.org/keys)|
 |[KeySearchAttack](https://old-wiki.freenetproject.org/KeySearchAttack)|
