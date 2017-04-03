@@ -165,7 +165,6 @@ There has been some suggestions regarding enhancement of Fred's functionalities.
 ### From ArneBab
 
 * Give the link to someone else (i.e. friends → N2N messages).
-[
 
 ## Technical Specification
 
