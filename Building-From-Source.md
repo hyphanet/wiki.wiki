@@ -5,7 +5,7 @@ If you don't have it already, obtain the [Eclipse](https://eclipse.org) IDE and 
 The bonus when using Eclipse compared to other IDEs is that we host working Eclipse-projects in our repositories. With other IDEs you will have to set up your own project.
 
 
-1. Install the **EGit** plugin to Eclipse. This is an official plugin for the latest Eclipse:
+1. Install the **[EGit](http://j16sdiz.github.io/egit-freenet/)** plugin to Eclipse. This is an official plugin for the latest Eclipse:
 
     -   Go to `Help` / `Install New Software`
     -   Select `All Available Sites` in the `Work with` dropdown.
