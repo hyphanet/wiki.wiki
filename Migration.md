@@ -107,7 +107,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[Potential attackers](https://wiki.freenetproject.org/Potential_attackers "Potential attackers")|
 |[Premix routing](https://wiki.freenetproject.org/Premix_routing "Premix routing")|
 |[Quota-based bandwidth system](https://wiki.freenetproject.org/Quota-based_bandwidth_system "Quota-based bandwidth system")|
-|[Reinsert on demand](https://wiki.freenetproject.org/Reinsert_on_demand "Reinsert on demand")|
 |[Simulator](https://wiki.freenetproject.org/Simulator "Simulator")|
 |[Thaw](https://wiki.freenetproject.org/Thaw "Thaw")|
 |[Threat model](https://wiki.freenetproject.org/Threat_model "Threat model")|
