@@ -86,7 +86,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[Freekiwiki](https://wiki.freenetproject.org/Freekiwiki "Freekiwiki")|
 |[Freemail](https://wiki.freenetproject.org/Freemail "Freemail")|
 |[Freenet UX](https://wiki.freenetproject.org/Freenet_UX "Freenet UX")|
-|[Freetalk development](https://wiki.freenetproject.org/Freetalk_development "Freetalk development")|
 |[Global Queue](https://wiki.freenetproject.org/Global_Queue "Global Queue")|
 |[Glossary](https://wiki.freenetproject.org/Glossary "Glossary")|
 |[IRC meeting](https://wiki.freenetproject.org/IRC_meeting "IRC meeting")|
