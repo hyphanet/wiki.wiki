@@ -32,7 +32,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[2013 Freenet meetup](https://wiki.freenetproject.org/2013_Freenet_meetup "2013 Freenet meetup")|
 |[Application Patterns](https://wiki.freenetproject.org/Application_Patterns "Application Patterns")|
 |[Base64](https://wiki.freenetproject.org/Base64 "Base64")|
-|[Connection Setup Protocol](https://wiki.freenetproject.org/Connection_Setup_Protocol "Connection Setup Protocol")|
 |[DVCS with Web of Trust Infocalypse](https://wiki.freenetproject.org/DVCS_with_Web_of_Trust_Infocalypse "DVCS with Web of Trust Infocalypse")|
 |[Darknet usability](https://wiki.freenetproject.org/Darknet_usability "Darknet usability")|
 |[FCP2lib.NET](https://wiki.freenetproject.org/FCP2lib.NET "FCP2lib.NET")|
