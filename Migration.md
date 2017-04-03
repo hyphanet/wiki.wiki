@@ -1,3 +1,18 @@
+### Identifying pages that need to be migrated
+
+1) Pick a link from the [[old-wiki list|Migration#old-wiki migration]] first. If that list is empty, move on to the [[old-old-wiki list|Migration#old-old-wiki-migration]].
+2) Click the link (see below for hosts file trick since the server is being decommissioned)
+3) Does the linked page say the page was already migrated? If so, delete the link from the proper section here
+4) Is the old link just an alternative URL for another page? If so, delete the link from the proper section here
+5) Check to see if a Github page containing the same *content* already exists, if it looks good, delete the link from the proper section here
+
+### How to migrate pages
+
+1) Copy the entire content area
+2) Make a Github wiki page with the same name the original page used
+3) Fix any links or syntax issues
+4) If the original page used hyphens, underscores or CamelCase instead of spaces, add them where they should be so the title looks correct. Github will hyphenate the page name as-needed for URLs, but internal links don't require them and can use the real title with spaces included.
+
 ### Old-wiki migration
 
 This is a list of all pages that were in the "old wiki", the one we used prior to the Github migration.
