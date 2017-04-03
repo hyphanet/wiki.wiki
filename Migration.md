@@ -116,6 +116,5 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[URI](https://wiki.freenetproject.org/URI "URI")|
 |[USK Date Hint](https://wiki.freenetproject.org/USK_Date_Hint "USK Date Hint")|
 |[Web Interface](https://wiki.freenetproject.org/Web_Interface "Web Interface")|
-|[Web Of Trust development](https://wiki.freenetproject.org/Web_Of_Trust_development "Web Of Trust development")|
 |[Wiki/Hackathon](https://wiki.freenetproject.org/Wiki/Hackathon "Wiki/Hackathon")|
 |[X-Vine](https://wiki.freenetproject.org/X-Vine "X-Vine")|
