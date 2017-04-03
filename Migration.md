@@ -30,7 +30,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |Old wiki pages|
 |--- |
 |[2013 Freenet meetup](https://wiki.freenetproject.org/2013_Freenet_meetup "2013 Freenet meetup")|
-|[AdaFN](https://wiki.freenetproject.org/AdaFN "AdaFN")|
 |[Application Patterns](https://wiki.freenetproject.org/Application_Patterns "Application Patterns")|
 |[Applications](https://wiki.freenetproject.org/Applications "Applications")|
 |[Base64](https://wiki.freenetproject.org/Base64 "Base64")|
