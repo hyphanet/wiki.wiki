@@ -24,6 +24,6 @@ Implementations
 
 -   [[gitocalypse]]
 
--   [[egit-freenet]]
+-   [egit-freenet](http://j16sdiz.github.io/egit-freenet/)
 
 -   saces is working on a git plugin for Freenet as of 1 March 2010. This will be a server, with complete control over bundling etc, but will integrate cleanly with command line tools. It will reuse objects when forking, reinserting only what is necessary. He suggests that we could have one repository per wiki term in a git-based wiki, but have them reuse objects within an uber-repository. See [SchwachkopfEinsteck](http://github.com/saces/SchwachkopfEinsteck), which literally translates as "git plugin". Screenshot [here](http://127.0.0.1:8888/CHK@OJzhuCDLH0dKWuhsngaKLJr5Q2xY7eK0C3UJANikMFY,l~LUCAzHG3wMiEr~XiJI3PM0ghNbCdxVl9opyh8Icuw,AAIC--8/gitplug-usable%3F.png) (but it is not yet functional)
