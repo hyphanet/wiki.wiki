@@ -95,7 +95,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[Filesharing box](https://wiki.freenetproject.org/Filesharing_box "Filesharing box")|
 |[Freemail](https://wiki.freenetproject.org/Freemail "Freemail")|
 |[Freenet UX](https://wiki.freenetproject.org/Freenet_UX "Freenet UX")|
-|[Global Queue](https://wiki.freenetproject.org/Global_Queue "Global Queue")|
 |[Glossary](https://wiki.freenetproject.org/Glossary "Glossary")|
 |[IRC meeting](https://wiki.freenetproject.org/IRC_meeting "IRC meeting")|
 |[IRC meeting/2010-10-14](https://wiki.freenetproject.org/IRC_meeting/2010-10-14 "IRC meeting/2010-10-14")|
