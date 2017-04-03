@@ -118,7 +118,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[Turtle request](https://wiki.freenetproject.org/Turtle_request "Turtle request")|
 |[UI revamp](https://wiki.freenetproject.org/UI_revamp "UI revamp")|
 |[URI](https://wiki.freenetproject.org/URI "URI")|
-|[USK Date Hint](https://wiki.freenetproject.org/USK_Date_Hint "USK Date Hint")|
 |[Web Interface](https://wiki.freenetproject.org/Web_Interface "Web Interface")|
 |[Wiki/Hackathon](https://wiki.freenetproject.org/Wiki/Hackathon "Wiki/Hackathon")|
 |[X-Vine](https://wiki.freenetproject.org/X-Vine "X-Vine")|
