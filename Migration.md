@@ -140,7 +140,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[AvailablePlugins](https://old-wiki.freenetproject.org/AvailablePlugins)|
 |[BackingUpFreenet](https://old-wiki.freenetproject.org/BackingUpFreenet)|
 |[BigSoCProjects](https://old-wiki.freenetproject.org/BigSoCProjects)|
-|[BinaryBlobs](https://old-wiki.freenetproject.org/BinaryBlobs)|
 |[BuildingFreenetInstaller](https://old-wiki.freenetproject.org/BuildingFreenetInstaller)|
 |[BuildingFromSource](https://old-wiki.freenetproject.org/BuildingFromSource)|
 |[BulkRealtimeFlag](https://old-wiki.freenetproject.org/BulkRealtimeFlag)|
