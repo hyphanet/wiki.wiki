@@ -54,6 +54,8 @@ If you want to help with the move, see the [[Migration]] page.
 
 * [[Research challenges]]
 
+* [[Improving our Website]]
+
 ### About
 
 * [[People]]
