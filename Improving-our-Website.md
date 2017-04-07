@@ -4,6 +4,14 @@ The website is built using [Pelican](https://blog.getpelican.com/), you should f
 
 Make your improvement, then file a pull request [here](https://github.com/freenet/website/pulls)
 
-[These people](https://github.com/freenet/website/settings/collaboration) can deploy website changes, please bug them to approve your pull request
+# To accelerate your pull request you may want to ping one of these people:
 
-# Bugging 
+* Ian Clarke - best way to contact is to email freenetweb@ian.33mail.com
+* https://github.com/nextgens/
+* [ArneBab](https://github.com/orgs/freenet/people/ArneBab)
+* [Bombe](https://github.com/orgs/freenet/people/Bombe)
+* [Thynix](https://github.com/orgs/freenet/people/Thynix)
+* [Toad](https://github.com/orgs/freenet/people/toad)
+* https://github.com/Ademan
+* https://github.com/steveatinfincia
+ 
