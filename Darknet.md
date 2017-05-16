@@ -14,7 +14,7 @@ A darknet is not [[harvestable|Node-Harvesting]] because your node reference wil
 
 Consequently, you are vulnerable primarily to the nodes you are connected to. Thus, it is a good idea to only connect to people you trust, if this is possible. However it is safer to connect to just about anyone you know than to connect to opennet, where you can be targeted by the bad guys (connecting to everyone, alternating between different groups, or doing a [[mobile attacker source tracing]] attack) - provided that the reason you got to know them wasn't solely to find a freenet noderef (e.g. exchanging noderefs with total strangers on IRC), as in that case there is a good chance they *are* the bad guys.
 
-Note that at present we have not yet implemented a solution to the [[https://bugs.freenetproject.org/view.php?id=3919 Pitch Black attack]]. This allows an attacker to disrupt a darknet. We have a solution but are waiting for thesnark to finalise/write up simulations confirming that it works.
+Note that at present we have not yet implemented a solution to the [[https://bugs.freenetproject.org/view.php?id=3919 Pitch Black attack]]. This allows an attacker to disrupt a darknet. We have a solution demonstrated by thesnark's simulations [[http://www.draketo.de/light/english/freenet/mitigate-pitch-black-attack-simulation-works]]
 
 For additional information, see the [[Security Summary]].
 
