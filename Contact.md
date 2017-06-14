@@ -10,17 +10,15 @@ Non-English: [#freenet-fr](irc://irc.freenode.net/#freenet-fr) | [#freenet-se](i
 
 Used for support or general information about Freenet.
 
-[Announcements](http://emu.freenetproject.org/cgi-bin/mailman/listinfo/announce/) ([archive](http://emu.freenetproject.org/pipermail/announce/), [older](http://emu.freenetproject.org/pipermail-old/announce/))
-
 Please sign up here to be notified of major Freenet developments, such as announcements of new releases or important bugfixes. This list is moderated and is very low traffic (less than one message per month).
 
-[Support](http://emu.freenetproject.org/cgi-bin/mailman/listinfo/support/) ([archive](http://emu.freenetproject.org/pipermail/support/), [older](http://emu.freenetproject.org/pipermail-old/support/))
+[Support](https://ml.freenetproject.org/v1/) ([archive](https://www.mail-archive.com/support@freenetproject.org/))
 
 Asking for or giving advice relating to getting Freenet working, bug reports, and suggestions on improving the user experience. Requests for help are more likely to be heard here than in the other mailing lists. 
 
 **Note: Emails sent to this mailing list from those not subscribed to the list must be manually approved, and this can impose a delay of several days. To avoid this delay, please subscribe.**
 
-[Development](http://emu.freenetproject.org/cgi-bin/mailman/listinfo/devl/) ([archive](http://emu.freenetproject.org/pipermail/devl/), [older](http://emu.freenetproject.org/pipermail-old/devl/))
+[Development](https://ml.freenetproject.org/v1/) ([archive](https://www.mail-archive.com/devl@freenetproject.org/))
 
 This list is for active developers to discuss bugs, and the implementation of near-term new features. Please only post to this list if you are contributing to Freenet as a developer in some capacity, otherwise use the support mailing list (see above).
 
