@@ -34,7 +34,7 @@ If you want to help with the move, see the [[Migration]] page.
 
 * [[Fundraising]]
 
-* [Donate](https://freenetproject.org/news.html#20151212-donation-appeal) <span style="color:red">
+* [Donate](https://freenetproject.org/pages/donate.html)
 
 * [[Status]]
 
