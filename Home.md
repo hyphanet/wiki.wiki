@@ -38,7 +38,7 @@ If you want to help with the move, see the [[Migration]] page.
 
 * [[Status]]
 
-* [Projects](Sub-projects)
+* [[Projects]]
 
 * [[Roadmap]]
 
