@@ -23,7 +23,7 @@ A '''ClientHello''' message must be the first message sent from the client to th
 |ExpectedVersion
 |style="color:green" | 2.0
 |'''yes'''
-|The version of [[FCP]] to expect. In this case it will always be 2.0, but in the future clients may want to check if the node supports later versions. We do not do anything with ExpectedVersion yet, but it may be verified in the future.
+|The version of [[FCPv2|FCP]] to expect. In this case it will always be 2.0, but in the future clients may want to check if the node supports later versions. We do not do anything with ExpectedVersion yet, but it may be verified in the future.
 |}
 
 ==Response==
