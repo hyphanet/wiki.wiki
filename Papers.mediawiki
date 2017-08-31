@@ -25,7 +25,7 @@ Disclaimer: Currently, a reference only appears in one section. However, ideas a
 
 === Origins ===
 
-; 2002 [http://freenetproject.org/papers/assets/freenet-ieee.pdf Protecting Freedom of Information Online with Freenet] : An IEEE Internet Computing article describing the Freenet architecture circa 2002 - probably the best introduction to the theory behind Freenet.
+; 2002 [https://freenetproject.org/assets/papers/freenet-ieee.pdf Protecting Freedom of Information Online with Freenet] : An IEEE Internet Computing article describing the Freenet architecture circa 2002 - probably the best introduction to the theory behind Freenet.
 ; 2001 [http://www.cs.uiowa.edu/~ghosh/freenet.pdf Freenet: A Distributed Anonymous Information Storage and Retrieval System] : The original paper by Ian Clarke, Oskar Sandberg, Brandon Wiley, and Theodore W. Hong.
 ; 1999 [http://freenetproject.org/assets/papers/ddisrs.pdf FreeNet White Paper] : Original white paper by Ian Clarke, Division of Informatics, University of Edinburgh 1999.
 
