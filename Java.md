@@ -10,7 +10,7 @@ You can also install newer versions of Java separately from [Oracle's website](h
 
 ### Linux on x86/x64
 
-Most Linux distributions provide OpenJDK packages that can be installed and updated using the system package manager (apt/yum/emerge/pacman), which should work well with Freenet. See the [[Installing on POSIX]] page for instructions for your specific Linux distribution.
+Most Linux distributions provide OpenJDK packages that can be installed and updated using the system package manager (apt/dnf/yum/emerge/pacman), which should work well with Freenet. See the [[Installing on POSIX]] page for instructions for your specific Linux distribution.
 
 Alternatively you can install the Oracle JRE or JDK, but this is not necessary, provides no real benefit, and makes Java updates more complicated.
 
