@@ -1,7 +1,7 @@
 ### Requirements
 
-* Windows XP / Windows Vista / Windows 7 (other versions might work, but we haven't tested!)
-* Java Runtime Environment (if no suitable version of Java is found, the installer will offer to install Java using the included online installer)
+* Windows XP or later, up to and including Windows 10
+* [[Java]], which is bundled with the Freenet installer
 * Free CPU, memory and network resources (Freenet will automatically allocate these depending on the amounts available. You can change these values after installation)
 
 ### Use the latest installer
@@ -43,25 +43,11 @@ The installer and tray manager might fail to start the service with a `did not r
 
 Please [[report|Reporting bugs]] the problem to us on [this bug](https://bugs.freenetproject.org/view.php?id=3624). Include whatever information you have from trying the above things.
 
-### Wrapper not recognizing 64-bit Java
+### 64-bit Windows
 
-The Java Wrapper Freenet is currently using is unfortunately only designed for 32-bit. It won't automatically use 64-bit Java installations, but you can point it in the right direction manually.
+Freenet has beta support for 64-bit Java on 64-bit Windows, which should be included in new installations soon.
 
-* Install Freenet using the Windows installer (and installing 32-bit Java if needed)
-* Install Java 64-bit
-* Edit your `wrapper.conf`, in the Freenet installation folder
-* Where it says `wrapper.java.command=java`, replace everything to the right of the equal sign with the path to your `javaw.exe`. You shouldn't have to wrap the path in double quote marks (").
-    * `javaw.exe` should be located in the `bin\` subfolder of your main java folder.
-    * The new line should read something like `wrapper.java.command=C:\Java\JRE6\bin\javaw.exe`
-* Freenet should now work correctly.
-
-This has so far only been tested on Windows XP x64.
-
-### About the Windows installer
-
-The Freenet Windows Installer is created and maintained by [Zero3](https://github.com/Zero3).
-
-The installer and helpers are coded in [AutoHotkey](http://autohotkey.com/).
+You can opt to update an existing installation using the beta version of the tray application, which is available [here](https://github.com/steveatinfincia/wintray/releases/latest).
 
 ### Problems?
 
