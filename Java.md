@@ -24,4 +24,6 @@ This is because OpenJDK 7/8, while available on most ARM Linux distributions, do
 
 ### macOS
 
-It is recommended to use the Oracle JRE or JDK on macOS. There have been OpenJDK builds for macOS produced by a variety of 3rd parties, but they are not maintained by anyone so updates are not guaranteed.
+It is recommended to use the Oracle JRE or JDK on macOS, which is bundled with the [Freenet installer for macOS](https://github.com/freenet/mactray/releases/latest), but can also be obtained [here](http://www.oracle.com/technetwork/java/javase/downloads/jre9-downloads-3848532.html).
+
+There have been OpenJDK builds for macOS produced by a variety of 3rd parties, but they are not maintained by anyone so updates are not guaranteed.
