@@ -1,6 +1,6 @@
 ### Requirements
 
-Java 7 or later. If you want to use a free JVM, OpenJDK has also been reported to work fine with Freenet. Most GNU/Linux distros have this is their repositories; look for `openjdk-7-jre`.
+Freenet requires [[Java 7 or later|Java]].
 
 ### Arch LinuX
 
