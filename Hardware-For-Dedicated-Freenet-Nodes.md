@@ -143,6 +143,6 @@ While most cheap microSD cards are designed for writing large photos or video se
 
 You can usually find the right type by searching for "industrial microSD" cards, and you will want one that says it is manufactured with **SLC** or **pSLC** flash. pSLC is cheaper and should work perfectly fine, while SLC is incredibly expensive but very durable and *usually* a bit faster too.
 
-A very reasonably priced 4GB pSLC card can be [purchased from PC Engines](https://pcengines.ch/sd4b.htm) (manufacturer of the APU2 listed above), for $7. However the APU2 has an mSATA slot, so if possible you should use that and buy a significantly cheaper and larger mSATA SSD instead of using the SD slot.
+A very reasonably priced 4GB pSLC SD card (not microSD) can be [purchased from PC Engines](https://pcengines.ch/sd4b.htm) (manufacturer of the APU2 listed above), for $7. However the APU2 has an mSATA slot, so if possible you should use that and buy a significantly cheaper and larger mSATA SSD instead of using the SD slot.
 
 There are other places you can find them, such as [Mouser](https://www.mouser.com/Embedded-Solutions/Memory-Modules/Memory-Cards/_/N-9pk9f?P=1yxxwsyZ1y9gepcZ1yy7k55), and [Digikey](https://www.digikey.com/products/en/memory-cards-modules/memory-cards/501?k=&pkeyword=&pv149=133&pv149=154&pv149=77&pv570=76&pv570=25&FV=ffe001f5&mnonly=0&ColumnSort=0&page=1&quantity=0&ptm=0&fid=0&pageSize=25).
