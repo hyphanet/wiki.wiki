@@ -71,7 +71,7 @@ Storage is limited to the MicroSD card slot, and a few USB 2.0 ports. MicroSD ca
 
 #### Recommended configuration for use
 
-If you still want to run Freenet on a Raspberry Pi 3, or have nothing else available, you should install Raspbian to a *reliable* microSD card (see the [[Industrial Flash]] section below), disable swap, and install Freenet on an SSD connected to one of the USB ports (ideally you should connect it through a powered USB hub as well). 
+If you still want to run Freenet on a Raspberry Pi 3, or have nothing else available, you should install Raspbian to a *reliable* microSD card (see the [Industrial Flash](#industrial-flash) section below), disable swap, and install Freenet on an SSD connected to one of the USB ports (ideally you should connect it through a powered USB hub as well). 
 
 Make sure you use a high quality power supply for the Raspberry Pi 3 itself, as cheap power supplies have been known to cause freezing/hanging and can cause the board to get much hotter than normal.
 
