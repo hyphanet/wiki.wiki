@@ -26,7 +26,7 @@ There is no particular order to the hardware listed on this page, if you need he
 * Price: **$80-$250 (check Ebay)**
 * Power usage: **~20w**
 * Fanless: **No**
-* Processor: Intel Core i7-3520M
+* Processor: **Intel [Core i7-3520M](https://ark.intel.com/products/64893/Intel-Core-i7-3520M-Processor-4M-Cache-up-to-3_60-GHz) (dual core, 2.9Ghz)**
 * Performance: **Very High**
 * RAM: **4GB standard, 16GB max**
 * Open source firmware: **Optional** ([Coreboot](https://www.coreboot.org/Board:lenovo/t430s) with very minor "blobs")
@@ -48,6 +48,7 @@ Optionally replace the firmware with Coreboot and disable the security processor
 * Price: **$35**
 * Power usage: **~5w**
 * Fanless: **Yes**
+* Processor: **Broadcom BCM2837** (quad core, 1.2Ghz, [Cortex-A53](https://en.wikipedia.org/wiki/ARM_Cortex-A53))
 * Performance: **Low**
 * RAM: **1GB** (shared with GPU)
 * Open source firmware: **Optional** (see below)
@@ -70,9 +71,10 @@ If you *insist* on running Freenet on a Raspberry Pi 3, or have nothing else ava
 * Price: **$128**
 * Power usage: **~10w**
 * Fanless: **Yes**
+* Processor: **[AMD GX-412TC](https://www.amd.com/en/system/files?file=2017-06/g-series-soc-product-brief.pdf)** (quad core, 1Ghz)
 * Performance: **Moderate**
 * RAM: **4GB**
-* Open source firmware: **Partial** (Coreboot with AMD AGESA "blob" included)
+* Open source firmware: **Partial** (Coreboot with AMD AGESA "blob")
 * Security processor: **Yes**
     * Can be disabled?: **Unknown**
 
@@ -93,7 +95,7 @@ You will need an enclosure that is suitable for properly mounting the board (it 
 * Price: **$145/$189**
 * Power usage: **~10w**
 * Fanless: **Yes**
-* Processor: Intel Atom E3826/E3845
+* Processor: **Intel Atom [E3826](https://ark.intel.com/products/78477/Intel-Atom-Processor-E3826-1M-Cache-1_46-GHz)/[E3845](https://ark.intel.com/products/78475/Intel-Atom-Processor-E3845-2M-Cache-1_91-GHz)**
 * Performance: **High**
 * RAM: **2GB**
 * Open source firmware: **Optional** (Coreboot with Intel FSP "blob")
@@ -113,7 +115,7 @@ Mount the board inside any case that works, install Debian to a *reliable* micro
 * Price: **$2,400 (board+CPU only)**
 * Power usage: **~100w+**
 * Fanless: **No**
-* Processor: IBM POWER9
+* Processor: **[IBM POWER9](https://en.wikipedia.org/wiki/POWER9)**
 * Performance: **Very High**
 * RAM: **N/A**
 * Open source firmware: **Yes** (completely open source, no "blobs")
