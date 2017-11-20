@@ -16,7 +16,7 @@ Note that even open source firmware like Coreboot needs proprietary "blobs" of c
 
 A wide variety of suitable hardware is available, from low powered ARM boards, to high end rack mounted server equipment.
 
-Many of the options below are selected specifically for low power use, for their ability to run open source firmware (even if it does not ship that way by default) and, the ability disable the security processor, on systems that have one. It is up to you to decide what is most important.
+Many of the options below are selected specifically for low power use, for their ability to run open source firmware (even if it does not ship that way by default) and the ability disable the security processor (on systems that have one). However, there are quite a few excellent hardware options that happen to have both a security processor that cannot be disabled and that run proprietary firmware, it is up to you to decide what is most important.
 
 There is no particular order to the hardware listed on this page, if you need help figuring out what to run Freenet on, please ask someone on our [IRC channel](https://github.com/freenet/wiki/wiki/Contact).
 
@@ -33,9 +33,9 @@ There is no particular order to the hardware listed on this page, if you need he
 * Security processor: **Yes** (Intel ME)
     * Can be disabled?: **Yes**
 
-These are well liked business laptops that are still available used, but are no longer sold as new. They can be purchased on Ebay and upgraded with additional RAM or storage if needed.
+These are well liked business laptops that are still available used on Ebay for very low prices, but are no longer sold as new. They can be upgraded with additional RAM or storage if needed, and are known to be able to run open source firmware **and** the security processor can be disabled/neutralized.
 
-While they would make a fairly good low power server, they can additionally be used as a workstation for accessing Freenet.
+While they would make a fairly good low power Freenet node, they can additionally be used as a workstation for accessing Freenet.
 
 #### Recommended configuration
 
