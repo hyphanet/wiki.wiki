@@ -1,8 +1,8 @@
 While most people install Freenet on their primary desktop or laptop computer, there can be significant downsides to using Freenet this way, including difficulty keeping Freenet running 24/7, required reboots due to operating system updates, sharing the system with other people, and high power usage.
 
-A good solution is to run Freenet on a separate "headless" computer with no screen (i.e., a server) that you can still access from your existing desktop (alternatively, some of the same hardware can be used as a dedicated Freenet "workstation" as well).
+A good solution is to run Freenet on a separate "headless" computer with no screen (i.e., a server), and connect to it from your existing desktop (alternatively, some of the same hardware listed below could be used as a dedicated Freenet "workstation" as well).
 
-This works well in practice because most Freenet applications, including the [[FProxy]] web interface, are accessed through a web browser and do not require any other desktop software. 
+This client-server set up works well in practice because most Freenet applications, including the [[FProxy]] web interface, are accessed through a web browser and do not require any other desktop software. 
 
 Additionally, it prevents Freenet from taking up limited resources on your desktop that may be needed for other things.
 
@@ -14,9 +14,18 @@ Note that even open source firmware like Coreboot needs proprietary "blobs" of c
 
 ## Headless Freenet hardware options
 
-A wide variety of suitable hardware is available, from low powered ARM boards, to high end rack mounted server equipment.
+A wide variety of suitable hardware is available, from low powered ARM boards, to high end rack mounted server equipment. Generally, if you can run Linux on a particular piece of hardware, and it has enough RAM, you can also run Freenet on it. 
 
-Many of the options below are selected specifically for low power use, for their ability to run open source firmware (even if it does not ship that way by default) and the ability disable the security processor (on systems that have one). However, there are quite a few excellent hardware options that happen to have both a security processor that cannot be disabled and that run proprietary firmware, it is up to you to decide what is most important.
+However, most of the hardware options listed below are carefully selected for one or more of the following attributes:
+
+* Low noise/power
+* Small size
+* Ability to run continuously 
+* Ability to run without a screen/keyboard connected (this is not always possible with desktop hardware)
+* Ability to run **open source firmware** (even if it does not ship that way by default)
+* Ability to **disable the security processor** (on systems that have one). 
+
+There are of course many more options out there (this is not an exhaustive list), and some very nice hardware also happens to have both a security processor that cannot be disabled and runs proprietary firmware, it is up to you to decide what is most important.
 
 There is no particular order to the hardware listed on this page, if you need help figuring out what to run Freenet on, please ask someone on our [IRC channel](https://github.com/freenet/wiki/wiki/Contact).
 
@@ -58,13 +67,13 @@ The fact that the Raspberry Pi 3 is extremely cheap, and can be configured to us
 
 Several Freenet users have run a node on these boards, however if at all possible **you should choose something else** for performance and reliability.
 
-Storage is limited to the MicroSD card, and a few USB 2.0 ports. MicroSD cards are generally very slow and will wear out very quickly when used for Freenet, and USB connected hard drives are prone to disconnect from the machine unexpectedly and/or lead to errors that are difficult to diagnose.
-
-There *are* industrial microSD cards available that can handle the significant wear on the card from running Freenet, but they are still fairly slow, are usually just 2-8GB, and are 2-3x more expensive than normal microSD cards of the same size. They are also much more difficult to find for sale.
+Storage is limited to the MicroSD card slot, and a few USB 2.0 ports. MicroSD cards are generally very slow, and normal cards you can buy on Amazon or at a local store will wear out very quickly when used for Freenet. USB connected hard drives are prone to disconnect from the machine unexpectedly and/or lead to errors that are difficult to diagnose.
 
 #### Recommended configuration for use
 
-If you *insist* on running Freenet on a Raspberry Pi 3, or have nothing else available, you should install Raspbian to a *reliable* microSD card, disable swap, and install Freenet on an SSD connected to one of the USB ports (ideally you should connect it through a powered USB hub as well). Make sure you use a high quality power supply for the Raspberry Pi 3 itself, as cheap power supplies have been known to cause freezing/hanging and can cause the board to get much hotter than normal.
+If you still want to run Freenet on a Raspberry Pi 3, or have nothing else available, you should install Raspbian to a *reliable* microSD card (see the [[Industrial Flash]] section below), disable swap, and install Freenet on an SSD connected to one of the USB ports (ideally you should connect it through a powered USB hub as well). 
+
+Make sure you use a high quality power supply for the Raspberry Pi 3 itself, as cheap power supplies have been known to cause freezing/hanging and can cause the board to get much hotter than normal.
 
 ### PC Engines APU2 ([C4](https://pcengines.ch/apu2c4.htm))
 
@@ -108,7 +117,7 @@ They have only 2GB of RAM, which is plenty to run Freenet, but you may encounter
 
 #### Recommended configuration for use
 
-Mount the board inside any case that works, install Debian to a *reliable* microSD card, disable swap, and install Freenet on a 2nd SSD/drive connected to the SATA port.
+Mount the board inside any case that works, install Debian to a *reliable* microSD card (see the [Industrial Flash](#industrial-flash) section below), disable swap, and install Freenet on a 2nd SSD/drive connected to the SATA port.
 
 ### [Raptor Engineering TALOSII](https://raptorcs.com/TALOSII/)
 
@@ -126,3 +135,14 @@ These can also be used as a full workstation, and are fairly expensive, but are 
 > Designed with a fully owner-controlled CPU domain, you can audit and modify any portion of the open source firmware on the Talos™ II mainboard, all the way down to the CPU microcode.
 > An owner-controlled, CPU-based secure boot mode also is available at any time. 
 
+## Industrial Flash
+
+If you're looking for a microSD card for some of the hardware listed above, you will need to spend a bit more money than you would expect, and select one very carefully.
+
+While most cheap microSD cards are designed for writing large photos or video sequentially to the card, they are **extremely** slow when used as primary storage for running Linux or Freenet, and can be "worn out" (read: destroyed) very quickly when used that way. Depending on how the system is actually configured and working in practice, a cheap microSD card may last just a few weeks.
+
+You can usually find the right type by searching for "industrial microSD" cards, and you will want one that says it is manufactured with **SLC** or **pSLC** flash. pSLC is cheaper and should work perfectly fine, while SLC is incredibly expensive but very durable and *usually* a bit faster too.
+
+A very reasonably priced 4GB pSLC card can be [purchased from PC Engines](https://pcengines.ch/sd4b.htm) (manufacturer of the APU2 listed above), for $7. However the APU2 has an mSATA slot, so if possible you should use that and buy a significantly cheaper and larger mSATA SSD instead of using the SD slot.
+
+There are other places you can find them, such as [Mouser](https://www.mouser.com/Embedded-Solutions/Memory-Modules/Memory-Cards/_/N-9pk9f?P=1yxxwsyZ1y9gepcZ1yy7k55), and [Digikey](https://www.digikey.com/products/en/memory-cards-modules/memory-cards/501?k=&pkeyword=&pv149=133&pv149=154&pv149=77&pv570=76&pv570=25&FV=ffe001f5&mnonly=0&ColumnSort=0&page=1&quantity=0&ptm=0&fid=0&pageSize=25).
