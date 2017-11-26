@@ -128,6 +128,8 @@ External
 
 -   [Windows tray icon](https://github.com/freenet/wintray) - launcher for Freenet. Officially bundled with the [Windows installer](https://github.com/freenet/wininstaller-innosetup).
 
+- [Noderef-decoder](https://bitbucket.org/ArneBab/freenet-nodref-decoder) - utility to decode partially base64 encoded noderefs.
+
 Installers
 ----------
 
