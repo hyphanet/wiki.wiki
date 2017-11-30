@@ -1,6 +1,6 @@
 A plugin for Freenet that implements a social network (modeled after Facebook) on top of Freenet.
 
-Sone requires the [[Web Of Trust]] plugin to discover other users, so make sure it is loaded before running Sone. The current version of Sone (**0.9.5**) requires at least version 1468 of Freenet!
+Sone requires the [[Web Of Trust]] plugin to discover other users, so make sure it is loaded before running Sone. The current version of Sone (**0.9.8**) requires at least version 1475 of Freenet!
 
 ### FCP Interface
 
@@ -208,7 +208,7 @@ The text of the reply.
 
 Contains pre-compiled binaries
 
-http://127.0.0.1:8888/USK@nwa8lHa271k2QvJ8aa0Ov7IHAV-DFOCFgmDt3X6BpCI,DuQSUZiI~agF8c-6tjsFFGuZ8eICrzWCILB60nT8KKo,AQACAAE/sone/73/
+http://127.0.0.1:8888/USK@nwa8lHa271k2QvJ8aa0Ov7IHAV-DFOCFgmDt3X6BpCI,DuQSUZiI~agF8c-6tjsFFGuZ8eICrzWCILB60nT8KKo,AQACAAE/sone/77/
 
 ## External Links
 
