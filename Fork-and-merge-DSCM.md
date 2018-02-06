@@ -1,4 +1,4 @@
-Fork and merge DSCMs
+Fork and merge DSCMs (Distributed Source Control Managers)
 --------------------
 
 Freenet supports Git and Mercurial reasonably well out of the box as both can publish to standard web servers. 
