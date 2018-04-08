@@ -43,15 +43,11 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[FCPv2/FCPPluginReply](https://wiki.freenetproject.org/FCPv2/FCPPluginReply "FCPv2/FCPPluginReply")|
 |[FCPv2/GeneratedMetadata](https://wiki.freenetproject.org/FCPv2/GeneratedMetadata "FCPv2/GeneratedMetadata")|
 |[FCPv2/GetConfig](https://wiki.freenetproject.org/FCPv2/GetConfig "FCPv2/GetConfig")|
-|[FCPv2/GetNode](https://wiki.freenetproject.org/FCPv2/GetNode "FCPv2/GetNode")|
 |[FCPv2/GetPluginInfo](https://wiki.freenetproject.org/FCPv2/GetPluginInfo "FCPv2/GetPluginInfo")|
 |[FCPv2/GetRequestStatus](https://wiki.freenetproject.org/FCPv2/GetRequestStatus "FCPv2/GetRequestStatus")|
 |[FCPv2/IdentifierCollision](https://wiki.freenetproject.org/FCPv2/IdentifierCollision "FCPv2/IdentifierCollision")|
 |[FCPv2/ListPersistentRequests](https://wiki.freenetproject.org/FCPv2/ListPersistentRequests "FCPv2/ListPersistentRequests")|
-|[FCPv2/LoadPlugin](https://wiki.freenetproject.org/FCPv2/LoadPlugin "FCPv2/LoadPlugin")|
 |[FCPv2/ModifyConfig](https://wiki.freenetproject.org/FCPv2/ModifyConfig "FCPv2/ModifyConfig")|
-|[FCPv2/ModifyPeer](https://wiki.freenetproject.org/FCPv2/ModifyPeer "FCPv2/ModifyPeer")|
-|[FCPv2/ModifyPeerNote](https://wiki.freenetproject.org/FCPv2/ModifyPeerNote "FCPv2/ModifyPeerNote")|
 |[FCPv2/ModifyPersistentRequest](https://wiki.freenetproject.org/FCPv2/ModifyPersistentRequest "FCPv2/ModifyPersistentRequest")|
 |[FCPv2/NodeData](https://wiki.freenetproject.org/FCPv2/NodeData "FCPv2/NodeData")|
 |[FCPv2/PeerRemoved](https://wiki.freenetproject.org/FCPv2/PeerRemoved "FCPv2/PeerRemoved")|
@@ -71,7 +67,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[FCPv2/ProbeUptime](https://wiki.freenetproject.org/FCPv2/ProbeUptime "FCPv2/ProbeUptime")|
 |[FCPv2/ProtocolError](https://wiki.freenetproject.org/FCPv2/ProtocolError "FCPv2/ProtocolError")|
 |[FCPv2/ReloadPlugin](https://wiki.freenetproject.org/FCPv2/ReloadPlugin "FCPv2/ReloadPlugin")|
-|[FCPv2/RemovePeer](https://wiki.freenetproject.org/FCPv2/RemovePeer "FCPv2/RemovePeer")|
 |[FCPv2/RemovePlugin](https://wiki.freenetproject.org/FCPv2/RemovePlugin "FCPv2/RemovePlugin")|
 |[FCPv2/RemoveRequest](https://wiki.freenetproject.org/FCPv2/RemoveRequest "FCPv2/RemoveRequest")|
 |[FCPv2/SSKKeypair](https://wiki.freenetproject.org/FCPv2/SSKKeypair "FCPv2/SSKKeypair")|
@@ -81,7 +76,6 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |[FCPv2/SubscribedUSKRoundFinished](https://wiki.freenetproject.org/FCPv2/SubscribedUSKRoundFinished "FCPv2/SubscribedUSKRoundFinished")|
 |[FCPv2/SubscribedUSKSendingToNetwork](https://wiki.freenetproject.org/FCPv2/SubscribedUSKSendingToNetwork "FCPv2/SubscribedUSKSendingToNetwork")|
 |[FCPv2/SubscribedUSKUpdate](https://wiki.freenetproject.org/FCPv2/SubscribedUSKUpdate "FCPv2/SubscribedUSKUpdate")|
-|[FCPv2/UnknownNodeIdentifier](https://wiki.freenetproject.org/FCPv2/UnknownNodeIdentifier "FCPv2/UnknownNodeIdentifier")|
 |[FCPv2/UnknownPeerNoteType](https://wiki.freenetproject.org/FCPv2/UnknownPeerNoteType "FCPv2/UnknownPeerNoteType")|
 |[FCPv2/UnsubscribeUSK](https://wiki.freenetproject.org/FCPv2/UnsubscribeUSK "FCPv2/UnsubscribeUSK")|
 |[FCPv2/Void](https://wiki.freenetproject.org/FCPv2/Void "FCPv2/Void")|
