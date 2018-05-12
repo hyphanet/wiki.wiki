@@ -20,6 +20,8 @@ If you want to help with the move, see the [[Migration]] page.
 
 ### Documentation
 
+* [[Introduction to Freenet|Introduction]]
+
 * [[Building from source]]
 
 * [[Freenet Client Protocol (FCP) 2.0|FCPv2]]
