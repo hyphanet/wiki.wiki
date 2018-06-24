@@ -65,7 +65,7 @@ Most messages include an ''Identifier'', which identifies the request. This is m
 
 Blank lines between messages are ignored.
 
-Lines can be terminated with ''<LF>'' or ''<CR><LF>'', but not a mixture of both. All node-to-client message break with ''<LF>''.
+Lines can be terminated with `<LF>` or `<CR><LF>`, but not a mixture of both. All node-to-client message break with `<LF>`.
 
 ==Messages==
 
