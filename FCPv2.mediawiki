@@ -346,4 +346,4 @@ See [[FCPv2/PutFailed#Insert Error Codes]].
 
 ==Relevant Links==
 
-* [https://emu.freenetproject.org/pipermail/tech/2006-January/000538.html Matthew's introductory post to Tech mailing list]
+* [https://emu.freenetproject.org/pipermail/tech/2006-January/000538.html Matthew's introductory post to Tech mailing list] [https://www.mail-archive.com/tech@freenetproject.org/msg02410.html [Mirror]]
