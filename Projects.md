@@ -166,7 +166,7 @@ These are not full applications on their own, but tools which can be used by pro
 
 -   [lib-pyFreenet](https://github.com/freenet/lib-pyFreenet) - a Python library for using Freenet via [[FCPv2]]. Also includes freesitemgr, a console-based Freesite insertion utility. [Tutorial](http://localhost:8888/USK@38~ZdMc3Kgjq16te1A7UvRrAZadwviLgePY~CzCq32c,Z9vOKndIpemk~hfwg5yQvZKetfrm6AXs36WKVCvIOBo,AQACAAE/pyFreenet/1/)
 
--   [lib-rubyFreenet](https://archives.freenetproject.org/github-backups-official/lib-rubyFreenet.git/) - a Ruby library for using Freenet via [[FCPv2]]. Was official once, but then was not maintained for a while and thus was archived. Could easily become official again if someone decided to maintain it!
+-   [lib-rubyFreenet](https://archives.freenetproject.org/github-backups-official/lib-rubyFreenet.git/) - a Ruby library for using Freenet via [[FCPv2]]. Was official once, but then was not maintained for a while and thus was archived. Could easily become official again if someone decided to maintain it! [mirror](https://github.com/desyncr/lib-rubyFreenet)
 
 -   [ruby-fcp](https://github.com/desyncr/ruby-fcp) - a Ruby library for using Freenet via [[FCPv2]].
 
