@@ -168,8 +168,7 @@ These are not full applications on their own, but tools which can be used by pro
 
 -   [lib-rubyFreenet](https://archives.freenetproject.org/github-backups-official/lib-rubyFreenet.git/) - a Ruby library for using Freenet via [[FCPv2]]. Was official once, but then was not maintained for a while and thus was archived. Could easily become official again if someone decided to maintain it!
 
--   [ruby-fcp](https://github.com/desyncr/ruby-fcp) - a Ruby library for using Freenet via [[FCPv2]]. 
-**TODO:** Is this identical to lib-rubyFreenet?
+-   [ruby-fcp](https://github.com/desyncr/ruby-fcp) - a Ruby library for using Freenet via [[FCPv2]].
 
 Further lists of projects, sorted by their type
 -----------------------------------------------
