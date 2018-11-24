@@ -145,6 +145,7 @@ Lines can be terminated with ''LF'' or ''CRLF'', but not a mixture of both. All 
 * [[FCPv2-PutSuccessful|PutSuccessful]]
 * [[FCPv2-PutFetchable|PutFetchable]]
 * [[FCPv2-DataFound|DataFound]]
+* [[FCPv2-GetRequestStatus|GetRequestStatus]]
 * [[FCPv2-AllData|AllData]]
 * [[FCPv2-StartedCompression|StartedCompression]]
 * [[FCPv2-FinishedCompression|FinishedCompression]]
