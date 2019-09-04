@@ -1,4 +1,4 @@
-[Introduction to Freenet](https://retro64xyz.github.io/computers/2018/02/11/introduction-to-freenet/)
+[Introduction to Freenet](https://retro64xyz.gitlab.io/presentations/2018/02/11/introduction-to-freenet/)
 
 Freenet is free software which lets you anonymously share files, browse and publish "freesites" (web sites accessible only through Freenet) and chat on forums, without fear of censorship. Freenet is decentralised to make it less vulnerable to attack, and if used in "darknet" mode, where users only connect to their friends, is very difficult to detect.
 
