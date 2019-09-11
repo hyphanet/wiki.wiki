@@ -30,7 +30,7 @@ If you want to help with the move, see the [[Migration]] page.
 
 * [[Plugin API]]
 
-* [[Tips & Tricks]]
+* [Tips & Tricks](/freenet/wiki/wiki/Tips-&-Tricks)
 
 ### Get Involved 
 
