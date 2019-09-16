@@ -18,3 +18,7 @@ The protocol in use is not hardened against spam attacks, many boards are often 
 * [Sourceforge page](https://sourceforge.net/projects/jtcfrost/)
 * [SVN Repository](https://jtcfrost.svn.sourceforge.net/svnroot/jtcfrost)
 * [Frost freesite](http://127.0.0.1:8888/USK@oyjm9tEWQ1fYbYDsBfJ017-ip9uTPzPLB52QHMduBIc,HE~wfG205QnSscK-U9FX7hAtGVkJg1~GRjkU1qkceTE,AQABAAE/frost/-1/)
+
+## Frost-Next
+
+[The Kitty](http://127.0.0.1:8888/USK@~kiTTy3Rc2kOhIRnJl1P13JXtZeJSqln76h7DC3AgGw,Ocr6A3ZSED6iBZJZrCd9jTtW5JuxkRP7S4NXL9XWBgg,AQACAAE/The_Kitty/12/) version of the program is called Frost-Next. After installation I highly recommend reading the Help page.
