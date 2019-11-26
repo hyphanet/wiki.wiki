@@ -2,11 +2,11 @@
 
 ==Features that we cannot possibly release without==
 ;Fix the installers
-:The windows installer often breaks and we currently need a 32 bit Java for the wrapper.
+:The windows installer often breaks and we currently need a 32 bit Java for the wrapper. *fixed*
 
 ==Features that will probably go in==
 
-;Fix or remove Library
+;Fix or remove Library *a fix to spider needs to be deployed*
 :the new format indexes are easy to update and up to date, but the search usually fails. The code has been updated to keep the metadata for each btree node in the node above, we simply need somebody to run the spider on a fast machine to rebuild such an index. Hopefully performance will then be reasonable. Alternatively just remove search for the time being and depend on the index sites and bookmarks. In 1474: Replaced outdated indexes, not activating Library by default.
 
 ;Darknet enhancements
@@ -36,16 +36,17 @@
 :Make it easier to change the auto-update keys should that be necessary. Also some small changes to plugin updating to enable us to update essential plugins, and avoid forcing non-essential updates immediately, i.e. use the old one and download the new one, deploy it after asking the user or after rebooting.
 ;Easy way to insert big freesites
 :Provided by jSite and freesitemgr (from [https://github.com/freenet/pyFreenet/ pyFreenet]) for sites up to several hundred files and several GiB of data.
-==Features we could merge==
 
 ;Ogg Vorbis, Ogg Theora
 :Sajack's branches support filtering these common, open audio/video formats. These will be merged before 0.8.0.
+
+==Features we could merge==
 
 ;RSS, ATOM and SVG filters
 :Requires a new freenet-ext.jar with the JDOM library, but the code already exists. It may need testing though. The CSS filter by the same author required a lot of work to get polished and tested and working properly.
 
 ;Sone
-The popular microblogging/social chat app would be worth making official. It has scalability problems but the solutions are fairly clear and can be dealt with later.
+The popular microblogging/social chat app would be worth making official. It still has scalability problems, though.
 
 ;[[Wiki over Freenet|Jfniki]]
 Jfniki is probably worth making official, provided it is in an appropriate form (using toadlets).
