@@ -10,32 +10,32 @@
 :See [[Roadmap#085|0.8.5]]. The easy parts from this would be very useful, given we want Freenet to grow virally as a darknet. Hopefully this will help with marketing in general, especially as we are having to show fairly strong caveats for opennet in the first time setup wizard. Parts of the darknet enhancements have already been implemented. Specifically, we want to implement most stuff related to FOAF connections and invites.
 
 ==Already implemented==
-;Fixed wininstaller
+;✔ Fixed wininstaller
 :The [[Windows installer]] must work reliably. The alpha has been deployed. The main difficulty is that the current code cannot shut down the installer reliably, so it has to be done by hand in updating, and uninstall sometimes doesn't work immediately. We need to fix this before 0.8.0. However, the service code has been gotten rid of, so install mostly works. There are also issues with virus checkers; some of them have whitelisting programmes.
-;More peers for faster opennet nodes.
+;✔ More peers for faster opennet nodes.
 :Maximum number of connections is variable from 10 to 140, based on output bandwidth.
-;[[Plugin]] updating over Freenet.
-;Bulk vs realtime flag for requests
+;✔ [[Plugin]] updating over Freenet.
+;✔ Bulk vs realtime flag for requests
 :Bulk requests are optimised for throughput, realtime requests optimised for latency. Fproxy uses realtime requests, big downloads would generally use bulk requests.
-;Datastore I/O reduction.
+;✔ Datastore I/O reduction.
 :Specialised structure replacing bloom filters for the store: keeps a map of the first few bits of the key. This is implemented in the store-io branch which has not yet been deployed.
-;Freemail
+;✔ Freemail
 :Zidel improved Freetalk to integrate with the Web of Trust, with shorter addresses, using CAPTCHAs to prevent spam, better performance and reliability, and have a web interface, for his [[Google Summer of Code]] project.
-;Removed db4o
+;✔ Removed db4o
 :During summer 2014 toad ripped out db4o. This was deployed as purge-db4o in release 1468, with an urgent bugfix in 1469. This will need to be mandatory and there may still be rough edges to check on.
-;Multi-container freesites
+;✔ Multi-container freesites
 :Thanks saces. Finally merged for persistent requests in purge-db4o.
-;Make wrapper.jar updateable.
+;✔ Make wrapper.jar updateable.
 :This is implemented and apparently working in most cases (very old installs may have problems). Hence we have fixed some nasty bugs by updating the wrapper. It is planned eventually to split up freenet-ext.jar more fully.
-;fixed MP3 filter + audio tag.
-;Optimisations to CPU, disk I/O
-;Auto-update improvements
+;✔ fixed MP3 filter + audio tag.
+;✔ Optimisations to CPU, disk I/O
+;✔ Auto-update improvements
 :Make it easier to change the auto-update keys should that be necessary. Also some small changes to plugin updating to enable us to update essential plugins, and avoid forcing non-essential updates immediately, i.e. use the old one and download the new one, deploy it after asking the user or after rebooting.
-;Easy way to insert big freesites
+;✔ Easy way to insert big freesites
 :Provided by jSite and freesitemgr (from [https://github.com/freenet/pyFreenet/ pyFreenet]) for sites up to several hundred files and several GiB of data.
 
-;Ogg Vorbis, Ogg Theora
-:Sajack's branches support filtering these common, open audio/video formats. These will be merged before 0.8.0.
+;✔ Ogg Vorbis, Ogg Theora
+:Sajack's branches support filtering these common, open audio/video formats. These have been merged into next.
 
 ==Features we could merge==
 
