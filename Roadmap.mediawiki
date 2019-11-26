@@ -6,9 +6,6 @@
 
 ==Features that will probably go in==
 
-;Fix or remove Library *a fix to spider needs to be deployed*
-:the new format indexes are easy to update and up to date, but the search usually fails. The code has been updated to keep the metadata for each btree node in the node above, we simply need somebody to run the spider on a fast machine to rebuild such an index. Hopefully performance will then be reasonable. Alternatively just remove search for the time being and depend on the index sites and bookmarks. In 1474: Replaced outdated indexes, not activating Library by default.
-
 ;Darknet enhancements
 :See [[Roadmap#085|0.8.5]]. The easy parts from this would be very useful, given we want Freenet to grow virally as a darknet. Hopefully this will help with marketing in general, especially as we are having to show fairly strong caveats for opennet in the first time setup wizard. Parts of the darknet enhancements have already been implemented. Specifically, we want to implement most stuff related to FOAF connections and invites.
 
@@ -41,6 +38,9 @@
 :Sajack's branches support filtering these common, open audio/video formats. These will be merged before 0.8.0.
 
 ==Features we could merge==
+
+;Fix or remove Library
+:the new format indexes are easy to update and up to date, but the search usually fails. The code has been updated to keep the metadata for each btree node in the node above, we simply need somebody to run the spider on a fast machine to rebuild such an index. Hopefully performance will then be reasonable. Alternatively just remove search for the time being and depend on the index sites and bookmarks. In 1474: Replaced outdated indexes, not activating Library by default.
 
 ;RSS, ATOM and SVG filters
 :Requires a new freenet-ext.jar with the JDOM library, but the code already exists. It may need testing though. The CSS filter by the same author required a lot of work to get polished and tested and working properly.
