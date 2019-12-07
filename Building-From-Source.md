@@ -31,22 +31,11 @@ The bonus when using Eclipse compared to other IDEs is that we host working Ecli
 
 ### Building manually on command line interface
 
-To get the latest source from Github, build Freenet, run the test and build Javadoc:
+To get the latest source from Github, build the Freenet jar:
 
     git clone git://github.com/freenet/fred.git
     cd fred
-    ant
-
-You need the optional ANT tasks installed. On Debian, you can use `aptitude install ant-optional` for this. For more advanced build options, see `README.clean-build`.
-
-The impatient can use the following to skip the tests and the Javadoc:
-
-    ant -Dtest.skip=true -Ddoc.skip=true
-
-For Help use
-
-    ant -p
-    ant help
+    ./gradlew jar
 
 To get the latest version of the source use
 
