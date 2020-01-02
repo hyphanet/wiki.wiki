@@ -82,7 +82,7 @@ This FAQ is being migrated / cleaned up from the FAQ on the [website](http://fre
 
 ### What is Freenet?
 
-Freenet is a platform for censorship-resistant communication and publishing. It is designed to ensure true freedom of communication over the Internet. It allows anybody to publish and read information with complete anonymity. Nobody controls Freenet, not even its creators, meaning that the system is not vulnerable to manipulation or shutdown. Freenet is also very efficient in how it deals with information, adaptively replicating content in response to demand. For more information, see [What is Freenet?](https://freenetproject.org/about.html#introduction)
+Freenet is a platform for censorship-resistant communication and publishing. It is designed to ensure true freedom of communication over the Internet. It allows anybody to publish and read information with complete anonymity. Nobody controls Freenet, not even its creators, meaning that the system is not vulnerable to manipulation or shutdown. Freenet is also very efficient in how it deals with information, adaptively replicating content in response to demand. For more information, see [What is Freenet?](https://freenetproject.org/pages/about.html#introduction)
 
 ### How is Freenet different to Tor? Can I access Google/Facebook/etc through Freenet?
 
