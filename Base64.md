@@ -1,3 +1,5 @@
+### Base 64 as used in Freenet
+
 Freenet uses a variant of Base 64 encoding for its keys to convert a block of bytes (for example a hash) into a URI component.
 
 The encoding we use consists of:
