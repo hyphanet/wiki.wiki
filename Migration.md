@@ -31,17 +31,14 @@ For now, you can add the following line to your `/etc/hosts` file to access them
 |--- |
 |[2013 Freenet meetup](https://wiki.freenetproject.org/2013_Freenet_meetup "2013 Freenet meetup")|
 |[Application Patterns](https://wiki.freenetproject.org/Application_Patterns "Application Patterns")|
-|[Base64](https://wiki.freenetproject.org/Base64 "Base64")|
 |[DVCS with Web of Trust Infocalypse](https://wiki.freenetproject.org/DVCS_with_Web_of_Trust_Infocalypse "DVCS with Web of Trust Infocalypse")|
 |[Darknet usability](https://wiki.freenetproject.org/Darknet_usability "Darknet usability")|
 |[FCP2lib.NET](https://wiki.freenetproject.org/FCP2lib.NET "FCP2lib.NET")|
 |[FCPv2/ConfigData](https://wiki.freenetproject.org/FCPv2/ConfigData "FCPv2/ConfigData")|
-|[FCPv2/Disconnect](https://wiki.freenetproject.org/FCPv2/Disconnect "FCPv2/Disconnect")|
 |[FCPv2/EndListPeerNotes](https://wiki.freenetproject.org/FCPv2/EndListPeerNotes "FCPv2/EndListPeerNotes")|
 |[FCPv2/EndListPeers](https://wiki.freenetproject.org/FCPv2/EndListPeers "FCPv2/EndListPeers")|
 |[FCPv2/FCPPluginMessage](https://wiki.freenetproject.org/FCPv2/FCPPluginMessage "FCPv2/FCPPluginMessage")|
 |[FCPv2/FCPPluginReply](https://wiki.freenetproject.org/FCPv2/FCPPluginReply "FCPv2/FCPPluginReply")|
-|[FCPv2/GeneratedMetadata](https://wiki.freenetproject.org/FCPv2/GeneratedMetadata "FCPv2/GeneratedMetadata")|
 |[FCPv2/GetConfig](https://wiki.freenetproject.org/FCPv2/GetConfig "FCPv2/GetConfig")|
 |[FCPv2/GetPluginInfo](https://wiki.freenetproject.org/FCPv2/GetPluginInfo "FCPv2/GetPluginInfo")|
 |[FCPv2/GetRequestStatus](https://wiki.freenetproject.org/FCPv2/GetRequestStatus "FCPv2/GetRequestStatus")|
