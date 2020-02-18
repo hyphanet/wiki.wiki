@@ -443,7 +443,7 @@ Contributing
 
 ### I have this great idea....
 
-Good! First step: read the [mailing list archives](https://freenetproject.org/help.html#mailing-lists). Odds are good that someone else had the same idea and discussed it with the group. Either a flaw was found in the idea, or perhaps it was decided to postpone implementing the idea until later. Some examples of ideas already discussed are storing information by content hash, key redirection, signed keys/data, use of UDP, server discovery, URLs, document versioning, and others. If you don't see the idea discussed in the archives, by all means bring it up in the appropriate [mailing list](https://freenetproject.org/help.html#mailing-lists).
+Good! First step: read the [mailing list archives](https://www.mail-archive.com/devl@freenetproject.org/). Odds are good that someone else had the same idea and discussed it with the group. Either a flaw was found in the idea, or perhaps it was decided to postpone implementing the idea until later. Some examples of ideas already discussed are storing information by content hash, key redirection, signed keys/data, use of UDP, server discovery, URLs, document versioning, and others. If you don't see the idea discussed in the archives, by all means bring it up in the appropriate [mailing list](https://www.mail-archive.com/devl@freenetproject.org/).
 
 ### Can I contribute to the Freenet Project?
 
@@ -457,13 +457,13 @@ Absolutely. Even if you don't have the time or skills to become a co-developer o
 
 If you are a developer, you can help by working on Freenet itself, or by creating other applications to run on Freenet. External applications (such as FMS, the main forums system used on Freenet) use the [Freenet Client Protocol](https://wiki.freenetproject.org/FCPv2) to talk to Fred. Another possibility is writing plugins - these are written in Java and run in Freenet's JVM, and can be bundled with Freenet when they are ready. A popular plugin is Sone, which is a microblogging/social app over Freenet. You can see how to install FMS and Sone on e.g. the Freenet Social Networking Guide freesite.
 
-If you want to work on Freenet itself, see [here](https://freenetproject.org/contribute.html#developers) to get the source code.
+If you want to work on Freenet itself, see [here](https://wiki.freenetproject.org/Development#obtaining-the-source-code) to get the source code.
 
 Improvements to this website, fixes for spelling/grammar mistakes, new ideas (see the previous answer), are all welcome. You may find [the wiki](https://wiki.freenetproject.org/Main_Page) helpful.
 
 If you have any questions about contributing, please contact us, via the [developers mailing list](https://emu.freenetproject.org/cgi-bin/mailman/listinfo/devl/), the [irc channel](https://freenetproject.org/help.html#irc), the [support mailing list](https://emu.freenetproject.org/cgi-bin/mailman/listinfo/support) or anonymously via the freenet board on FMS.
 
-Last but not least you can [donate](https://freenetproject.org/donate.html) to support our paid developer(s) and cover server costs.
+Last but not least you can [donate](https://freenetproject.org/pages/donate.html) to support our paid developer(s) and cover server costs.
 
 ### How can I access the code and website?
 
@@ -471,7 +471,7 @@ See our [GitHub repository](https://github.com/freenet/).
 
 ### What tools do I need to help develop?
 
-Building Freenet requires JDK 1.6 or later. You can download the source tarballs on the download page for a specific build, or use git to get an up to date copy of the source, see [here](https://freenetproject.org/contribute.html#developers) for details. Further instructions for building and deploying the server are included with the code itself.
+Building Freenet requires JDK 1.8 or later. You can download the source tarballs on the download page for a specific build, or use git to get an up to date copy of the source, see [here](https://wiki.freenetproject.org/Development) for details. Further instructions for building and deploying the server are included with the code itself.
 
 ### Is there a Help Site that goes deeper into the questions newbies may have about Freenet, and where people can contribute too?
 
@@ -496,4 +496,4 @@ Content which is popular should persist indefinitely, for example most freesites
 
 ### Why is Freenet implemented in Java?
 
-Opinions differ about the choice of java for the reference implementation of Freenet (even among the core developers). [Ian Clarke](https://freenetproject.org/about.html#people) and several other developers are java proponents and the choice for java was made. Even if everybody could be convinced to switch to a different language reimplementing the current Freenet protocol would be quite a big task, and take up a significant amount of time, while there is only a limited amount of developer-time available. Flame wars on the development list about the language choice aren't welcome, people willing to implement Freenet in other languages however are very much encouraged to try. Don't underestimate the amount of work however.
+Opinions differ about the choice of java for the reference implementation of Freenet (even among the core developers). [Ian Clarke](https://wiki.freenetproject.org/People#ian-clarke) and several other developers are java proponents and the choice for java was made. Even if everybody could be convinced to switch to a different language reimplementing the current Freenet protocol would be quite a big task, and take up a significant amount of time, while there is only a limited amount of developer-time available. Flame wars on the development list about the language choice aren't welcome, people willing to implement Freenet in other languages however are very much encouraged to try. Don't underestimate the amount of work however.
