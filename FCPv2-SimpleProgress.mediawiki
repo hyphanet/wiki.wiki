@@ -5,13 +5,15 @@
 ==Example==
 
  SimpleProgress
- Total=12288 // 12,288 blocks we can fetch
- Required=8192 // we only need 8,192 of them (because of splitfile redundancy)
- Failed=452 // 452 of them have failed due to running out of retries
- FatallyFailed=0 // none of them have encountered fatal errors
  Succeeded=1027 // we have successfully fetched 1,027 blocks
- FinalizedTotal=true // the Total will not increase any further (if this is false, it may increase; it will never decrease)
  Identifier=Request Number One
+ Required=8192 // we only need 8,192 of them (because of splitfile redundancy)
+ FinalizedTotal=true // the Total will not increase any further (if this is false, it may increase; it will never decrease)
+ MinSuccessFetchBlocks // How many blocks will need to be fetched to reconstruct the file
+ Failed=452 // 452 of them have failed due to running out of retries
+ Total=12288 // 12,288 blocks we can fetch
+ LastProgress // unix timestamp
+ FatallyFailed=0 // none of them have encountered fatal errors
  Global=true // true if the request is on the global queue, false otherwise
  EndMessage
 
