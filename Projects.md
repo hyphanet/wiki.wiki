@@ -95,7 +95,7 @@ External
 
 - [[FMS]] - The most used forum system on Freenet. Not official because it is C++ which is not as secure as Java.
 
-- [jFMS](http://127.0.0.1:8888/USK@vytzawkXsTcNzUh~utLVBWrh97i4aBx-rMVFDQo-wlw,qszc-N3w8IPEpOZt18IUapGdENTtqEuSfss5l64Mdoc,AQACAAE/jfms/8/) - FMS compatible news client. [Mirror](https://github.com/desyncr/jfms)
+- [jFMS](http://127.0.0.1:8888/USK@vytzawkXsTcNzUh~utLVBWrh97i4aBx-rMVFDQo-wlw,qszc-N3w8IPEpOZt18IUapGdENTtqEuSfss5l64Mdoc,AQACAAE/jfms/8/) - jFMS is a Java implementation of the Freenet Message System (FMS) using the JavaFX toolkit. It is a graphical application in style of a classic newsreader or email client. [Mirror](https://github.com/desyncr/jfms)
 
 - [fniki](http://127.0.0.1:8888/USK@Gq-FBhpgvr11VGpapG~y0rGFOAHVfzyW1WoKGwK-fFw,MpzFUh5Rmw6N~aMKwm9h2Uk~6aTRhYaY0shXVotgBUc,AQACAAE/fniki/30/) - Wiki over Freenet. See also: [[Wiki over Freenet|Wiki-over-Freenet]].
 
