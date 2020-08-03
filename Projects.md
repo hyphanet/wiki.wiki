@@ -139,6 +139,8 @@ See also: [[Distro packages|Distro-Packages]]
 
 -   [Android Port of Freenet](https://github.com/NiteshBharadwaj/Fred-Staging-Android) - not complete yet. Not officially reviewed. If you want to finish it, read [this](https://bugs.freenetproject.org/view.php?id=6765) bugtracker entry first. [NiteshBharadwaj](http://github.com/NiteshBharadwaj)
 
+-   [Freenet Mobile](https://github.com/freenet-mobile/app) - Freenet for Android. Currently beta 0.1. [Release message](https://www.mail-archive.com/devl@freenetproject.org/msg55158.html). Not official. [freenet-mobile](https://github.com/freenet-mobile).
+
 -   [AUR package](https://aur.archlinux.org/packages/freenet/) - for the operating system ArchLinux. Not official yet.
 
 -   [Debian package](https://github.com/freenet/debian) - for the operating system Debian Linux. Not official yet, has not been maintained for a while. A maintainer would be highly appreciated!
