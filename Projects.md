@@ -18,7 +18,7 @@ Core
 - [[FOE]] - **F**reenet **O**SGi **e**xperiment . An [OSGi](https://en.wikipedia.org/wiki/OSGi) version of Freenet. Not officially reviewed. [saces](http://github.com/saces)
 
 - [[fred]] - **f**reenet **re**ference **d**aemon - the Freenet core itself. 
-    - Release manager: [Thynix](http://github.com/Thynix)
+    - Release manager: [ArneBab](http://github.com/ArneBab)
     - Active developers:
         - [toad](http://github.com/toad)
         - [nextgens](http://github.com/nextgens)
