@@ -1,6 +1,6 @@
 The most popular forum system on Freenet.  
 
-It's not part of the official Freenet codebase because it is written in C++, which is not as secure as Java, and because there has been no official review of its code.
+It's not part of the official Freenet codebase because it is written in C++ (which is harder to secure than Java and cannot easily be embedded in the Freenet web interface), and because there has been no official review of its code.
 
 It can be obtained through the [FMS freesite](http://127.0.0.1:8888/USK@0npnMrqZNKRCRoGojZV93UNHCMN-6UU3rRSAmP6jNLE,~BG-edFtdCC1cSH4O3BWdeIYa8Sw5DfyrSV-TKdO5ec,AQACAAE/fms/142/)
 
