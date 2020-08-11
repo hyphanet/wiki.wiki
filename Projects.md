@@ -52,6 +52,8 @@ Plugins
 
 - [jfniki](http://127.0.0.1:8888/USK@kRM~jJVREwnN2qnA8R0Vt8HmpfRzBZ0j4rHC2cQ-0hw,2xcoQVdQLyqfTpF2DpkdUIbHFCeL4W~2X1phUYymnhM,AQACAAE/jfniki_releases/20/) - Wiki over Freenet. See also: [[Wiki over Freenet|Wiki-over-Freenet]].
 
+- [KeepAlive](https://github.com/redwerk/plugin-KeepAlive/releases) - Keep freenet keys working by uploading missing blocks when availability gets too low.
+
 - [KeyUtils](https://github.com/freenet/plugin-KeyUtils), formerly KeyExplorer - a tool for looking at the low-level data of [[Freenet Keys|Freenet-Key]]. Officially included. [saces](http://github.com/saces)
 
 - [[Library]] - a search engine for searching Freenet sites. Officially included. ([github](http://github.com/freenet/plugin-Library-staging)) - [infinity0](http://github.com/infinity0), [platy](http://github.com/platy), [j16sdiz](http://github.com/j16sdiz)
@@ -61,6 +63,8 @@ Plugins
 - [Shoeshop](https://d6.gnutella2.info/freenet/USK@MYLAnId-ZEyXhDGGbYOa1gOtkZZrFNTXjFl1dibLj9E,Xpu27DoAKKc8b0718E-ZteFrGqCYROe7XBBJI57pB4M,AQACAAE/Shoeshop/3/) - utilities and helpers for sneakernet: export files and sites as fblob, import fblobs. Not official yet: Not reviewed. Also, according to saces, it lacks persistence and job management needs improvements.
 
 - [[Sone]] – a social network implementation á la Facebook. Not official due to performance issues and because someone has to review the code yet.
+
+- [[Spider]], replacement for the [[XMLSpider]] crawler which served as backend for the Library search engine. [platy](http://github.com/platy), [j16sdiz](http://github.com/j16sdiz)
 
 - [ThawIndexBrowser](http://github.com/freenet/plugin-ThawIndexBrowser-staging) - a tool for looking at file lists which were uploaded by [[Thaw]]. Officially included. [saces](http://github.com/saces)
 
