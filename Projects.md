@@ -72,7 +72,7 @@ Plugins
 
 - [WoTNS](https://github.com/Bombe/WoTNS) - Web of Trust Name Service aims at building a [DNS](https://en.wikipedia.org/wiki/Domain_Name_System)-like service on top of Freenet. Based on [[Web of Trust|Web-Of-Trust]]. Could be superseded by implementing [shortest unique nickname generation](https://bugs.freenetproject.org/view.php?id=6072) at Web of Trust. [Bombe](http://github.com/Bombe)
 
-- [[XMLSpider]] - deprecated crawler which served as backend for the Library search engine. Superseeded by [[Spider]]. [platy](http://github.com/platy), [j16sdiz](http://github.com/j16sdiz)
+- [[Spider]], replacement for the [[XMLSpider]] crawler which served as backend for the Library search engine. [platy](http://github.com/platy), [j16sdiz](http://github.com/j16sdiz)
 
 (also see the [plugin list in the bugtracker](https://bugs.freenetproject.org/view.php?id=6343). We should merge that here)
 
