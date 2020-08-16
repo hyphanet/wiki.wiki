@@ -2,7 +2,7 @@
 
 ==Features that we cannot possibly release without==
 ;Fix the installers
-:The windows installer often breaks and we currently need a 32 bit Java for the wrapper. *fixed*
+:The windows installer often breaks and we currently need a 32 bit Java for the wrapper. *fixed but NOT YET FULLY RELEASED*
 
 ==Features that will probably go in==
 
