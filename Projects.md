@@ -58,6 +58,8 @@ Plugins
 
 - [[Library]] - a search engine for searching Freenet sites. Officially included. ([github](http://github.com/freenet/plugin-Library-staging)) - [infinity0](http://github.com/infinity0), [platy](http://github.com/platy), [j16sdiz](http://github.com/j16sdiz)
 
+- [N2NChat](https://github.com/Thynix/N2NChat) - real-time chat rooms between groups of people that are connected as friends on Freenet.
+
 - [ShareWiki](http://localhost:8888/USK@3m9~UmzGd5IZaXUbSwPw93wHIz5AtqsWNnJR-5prXbs,4jemsUNA1C4Fep9X5uXb5bnlTE4tVm8YgEjy4k4cvq4,AQACAAE/ShareWiki/2/) - an unofficial plugin for the fast creation of small freesites. It is a modification of ShareLink. [Tutorial](http://localhost:8888/USK@sSt6hfV6p2CjI9ktXZ0lmpgx9JHVZPn5AqW3hW7qpEI,KOBaOBGwYZvGUgGcSJ6l4Ht90yGmd6Sl9L~xBtEh6zA,AQACAAE/ShareWiki%20example/3/)
 
 - [Shoeshop](https://d6.gnutella2.info/freenet/USK@MYLAnId-ZEyXhDGGbYOa1gOtkZZrFNTXjFl1dibLj9E,Xpu27DoAKKc8b0718E-ZteFrGqCYROe7XBBJI57pB4M,AQACAAE/Shoeshop/3/) - utilities and helpers for sneakernet: export files and sites as fblob, import fblobs. Not official yet: Not reviewed. Also, according to saces, it lacks persistence and job management needs improvements.
@@ -75,8 +77,6 @@ Plugins
 - [[Web of Trust|Web-Of-Trust]] - a collaborative spam filter framework for building other apps on top. Used by FlogHelper, Freetalk, Freemail, Sone. Officially included. [xor-freenet](http://github.com/xor-freenet)
 
 - [WoTNS](https://github.com/Bombe/WoTNS) - Web of Trust Name Service aims at building a [DNS](https://en.wikipedia.org/wiki/Domain_Name_System)-like service on top of Freenet. Based on [[Web of Trust|Web-Of-Trust]]. Could be superseded by implementing [shortest unique nickname generation](https://bugs.freenetproject.org/view.php?id=6072) at Web of Trust. [Bombe](http://github.com/Bombe)
-
-- [[Spider]], replacement for the [[XMLSpider]] crawler which served as backend for the Library search engine. [platy](http://github.com/platy), [j16sdiz](http://github.com/j16sdiz)
 
 (also see the [plugin list in the bugtracker](https://bugs.freenetproject.org/view.php?id=6343). We should merge that here)
 
