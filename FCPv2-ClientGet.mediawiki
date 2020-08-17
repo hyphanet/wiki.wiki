@@ -1,5 +1,3 @@
-{{FCP}}
-
 ==ClientGet==
 
 After a '''ClientGet''' the node will respond with a [[FCPv2/PersistentGet|PersistentGet]] message (also you can receive this message if you are watching the [[FCPv2#Persistence and the Global Queue|global queue]] and another node send this message).
