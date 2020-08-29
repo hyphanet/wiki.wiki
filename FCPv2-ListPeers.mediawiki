@@ -1,5 +1,3 @@
-{{FCP}}
-
 '''ListPeers''' asks the Freenet node for a list of other Freenet nodes connected directly to you ([[Peer]]s).
 
 This message is replied to using [[FCPv2-Peer|Peer]].
