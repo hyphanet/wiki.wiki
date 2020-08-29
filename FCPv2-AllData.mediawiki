@@ -1,5 +1,3 @@
-{{FCP}}
-
 '''AllData''' is a message from the node returning data from the node.
 
 For a [[FCPv2/ClientGet|ClientGet]] with <code>ReturnType=direct</code>, the data is returned directly to the client, all at once, using the '''AllData''' message. Obviously in many situations this will not be desirable, hence the other ReturnType options.
