@@ -1,5 +1,3 @@
-{{FCP}}
-
 ==Description==
 
 '''ClientPut''' is used to specify an insert into Freenet of a single file. This may be provided by referring to a file on disk, including the data directly in the message, or redirecting to another [[Freenet key|key]].
