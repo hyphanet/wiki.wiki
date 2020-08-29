@@ -1,5 +1,3 @@
-{{FCP|PutFailedMessage.java}}
-
 '''PutFailed''' indicates that an insert has failed. The error codes and their descriptions are listed below.
 
 ==Example==
