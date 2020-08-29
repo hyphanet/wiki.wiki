@@ -1,4 +1,4 @@
-'''TestDDARequest''' must be sent before any operation involving [[DDA]] is requested. If you don't, the node will reply with {{Lsib|ProtocolError}} code 25. 
+'''TestDDARequest''' must be sent before any operation involving [[DDA]] is requested. If you don't, the node will reply with [[ProtocolError]] code 25. 
 The node will respond with a [[FCPv2/TestDDAReply|TestDDAReply]] message.
 
 You can send more than one TestDDARequest message for different directories if necessary : the node handles them per socket, meaning that if you close/reopen the socket you have to re-do it.
