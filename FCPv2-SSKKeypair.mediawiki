@@ -1,5 +1,3 @@
-{{FCP}}
-
 '''SSKKeypair''' is a message sent from the Freenet node to a client program in response to the client issuing a [[FCPv2/GenerateSSK|GenerateSSK]] command.
 
 ==Example==
