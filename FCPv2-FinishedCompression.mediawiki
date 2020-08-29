@@ -1,5 +1,3 @@
-{{FCP}}
-
 '''FinishedCompression''' indicates that your Freenet node has finished trying to compress the data. It tells you which codec was used to compress the data, what the original size of the data was in bytes, and what the size of the data was after compression.
 
 ==Example==
