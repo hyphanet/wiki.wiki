@@ -1,5 +1,3 @@
-{{FCP}}
-
 '''PutSuccessful''' is sent from the Freenet node to a client program and indicates the successful completion if the insert of data into Freenet.
 
 ==Example==
