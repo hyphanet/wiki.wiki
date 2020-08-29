@@ -1,5 +1,3 @@
-{{FCP}}
-
 '''ExpectedMIME''' is sent when we have a reasonable idea what the final MIME type of the data we are downloading will be. This is wrong occasionally.
 
 ==Example==
