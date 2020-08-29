@@ -1,5 +1,3 @@
-{{FCP}}
-
 '''DataFound''' indicates a successful fetch of the key, but does not actually include the data. See [[FCPv2-GetRequestStatus|GetRequestStatus]] and [[FCPv2-AllData|AllData]].
 
 ==Example==
