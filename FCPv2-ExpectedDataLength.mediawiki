@@ -1,5 +1,3 @@
-{{FCP}}
-
 '''ExpectedDataLength''' is sent when we have a reasonable idea what the final size of the data we are downloading will be. This can change several times before the final outcome, but should be accurate once total finalized is set in the SimpleProgress message.
 
 ==Example==
