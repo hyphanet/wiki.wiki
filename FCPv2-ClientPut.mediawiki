@@ -67,11 +67,11 @@ A filename may be specified using the <code>TargetFilename</code> option. This i
 |no
 |0
 |
-|Allows additional insertion status updates beyond the standard {{lsub|..|PutSuccessful}} and {{lsub|..|PutFailed}} updates.
-*bit 0: send {{lsub|..|SimpleProgress}} messages
-*bit 3: send {{lsub|..|ExpectedHashes}} message
-*bit 8: send {{lsub|..|PutFetchable}} message
-*bit 9: send {{lsub|..|StartedCompression}} and {{lsub|..|FinishedCompression}} messages
+|Allows additional insertion status updates beyond the standard [[PutSuccessful]] and [[PutFailed]] updates.
+*bit 0: send [[SimpleProgress]] messages
+*bit 3: send [[ExpectedHashes]] message
+*bit 8: send [[PutFetchable]] message
+*bit 9: send [[StartedCompression]] and [[FinishedCompression]] messages
 |-
 |MaxRetries
 |align="left"|Integer -1 to 999999+?
@@ -99,7 +99,7 @@ A filename may be specified using the <code>TargetFilename</code> option. This i
 |no
 |false
 |
-|Whether the insert is visible on the global queue or not. If you set this as true, you should probably do a {{lsub|..|WatchGlobal}}, or you won't get any {{lsub|..|PutSuccessful}} / {{lsub|..|PutFailed}} message
+|Whether the insert is visible on the global queue or not. If you set this as true, you should probably do a [[WatchGlobal]], or you won't get any [[PutSuccessful]] / [[PutFailed]] message
 |-
 |DontCompress
 |[true,'''false''']
@@ -113,14 +113,14 @@ A filename may be specified using the <code>TargetFilename</code> option. This i
 |no
 |
 |
-|The node will try to compress the data with the given codec(s).  If more then one codec is given the node will try to find the best in the given order.  The node tells the supported codecs in the {{lsub|..|NodeHello}} message.  This setting was introduced in 1231.
+|The node will try to compress the data with the given codec(s).  If more then one codec is given the node will try to find the best in the given order.  The node tells the supported codecs in the [[NodeHello]] message.  This setting was introduced in 1231.
 |-
 |ClientToken
 |Arbitrary string
 |no
 |
 |
-|Returned to the client in the {{lsub|..|PersistentPut}} message if this is a persistent request.
+|Returned to the client in the [[PersistentPut]] message if this is a persistent request.
 |-
 |[[FCPv2#Persistence and the Global Queue|Persistence]]
 |['''connection''',reboot,forever]
