@@ -1,5 +1,3 @@
-{{FCP|EnterFiniteCooldown.java}}
-
 '''EnterFiniteCooldown''' indicates that all the blocks in a request have been requested from the network 3 times (some of them may have succeeded, but not all), and the remaining blocks are waiting for 30 minutes before they can be tried again. There is no point routing the same requests over and over so Freenet won't; thanks to ULPRs, there is a good chance it will be notified if the data is found by other nodes in the meantime.
 
 ==Example==
