@@ -1,5 +1,3 @@
-{{FCP}}
-
 '''PersistentRequestRemoved''' a response from the node replying to a [[FCPv2/RemoveRequest|RemoveRequest/RemovePersistentRequest]] message, and confirming that the request was removed from either the global queue or from the local queue.
 
 ==Example==
