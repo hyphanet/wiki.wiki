@@ -1,5 +1,3 @@
-{{FCP}}
-
 '''TestDDAReply''' is a message from the node initiated by a [[FCPv2/TestDDARequest|TestDDARequest]] message from the client.
 
 You '''MUST''' send a [[FCPv2/TestDDAResponse|TestDDAResponse]] message after getting it otherwise the node won't clean up the temporary files it has created.
