@@ -1,5 +1,3 @@
-{{FCP}}
-
 ==Description==
 '''Disconnect''' will immediately disconnect the FCP client from the server. No confirmation message is sent by the node.  Disconnect contains no data.
 
