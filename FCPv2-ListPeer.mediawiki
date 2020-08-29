@@ -1,5 +1,3 @@
-{{FCP}}
-
 '''ListPeer''' asks the Freenet node for the details of a given Freenet node connected directly to it (in a [[FCPv2-Peer|Peer]] message). If the node can not find the requested node, an [[FCPv2-UnknownNodeIdentifier|UnknownNodeIdentifier]] message is sent.
 
 ==Example (build 1134)==
