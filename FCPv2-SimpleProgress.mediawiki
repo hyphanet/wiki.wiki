@@ -1,5 +1,3 @@
-{{FCP}}
-
 '''SimpleProgress''' indicates the progress of a large request (usually a splitfile, a big file which is split across a large number of blocks). 
 
 ==Example==
