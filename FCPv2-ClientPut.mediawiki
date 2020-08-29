@@ -67,11 +67,11 @@ A filename may be specified using the <code>TargetFilename</code> option. This i
 |no
 |0
 |
-|Allows additional insertion status updates beyond the standard [[PutSuccessful]] and [[PutFailed]] updates.
-*bit 0: send [[SimpleProgress]] messages
-*bit 3: send [[ExpectedHashes]] message
-*bit 8: send [[PutFetchable]] message
-*bit 9: send [[StartedCompression]] and [[FinishedCompression]] messages
+|Allows additional insertion status updates beyond the standard [[FCPv2-PutSuccessful]] and [[FCPv2-PutFailed]] updates.
+*bit 0: send [[FCPv2-SimpleProgress]] messages
+*bit 3: send [[FCPv2-ExpectedHashes]] message
+*bit 8: send [[FCPv2-PutFetchable]] message
+*bit 9: send [[FCPv2-StartedCompression]] and [[FCPv2-FinishedCompression]] messages
 |-
 |MaxRetries
 |align="left"|Integer -1 to 999999+?
@@ -99,7 +99,7 @@ A filename may be specified using the <code>TargetFilename</code> option. This i
 |no
 |false
 |
-|Whether the insert is visible on the global queue or not. If you set this as true, you should probably do a [[WatchGlobal]], or you won't get any [[PutSuccessful]] / [[PutFailed]] message
+|Whether the insert is visible on the global queue or not. If you set this as true, you should probably do a [[WatchGlobal]], or you won't get any [[FCPv2-PutSuccessful]] / [[FCPv2-PutFailed]] message
 |-
 |DontCompress
 |[true,'''false''']
