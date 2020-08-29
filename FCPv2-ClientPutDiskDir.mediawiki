@@ -1,6 +1,3 @@
-{{FCP}}
-
-{{Stub}}
 
 '''ClientPutDiskDir''' inserts an entire on-disk directory (including sub-directories) under a single key (technically, as a manifest file), so that each of the inserted files is located using the same key like this:
 
