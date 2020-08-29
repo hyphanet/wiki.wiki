@@ -1,5 +1,3 @@
-{{FCP|PersistentPut.java}}
-
 '''PersistentPut''' is a message from the node replying to a [[FCPv2/ClientPut|ClientPut]] and confirming the details or the request (possibly for clients other than the one that issued the [[FCPv2/ClientPut|ClientPut]], if it is on the [[FCPv2#Persistence and the Global Queue|global queue]])
 
 ==Example==
