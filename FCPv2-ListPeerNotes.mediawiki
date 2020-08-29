@@ -1,5 +1,3 @@
-{{FCP}}
-
 '''ListPeerNotes''' lists the peer notes for a given peer of your Freenet node.
 
 This message is replied to with [[FCPv2-PeerNote|PeerNote]] and finished with [[FCPv2-EndListPeerNotes|EndListPeerNotes]].
