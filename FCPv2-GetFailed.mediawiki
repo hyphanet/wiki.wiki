@@ -1,5 +1,3 @@
-{{FCP|GetFailedMessage.java}}
-
 '''GetFailed''' indicates a Freenet retrieval has failed. See below for error codes and their descriptions.
 Complex '''GetFailed''' messages are also possible; the format is identical to that of a [[FCPv2/PutFailed|PutFailed]].
 
