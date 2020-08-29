@@ -1,5 +1,3 @@
-{{FCP}}
-
 '''TestDDAResponse''' should be sent *AFTER* a [[FCPv2/TestDDAReply|TestDDAReply]] message is received. The node will respond with a [[FCPv2/TestDDAComplete|TestDDAComplete]] message.
 
 ==Example==
