@@ -1,7 +1,5 @@
 == Overview ==
 
-{{TOC R}}
-
 This page lists project ideas for Google Summer of Code 2016. 
 
 The tasks are split into categories, sorted from '''high level''' (web interface, plugins, applications) to '''low level''' (crypto, frameworks, transport layer).
