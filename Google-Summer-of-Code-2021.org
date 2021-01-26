@@ -1,3 +1,23 @@
+* Brainstorming
+
+- decentralized programming
+  - finish porting infocalypse to python3 so it can be used again
+  - improve upon the WoT integration started by operhiem1
+- content filters for modern codecs would make Freenet viable for realtime streaming
+  - ogg opus
+  - webm with vp9 (direct streaming) or av1 (stream on demand)
+- plugin furbishing: Freemail, Keepalive, Freereader, Shoeshop, Floghelper, Flircp, and JFniki need work to make the workflows enjoyable
+- add a simple beta-channel for each release by choosing a separate update key with a sitename derived from the next release
+- Create a Debian package (most impactful)
+- Create a Guix package (I can mentor that)
+- Stream-into-Freenet GUI
+- Mobile node: ref exchange
+- Mobile node: spread via NFC and/or Bluetooth
+- Create invite-only friend-communication workflow among darknet friends (mobile first): read + publish as regular, sharing links and chatting via n2ntm
+- Spread Freenet Mobile via Messengers (WhatsApp, Signal, Telegram, Threema, DeltaChat, …)
+
+* Tasks (starting with those from 2016)
+
 ** Overview
    :PROPERTIES:
    :CUSTOM_ID: overview
