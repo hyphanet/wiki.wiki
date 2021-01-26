@@ -14,9 +14,7 @@ transport layer).
    :CUSTOM_ID: web_interface
    :END:
 
-- Improve workflows in the web interface :: 
-
--  :: There is much to do to make it more user friendly. There many
+- Improve workflows in the web interface :: There is much to do to make it more user friendly. There many
   small annoyances linked from
   [[https://bugs.freenetproject.org/view.php?id=2585][this bug report]].
   These hurt usability, but the list is not exhaustive: you will find
@@ -99,9 +97,7 @@ currently pretty awful to look at.
     :CUSTOM_ID: further_ideas
     :END:
 
-- Improve Sone :: 
-
--  :: Sone is a social-networking style system over Freenet. One way to
+- Improve Sone :: Sone is a social-networking style system over Freenet. One way to
   improve it is to make it automatically insert bundles of posts
   periodically, to avoid having to download all the posts every time.
   Other problems relate to the question of scalability: When you can't
@@ -109,9 +105,7 @@ currently pretty awful to look at.
   you do keyword searches? Etc. There have been ideas on this. Talk to
   Bombe...
 
-- A good filesharing/file search system :: 
-
--  :: This should tie in with the [[file:Web_of_Trust][Web of Trust]],
+- A good filesharing/file search system :: This should tie in with the [[file:Web_of_Trust][Web of Trust]],
   allowing users to publish indexes and search those of their anonymous
   friends, rate others' indexes, merge them into their own, set up
   long-term file searches, preload indexes for faster searches, and so
@@ -135,9 +129,7 @@ currently pretty awful to look at.
   seriously insecure, although getting the downloaders to do random
   inserts may help significantly)
 
-- Keepalive plugin improvements :: 
-
--  :: Some very small changes at the node layer will allow probing for
+- Keepalive plugin improvements :: Some very small changes at the node layer will allow probing for
   whether a key is available from a random node. Users could then
   maintain a list of content that they care about; the plugin would
   download it all as a binary blob, regularly probe for reachability,
@@ -159,9 +151,7 @@ currently pretty awful to look at.
   [[https://d6.gnutella2.info/freenet/USK@cF9ctaSzA8w2JAfEqmIlN49tfrPdz2Q5M68m1m5r9W0,NQiPGX7tNcaXVRXljGJnFlKhnf0eozNQsb~NwmBAJ4k,AQACAAE/Fritter-site/2/][fritter-proposal]]
   would be a good starting point. :: 
 
-- Easy-to-use tools :: 
-
--  :: We need good, simple tools for inserting freesites (freenet-hosted
+- Easy-to-use tools :: We need good, simple tools for inserting freesites (freenet-hosted
   web sites) and files, and maintaining mirrors of web content.
 
 We already have a blogging tool, but it needs more work, and tools to
@@ -173,9 +163,7 @@ and may support [[https://en.wikipedia.org/wiki/WebDAV][WebDAV]] uploads
 direct from authoring software. The ability to mirror stuff from the web
 would also be useful.
 
-- Better freesite searching :: 
-
--  :: Lots of work has been done on this, but more could be done: Using
+- Better freesite searching :: Lots of work has been done on this, but more could be done: Using
   the new library format, rewriting the indexes on the fly after
   gathering a few hours' data rather than writing it from the database
   over a week, support for long-term searches, web of trust integration,
@@ -184,17 +172,13 @@ would also be useful.
   Japanese), distributing spidering across multiple users (as scaling is
   getting to be a serious problem now), etc.
 
-- Wiki over Freenet :: 
-
--  :: A widespread wiki over Freenet would be really awesome. There have
+- Wiki over Freenet :: A widespread wiki over Freenet would be really awesome. There have
   been attempts, but it is not easy to implement, as there are several
   challenges. You can learn more [[file:Wiki_over_Freenet][there]].
   There have been many attempts; some are hard to use and based on
   DSCMs, some are easier to use and not scalable.
 
-- WebOfTrust optimization :: 
-
--  :: Currently the Web of Trust plugin is quite slow. Optimizations on
+- WebOfTrust optimization :: Currently the Web of Trust plugin is quite slow. Optimizations on
   the database level and on synchronization strategies should offer the
   chance it much faster. A first step would be profiling to find the
   real performance bottlenecks. Care will be needed to ensure using
@@ -206,9 +190,7 @@ would also be useful.
    :CUSTOM_ID: client_layer
    :END:
 
-- More content filters :: 
-
--  :: We have to "filter" HTML, images, etc to ensure that they are safe
+- More content filters :: We have to "filter" HTML, images, etc to ensure that they are safe
   for the web browser, and won't give away the user's IP address via
   inline images, scripting etc. Finishing the SVG filter written for
   2009, implementing support for SVG embedded in XHTML embedded in ATOM
@@ -239,18 +221,14 @@ would also be useful.
    :CUSTOM_ID: low_to_mid_level_stuff
    :END:
 
-- More simulations :: 
-
--  :: There is lots that can be simulated: Does swapping scale? Does the
+- More simulations :: There is lots that can be simulated: Does swapping scale? Does the
   proposed fix for Pitch Black really work? Do darknet and opennet get
   on together? In particular, there are a range of attacks on requests
   that have been proposed, it would be great to quantify them. Load
   management is another huge area where simulations (and expertise!)
   would be helpful.
 
-- Tunnels and so on :: 
-
--  :: Somebody with some expertise in tunnels would be very useful.
+- Tunnels and so on :: Somebody with some expertise in tunnels would be very useful.
   Freenet needs an optional mixnet layer for better security, especially
   on inserts (where it wouldn't cost us much performance because we go
   lots of hops anyway). We have some ideas (something based on Pisces
@@ -258,9 +236,7 @@ would also be useful.
   like to have some sort of basic tunneling option available by the end
   of it.
 
-- Much more transport layer stuff :: 
-
--  :: The current transport layer has been improved significantly but
+- Much more transport layer stuff :: The current transport layer has been improved significantly but
   leaves much room for improvement. Ideally we'd like to detect
   available bandwidth automatically. We have nothing remotely like Path
   MTU detection; we should automatically adapt to find the right packet
@@ -286,9 +262,7 @@ would also be useful.
   connections is particularly useful in some of the places where Freenet
   may be needed most.
 
-- [[file:Transport_plugins][Transport plugins]] :: 
-
--  :: Chetan's work in 2012 means we will soon have a general layer for
+- [[file:Transport_plugins][Transport plugins]] :: Chetan's work in 2012 means we will soon have a general layer for
   packet-type transport plugins, but we won't have any actually working
   yet. We would like support for stream-based transport plugins, and a
   bunch of working transport plugins, for both making Freenet work
@@ -296,9 +270,7 @@ would also be useful.
   that looks like Skype traffic, will impose particular transport-layer
   problems due to e.g. packet sizes.
 
-- Bandwidth :: 
-
--  :: Different bandwidth limits at different times of the day/week
+- Bandwidth :: Different bandwidth limits at different times of the day/week
   would help many users. We also need support for monthly transfer
   limits (separate from the existing peak per second limits), and
   autodetection of the connection's capacity, possibly with options for
@@ -310,17 +282,13 @@ would also be useful.
    :CUSTOM_ID: friend_to_friend_stuff
    :END:
 
-- Better darknet :: 
-
--  :: Make it easier to invite people to Freenet, provide software
+- Better darknet :: Make it easier to invite people to Freenet, provide software
   bundles, provide a simple password-and-IP-address connect protocol,
   connect to friend-of-a-friends, make it easy to connect to mutual
   friends, etc. Lots of ideas about this on the bug tracker. Some of it
   has been implemented in a branch (foaf-connections).
 
-- More F2F functionality :: 
-
--  :: Make darknet more useful, apart from its obvious role in improving
+- More F2F functionality :: Make darknet more useful, apart from its obvious role in improving
   Freenet's security: Various forms of easy to use chat, possibly
   realtime, allowing conversations across nodes, both within the web
   interface using javascript/ajax and via external clients e.g.
