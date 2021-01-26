@@ -195,11 +195,13 @@ The config system should be able to:
 * support everything the current config system supports
 * use "includes" to separate different sections into different files - e.g. keep vital system-specific settings in a separate read-only file
 * read and write values, preserving comments in the file. 
-*: With regards to mutability, there are three types of values:
-*:* immutable
-*:* mutable (takes effect after a restart)
-*:* mutable (effects the running daemon immediately)
-*: Note that the actual code for doing the setting should be implemented outside of the config system.
+
+With regards to mutability, there are three types of values:
+* immutable
+* mutable (takes effect after a restart)
+* mutable (effects the running daemon immediately)
+
+Note that the actual code for doing the setting should be implemented outside of the config system.
 
 Using the Google Guice framework would probably help this a lot as well.
 
