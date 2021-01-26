@@ -4,8 +4,6 @@ This page lists project ideas for Google Summer of Code 2016.
 
 The tasks are split into categories, sorted from '''high level''' (web interface, plugins, applications) to '''low level''' (crypto, frameworks, transport layer).
 
-{{:Google Summer of Code}}
-
 == Web interface ==
 
 ; Improve workflows in the web interface
