@@ -17,6 +17,7 @@ h1(#brainstorming). Brainstorming
 * Mobile node: spread via NFC and/or Bluetooth
 * Create invite&#45;only friend&#45;communication workflow among darknet friends (mobile first): read &#43; publish as regular, sharing links and chatting via n2ntm
 * Spread Freenet Mobile via Messengers (WhatsApp, Signal, Telegram, Threema, DeltaChat, ...)
+* REST API for consuming on UI/apps, see https://github.com/Bombe/fresta: Add API documentation (essential) with Open API, examples and documentation
 
 h1(#tasks-starting-with-those-from-2016). Tasks (starting with those from 2016)
 
