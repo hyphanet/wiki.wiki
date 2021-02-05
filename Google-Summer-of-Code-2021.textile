@@ -18,7 +18,7 @@ h1(#brainstorming). Brainstorming
 * Create invite&#45;only friend&#45;communication workflow among darknet friends (mobile first): read &#43; publish as regular, sharing links and chatting via n2ntm
 * Spread Freenet Mobile via Messengers (WhatsApp, Signal, Telegram, Threema, DeltaChat, ...)
 * REST API for consuming on UI/apps, see https://github.com/Bombe/fresta: Add API documentation (essential) with Open API, examples and documentation
-* Revamp F2F workflow, see insights here: https://www.reddit.com/r/Freenet/comments/lblvdq/how_would_you_improve_freenet/gm2yrxs?utm_source=share&utm_medium=web2x&context=3
+* Revamp F2F workflow, see insights here: https://www.reddit.com/r/Freenet/comments/lblvdq/how_would_you_improve_freenet/gm2yrxs
 * Revamp Freenet initial page: On first install add help sections and useful links, list official plugins
 
 h1(#tasks-starting-with-those-from-2016). Tasks (starting with those from 2016)
