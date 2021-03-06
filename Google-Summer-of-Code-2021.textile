@@ -88,8 +88,6 @@ We already have a blogging tool, but it needs more work, and tools to make it ea
 <dd><p>Lots of work has been done on this, but more could be done: Using the new library format, rewriting the indexes on the fly after gathering a few hours' data rather than writing it from the database over a week, support for long&#45;term searches, web of trust integration, better support for stop&#45;words (maybe aggregating them with common before/after words), tokenisation for tricky languages (Chinese, Japanese), distributing spidering across multiple users (as scaling is getting to be a serious problem now), etc.</p></dd>
 <dt>Wiki over Freenet</dt>
 <dd><p>A widespread wiki over Freenet would be really awesome. There have been attempts, but it is not easy to implement, as there are several challenges. You can learn more "there":Wiki_over_Freenet. There have been many attempts; some are hard to use and based on DSCMs, some are easier to use and not scalable.</p></dd>
-<dt>WebOfTrust optimization</dt>
-<dd><p>Currently the Web of Trust plugin is quite slow. Optimizations on the database level and on synchronization strategies should offer the chance it much faster. A first step would be profiling to find the real performance bottlenecks. Care will be needed to ensure using scalable algorithms. There is an alternative Web of Trust implementation called LCWoT, but it is incomplete.</p></dd>
 </dl>
 
 h2(#client_layer). Client layer
