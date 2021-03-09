@@ -3,15 +3,14 @@
 h1(#brainstorming). Brainstorming for highest-impact tasks 2021
 
 * Decentralized programming
-** finish porting infocalypse to python3 so it can be used again
-** improve upon the WoT integration started by operhiem1
+** Finish porting infocalypse to python3 so it can be used again
+** Improve upon the WoT integration started by operhiem1
 * Content filters for modern codecs would make Freenet viable for realtime streaming
 ** ogg opus
 ** webm with vp9 (direct streaming) or av1 (stream on demand)
 * Plugin furbishing: Freemail, Keepalive, Freereader, Shoeshop, Floghelper, Flircp, and JFniki need work to make the workflows enjoyable
  ** https://www.mail-archive.com/devl@freenetproject.org/msg55177.html
  ** https://www.mail-archive.com/devl@freenetproject.org/msg55180.html
- 
 * Add a simple beta&#45;channel for each release by choosing a separate update key with a sitename derived from the next release
 * Create a Debian package (most impactful)
 ** https://www.mail-archive.com/devl@freenetproject.org/msg49740.html
