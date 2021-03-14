@@ -3,8 +3,8 @@
 h1(#brainstorming). Highest-impact tasks 2021
 
 * Decentralized programming
-** Finish porting infocalypse to python3 so it can be used again
-** Improve upon the WoT integration started by operhiem1
+** Finish porting infocalypse to python3 so it can be used again https://hg.sr.ht/~arnebab/infocalypse/browse
+** Improve upon the WoT integration started by operhiem1 https://github.com/ArneBab/plugin-Infocalypse-WebUI
 
 * Content filters for modern codecs would make Freenet viable for realtime streaming
 ** ogg opus
@@ -20,8 +20,8 @@ h1(#brainstorming). Highest-impact tasks 2021
 *** https://www.mail-archive.com/devl@freenetproject.org/msg49740.html
 ** Create a Guix package (I can mentor that)
 
-* Freenet Mobile
-** Mobile node: ref exchange
+* Freenet Mobile https://github.com/freenet-mobile/app
+** Mobile node: ref exchange as with https://github.com/ArneBab/Icicle
 ** Mobile node: spread via NFC and/or Bluetooth
 ** Spread via Messengers (WhatsApp, Signal, Telegram, Threema, DeltaChat, ...)
 
