@@ -1,6 +1,6 @@
 
 
-h1(#brainstorming). Brainstorming for highest-impact tasks 2021
+h1(#brainstorming). Highest-impact tasks 2021
 
 * Decentralized programming
 ** Finish porting infocalypse to python3 so it can be used again
