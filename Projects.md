@@ -157,7 +157,7 @@ See also: [[Distro packages|Distro-Packages]]
 
 -   [NixOS package](https://github.com/NixOS/nixpkgs/tree/master/pkgs/applications/networking/p2p/freenet) - for the operating system NixOS. Not officially reviewed yet.
 
--   [Windows installer (InnoSetup)](https://github.com/freenet/wininstaller-innosetup) - installer for Windows XP to 10. Official. Ships the [Windows tray icon](https://github.com/freenet/wintray), which can be considered as a subproject as well.
+-   [Windows installer (InnoSetup)](https://github.com/freenet/wininstaller-innosetup) - installer for Windows 7 SP 1 to 10. Official. Ships the [Windows tray icon](https://github.com/freenet/wintray), which can be considered as a subproject as well.
 
 Libraries
 ---------
