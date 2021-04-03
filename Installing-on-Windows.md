@@ -1,6 +1,6 @@
 ### Requirements
 
-* Windows XP or later, up to and including Windows 10
+* Windows 7 SP 1 or later, up to and including Windows 10
 * [[Java]], which is bundled with the Freenet installer
 * Free CPU, memory and network resources (Freenet will automatically allocate these depending on the amounts available. You can change these values after installation)
 
