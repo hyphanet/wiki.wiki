@@ -1,6 +1,6 @@
 This page exists to provide a quick glance of the current status of the project.
 
-See also [[roadmap for the next release|Roadmap]]
+Also see the [[Roadmap]].
 
 ## Core
 
