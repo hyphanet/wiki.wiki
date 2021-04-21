@@ -34,19 +34,19 @@ If you want to help with the move, see the [[Migration]] page.
 
 ### Get Involved 
 
-* [[Fundraising]]
+* [[Status]] - quick glance of the current status of the project
 
-* [Donate](https://freenetproject.org/pages/donate.html)
+* [[Projects]] - projects built on top of Freenet, their descriptions and developers.
 
-* [[Status]]
+* [[High-Impact tasks]] - contributions that should have the highest impact
 
-* [[Projects]]
+* [[Roadmap]] - project plans for upcoming versions, longterm
 
-* [[Roadmap]]
-
-* [[Reporting bugs]]
+* [[Improving our Website]]
 
 * [[Ideas]]
+
+* [[Reporting bugs]] - how to
 
 * [[Development]]
 
@@ -56,7 +56,9 @@ If you want to help with the move, see the [[Migration]] page.
 
 * [[Research challenges]]
 
-* [[Improving our Website]]
+* [Donate](https://freenetproject.org/pages/donate.html)
+
+* [[Fundraising]]
 
 ### About
 
