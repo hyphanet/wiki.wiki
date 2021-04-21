@@ -2,6 +2,7 @@ A list of projects built on top of Freenet, their descriptions and developers.
 
 The ones which are not labeled as official are the ones which we would be interested in new developers working on the most. Please consider helping us with those!
 
+* [[Fundraising]]
 Of course the others deserve developers as well though. Software is never finished, and we can always find something for you to work on at any of the applications.
 
 (atm this is incomplete and possibly inaccurate)
@@ -102,6 +103,8 @@ External
 - [jFMS](http://127.0.0.1:8888/USK@vytzawkXsTcNzUh~utLVBWrh97i4aBx-rMVFDQo-wlw,qszc-N3w8IPEpOZt18IUapGdENTtqEuSfss5l64Mdoc,AQACAAE/jfms/8/) - jFMS is a Java implementation of the Freenet Message System (FMS) using the JavaFX toolkit. It is a graphical application in style of a classic newsreader or email client. [Mirror](https://github.com/desyncr/jfms).
 
 - [fniki](http://127.0.0.1:8888/USK@Gq-FBhpgvr11VGpapG~y0rGFOAHVfzyW1WoKGwK-fFw,MpzFUh5Rmw6N~aMKwm9h2Uk~6aTRhYaY0shXVotgBUc,AQACAAE/fniki/30/) - Wiki over Freenet. See also: [[Wiki over Freenet|Wiki-over-Freenet]].
+
+- [FreeChat](https://github.com/DennisRein/free-chat-2) - Android Chat app that uses Freenet as backend to provide truly confidential messaging with friends.
 
 - [Frost](http://jtcfrost.sourceforge.net/) - an old forum system which is not spam-proof and thus not officially included. The user interface is very nice though and it should be adapted to use FMS or Freetalk as backend. [Documentation](http://freenetproject.org/frost.html).
 
