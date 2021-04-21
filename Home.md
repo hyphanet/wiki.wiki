@@ -40,7 +40,7 @@ If you want to help with the move, see the [[Migration]] page.
 
 * [[High-Impact tasks]] - contributions that should have the highest impact
 
-* [[Roadmap]] - project plans for upcoming versions, longterm
+* [[Roadmap]] - project plans for upcoming versions (longterm)
 
 * [[Improving our Website]] - a short HowTo
 
