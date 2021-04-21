@@ -42,19 +42,15 @@ If you want to help with the move, see the [[Migration]] page.
 
 * [[Roadmap]] - project plans for upcoming versions, longterm
 
-* [[Improving our Website]]
+* [[Improving our Website]] - a short HowTo
 
-* [[Ideas]]
+* [[Reporting bugs]] - how to report problems effectively
 
-* [[Reporting bugs]] - how to
+* [[Development]] - how and where to contribute most easily, also see the [[Coding standards]]
 
-* [[Development]]
+* [[Translation]] - how to join the translation teams
 
-* [[Coding standards]]
-
-* [[Translation]]
-
-* [[Research challenges]]
+* [[Research challenges]] - theory and potential material for PhD's
 
 * [Donate](https://freenetproject.org/pages/donate.html)
 
