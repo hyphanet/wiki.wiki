@@ -34,3 +34,5 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 * Revamp F2F workflow, see insights here: "https://www.reddit.com/r/Freenet/comments/lblvdq/how_would_you_improve_freenet/gm2yrxs":https://www.reddit.com/r/Freenet/comments/lblvdq/how_would_you_improve_freenet/gm2yrxs
 * Revamp Freenet initial page: On first install add help sections and useful links, list official plugins
 * Simplify updating and changing dependencies over Freenet: Currently this is a manual, error-prone process which relies on manually patching wrapper-files and blocks at least one pull-request.
+
+Also see the [[Ideas]] and the ideas for [[Google-Summer-of-Code-2021]].
