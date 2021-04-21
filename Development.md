@@ -16,7 +16,7 @@ What should I program?
 
 First of all, chose a sub-project which you like from the [[Projects]] page.
 
-If it is an official one, the bugtracker is full of thousands of ideas for features which Freenet needs. The [roadmap page](https://bugs.freenetproject.org/roadmap_page.php) will give you an overview of what the issues for the next few versions are. Make sure to chose the right project at the top right.
+If it is an official one, the bugtracker contains ideas for features which Freenet needs. The [roadmap page](https://bugs.freenetproject.org/roadmap_page.php) will give you an overview of what the issues for the next few versions are. Make sure to chose the right project at the top right.
 
 If it is not official, contact the author and ask for ideas what to implement.
 
