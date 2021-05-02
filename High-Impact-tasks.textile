@@ -1,5 +1,9 @@
 _Tasks that Freenet Developers see as the most important to increase Freenet adoption._
 
+* Polish / removing some of the one thousand papercuts (small tasks)
+** Freemail does not work with changed IP/Port used via Proxy
+** jfniki does not work with changed IP/Port used via Proxy
+
 * Decentralized programming
 ** Finish porting infocalypse to python3 so it can be used again "https://hg.sr.ht/~arnebab/infocalypse/browse":https://hg.sr.ht/~arnebab/infocalypse/browse
 ** Improve upon the WoT integration started by operhiem1 "https://github.com/ArneBab/plugin-Infocalypse-WebUI":https://github.com/ArneBab/plugin-Infocalypse-WebUI
