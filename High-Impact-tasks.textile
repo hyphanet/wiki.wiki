@@ -9,7 +9,7 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 ** Improve upon the WoT integration started by operhiem1 "https://github.com/ArneBab/plugin-Infocalypse-WebUI":https://github.com/ArneBab/plugin-Infocalypse-WebUI
 
 * Content filters for modern codecs would make Freenet viable for realtime streaming
-** ogg opus (this would reduce the file size enough to enable live streaming of audio, see "How to stream into Freenet":https://www.draketo.de/software/stream-over-freenet )
+** ogg opus (this reduces the needed bandwidth enough to enable live streaming of audio, see "How to stream into Freenet":https://www.draketo.de/software/stream-over-freenet )
 ** webm with vp9 (direct streaming) or av1 (stream on demand)
 
 * Plugin furbishing: Freemail, Keepalive, Freereader, Shoeshop, Floghelper, Flircp, and JFniki need work to make the workflows enjoyable
