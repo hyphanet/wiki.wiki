@@ -11,4 +11,4 @@ _We have some valuable pull-requests and changes that need to be cleaned up._
 
 ## UPnP2
 
-- https://github.com/freenet/plugin-UPnP2/pull/2/ conflicts
+- https://github.com/freenet/plugin-UPnP2/pull/2/ conflicts — **Taken up by DC***
