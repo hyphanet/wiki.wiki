@@ -7,6 +7,7 @@ Plugins already ported:
 - https://github.com/freenet/plugin-KeyUtils
 - https://github.com/freenet/plugin-UPnP2
 - https://github.com/freenet/plugin-FlogHelper
+- https://github.com/freenet/plugin-Freetalk
 
 Plugins being ported:
 
@@ -20,6 +21,5 @@ Plugins being ported:
 Port pending:
 
 - https://github.com/freenet/plugin-Freemail
-- https://github.com/freenet/plugin-Freetalk
 - https://github.com/freenet/plugin-Freereader
 - https://github.com/freenet/plugin-Spider
