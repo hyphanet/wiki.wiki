@@ -7,7 +7,7 @@ _We have some valuable pull-requests and changes that need to be cleaned up._
 
 ## Library
 
-- https://github.com/redwerk/plugin-Library/tree/frn-97-4-build-uploader
+- https://github.com/redwerk/plugin-Library/tree/frn-97-4-build-uploader (PR: https://github.com/freenet/plugin-Library/pull/19)
 
 ## UPnP2
 
