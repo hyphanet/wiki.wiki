@@ -11,6 +11,7 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 * Content filters for modern codecs would make Freenet viable for realtime streaming
 ** ogg opus (this reduces the needed bandwidth enough to enable live streaming of audio, see "How to stream into Freenet":https://www.draketo.de/software/stream-over-freenet )
 ** webm with vp9 (direct streaming) or av1 (stream on demand)
+** improve the existing ogg theora filter: Currently filtered videos have annoying stuttering that is not present in unfiltered videos.
 
 * Plugin furbishing: Freemail, Keepalive, Freereader, Shoeshop, Floghelper, Flircp, and JFniki need work to make the workflows enjoyable
  ** "https://www.mail-archive.com/devl@freenetproject.org/msg55177.html":https://www.mail-archive.com/devl@freenetproject.org/msg55177.html
