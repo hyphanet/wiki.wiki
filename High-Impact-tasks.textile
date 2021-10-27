@@ -21,7 +21,7 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 ** Add a simple beta&#45;channel for each release by choosing a separate update key with a sitename derived from the next release
 ** Create a Debian package (most impactful)
 *** "https://www.mail-archive.com/devl@freenetproject.org/msg49740.html":https://www.mail-archive.com/devl@freenetproject.org/msg49740.html
-** Create a Guix package (I can mentor that)
+** Create a Guix package (ArneBab can mentor that)
 
 * Freenet Mobile "https://github.com/freenet-mobile/app":https://github.com/freenet-mobile/app
 ** Mobile node: ref exchange as with "https://github.com/ArneBab/Icicle":https://github.com/ArneBab/Icicle
