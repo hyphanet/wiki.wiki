@@ -137,7 +137,8 @@ h2(#likely_features_darknet). Likely features: DARKNET!
 <dd>Fairly important IMHO. Maybe social network like - private messages plus public forum/wall etc.</dd>
 </dl>
 
-h2(#postponed_features_from_0.8). Postponed features from 0.8
+
+h2(#postponed_features_from_08). Postponed features from 0.8
 
 <dl>
 <dt>Clean up freenet-ext.jar</dt>
