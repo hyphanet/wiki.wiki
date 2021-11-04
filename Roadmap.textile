@@ -7,6 +7,11 @@ h2(#features_that_we_cannot_possibly_release_without). Features that we cannot p
 <dd>The windows installer often breaks and we currently need a 32 bit Java for the wrapper. *fixed but NOT YET FULLY RELEASED*</dd>
 </dl>
 
+<dl>
+<dt>Fix the plugins</dt>
+<dd>The plugins aren't re-built and deployed somewhere they can be fetched. Fred should be able to download/install them over HTTPS.</dd>
+</dl>
+
 h2(#features_that_will_probably_go_in). Features that will probably go in
 
 <dl>
