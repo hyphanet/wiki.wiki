@@ -1,3 +1,5 @@
+(note that there is a very detailed roadmap in the bugtracker, but in quite outdated state: https://freenet.mantishub.io/roadmap_page.php )
+
 h1(#section). 0.8
 
 h2(#features_that_we_cannot_possibly_release_without). Features that we cannot possibly release without
