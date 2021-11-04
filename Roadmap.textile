@@ -79,14 +79,18 @@ h1(#section_1). 0.8.5
 
 Proposed point release focusing on darknet: security, usability, functionality. No doubt many small unrelated things will creep in too.
 
+
+h2(#already_implemented). Already implemented
+
+<dl>
+<dt>✔ Fix the Pitch Black attack</dt>
+<dd>This is essential if there is going to be any serious use of darknet. Oskar has a proposal but nobody has simulated it yet. See bug 3919. Might be worth trying to get something published once this is sorted out.</dd>
+</dl>
+
+
 h2(#likely_features_darknet). Likely features: DARKNET!
 
 "tracking issue":https://bugs.freenetproject.org/view.php?id=4621
-
-<dl>
-<dt>Fix the Pitch Black attack</dt>
-<dd>This is essential if there is going to be any serious use of darknet. Oskar has a proposal but nobody has simulated it yet. See bug 3919. Might be worth trying to get something published once this is sorted out.</dd>
-</dl>
 
 <dl>
 <dt>Connect to FOAFs</dt>
