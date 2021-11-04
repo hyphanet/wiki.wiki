@@ -12,6 +12,11 @@ h2(#features_that_we_cannot_possibly_release_without). Features that we cannot p
 <dd>The plugins aren't re-built and deployed somewhere they can be fetched. Fred should be able to download/install them over HTTPS.</dd>
 </dl>
 
+<dl>
+<dt>Convert the CI from Travis (broken) to another system</dt>
+<dd>Releasing a new numbered release is a means to attract new contributors. For that we should have the CI in place again to ease contributing.</dd>
+</dl>
+
 h2(#features_that_will_probably_go_in). Features that will probably go in
 
 <dl>
