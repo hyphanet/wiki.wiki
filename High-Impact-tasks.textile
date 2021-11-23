@@ -16,9 +16,10 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 ** webm with vp9 (direct streaming) or av1 (stream on demand)
 
 * Plugin furbishing: Freemail, Keepalive, Freereader, Shoeshop, Floghelper, Flircp, and JFniki need work to make the workflows enjoyable
- ** "https://www.mail-archive.com/devl@freenetproject.org/msg55177.html":https://www.mail-archive.com/devl@freenetproject.org/msg55177.html
- ** "https://www.mail-archive.com/devl@freenetproject.org/msg55180.html":https://www.mail-archive.com/devl@freenetproject.org/msg55180.html
- ** Freemail does not work if Freenet is used as a proxy.
+** Freemail does not work if Freenet is used as a proxy.
+** Port plugin buildsystem to gradle
+*** "https://www.mail-archive.com/devl@freenetproject.org/msg55177.html":https://www.mail-archive.com/devl@freenetproject.org/msg55177.html
+*** "https://www.mail-archive.com/devl@freenetproject.org/msg55180.html":https://www.mail-archive.com/devl@freenetproject.org/msg55180.html
 
 * Packaging
 ** Create a Debian package (most impactful)
