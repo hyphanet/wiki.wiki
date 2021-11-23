@@ -10,7 +10,7 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 ** Finish porting infocalypse to python3 so it can be used again "https://hg.sr.ht/~arnebab/infocalypse/browse":https://hg.sr.ht/~arnebab/infocalypse/browse
 ** Improve upon the WoT integration started by operhiem1 "https://github.com/ArneBab/plugin-Infocalypse-WebUI":https://github.com/ArneBab/plugin-Infocalypse-WebUI
 
-* Content filters for modern codecs would make Freenet viable for realtime streaming
+* Content filters for modern codecs can make Freenet viable for realtime streaming
 ** improve the existing ogg theora/vorbis filter: Currently filtered videos have annoying stuttering that is not present in unfiltered videos. See "https://freenet.mantishub.io/view.php?id=7163":https://freenet.mantishub.io/view.php?id=7163
 ** ogg opus (this reduces the needed bandwidth enough to enable live streaming of audio, see "How to stream into Freenet":https://www.draketo.de/software/stream-over-freenet )
 ** webm with vp9 (direct streaming) or av1 (stream on demand)
@@ -18,6 +18,7 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 * Plugin furbishing: Freemail, Keepalive, Freereader, Shoeshop, Floghelper, Flircp, and JFniki need work to make the workflows enjoyable
  ** "https://www.mail-archive.com/devl@freenetproject.org/msg55177.html":https://www.mail-archive.com/devl@freenetproject.org/msg55177.html
  ** "https://www.mail-archive.com/devl@freenetproject.org/msg55180.html":https://www.mail-archive.com/devl@freenetproject.org/msg55180.html
+ ** Freemail does not work if Freenet is used as a proxy.
 
 * Packaging
 ** Add a simple beta&#45;channel for each release by choosing a separate update key with a sitename derived from the next release
