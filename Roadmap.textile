@@ -15,7 +15,7 @@ h2(#features_that_we_cannot_possibly_release_without). Features that we cannot p
 </dl>
 
 <dl>
-<dt>Convert the CI from Travis (broken) to another system</dt>
+<dt>Convert the CI from Travis (broken because travis shut it down) to another system</dt>
 <dd>Releasing a new numbered release is a means to attract new contributors. For that we should have the CI in place again to ease contributing.</dd>
 </dl>
 
