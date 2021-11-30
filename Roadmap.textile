@@ -5,6 +5,11 @@ h1(#section). 0.8
 h2(#features_that_we_cannot_possibly_release_without). Features that we cannot possibly release without (release-blockers)
 
 <dl>
+<dt>Java 17 compatibility</dt>
+<dd>The new module system requirements currently break Freenet.</dd>
+</dl>
+
+<dl>
 <dt>Fix the installers</dt>
 <dd>The windows installer often breaks and we currently need a 32 bit Java for the wrapper. *fixed but NOT YET FULLY RELEASED*</dd>
 </dl>
