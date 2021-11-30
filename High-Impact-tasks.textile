@@ -2,6 +2,12 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 
 * Fix a release-blocker for 8.0 from the "Roadmap":Roadmap
 
+* Packaging
+** Create a Debian package (most impactful)
+*** "https://www.mail-archive.com/devl@freenetproject.org/msg49740.html":https://www.mail-archive.com/devl@freenetproject.org/msg49740.html
+** Create a Guix package (ArneBab can mentor that)
+** Add a simple beta&#45;channel for each release by choosing a separate update key with a sitename derived from the next release
+
 * Polish / removing some of the one thousand papercuts (small tasks)
 ** Freemail does not work with changed IP/Port used via Proxy
 ** jfniki does not work with changed IP/Port used via Proxy
@@ -20,12 +26,6 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 ** Port plugin buildsystem to gradle
 *** "https://www.mail-archive.com/devl@freenetproject.org/msg55177.html":https://www.mail-archive.com/devl@freenetproject.org/msg55177.html
 *** "https://www.mail-archive.com/devl@freenetproject.org/msg55180.html":https://www.mail-archive.com/devl@freenetproject.org/msg55180.html
-
-* Packaging
-** Create a Debian package (most impactful)
-*** "https://www.mail-archive.com/devl@freenetproject.org/msg49740.html":https://www.mail-archive.com/devl@freenetproject.org/msg49740.html
-** Create a Guix package (ArneBab can mentor that)
-** Add a simple beta&#45;channel for each release by choosing a separate update key with a sitename derived from the next release
 
 * Freenet Mobile "https://github.com/freenet-mobile/app":https://github.com/freenet-mobile/app
 ** Mobile node: ref exchange as with "https://github.com/ArneBab/Icicle":https://github.com/ArneBab/Icicle
