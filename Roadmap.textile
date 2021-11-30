@@ -19,13 +19,6 @@ h2(#features_that_we_cannot_possibly_release_without). Features that we cannot p
 <dd>Releasing a new numbered release is a means to attract new contributors. For that we should have the CI in place again to ease contributing.</dd>
 </dl>
 
-h2(#features_that_will_probably_go_in). Features that will probably go in
-
-<dl>
-<dt>Darknet enhancements</dt>
-<dd>See "0.8.5":Roadmap#085. The easy parts from this would be very useful, given we want Freenet to grow virally as a darknet. Hopefully this will help with marketing in general, especially as we are having to show fairly strong caveats for opennet in the first time setup wizard. Parts of the darknet enhancements have already been implemented. Specifically, we want to implement most stuff related to FOAF connections and invites.</dd>
-</dl>
-
 h2(#already_implemented). Already implemented
 
 <dl>
@@ -91,6 +84,10 @@ h1(#section_1). 0.8.5
 
 Proposed point release focusing on darknet: security, usability, functionality. No doubt many small unrelated things will creep in too.
 
+<dl>
+<dt>Darknet enhancements</dt>
+<dd>These should allow Freenet to grow virally as a darknet. Hopefully this will help with marketing in general, especially as we are having to show fairly strong caveats for opennet in the first time setup wizard. Parts of the darknet enhancements have already been implemented.</dd>
+</dl>
 
 h2(#already_implemented). Already implemented
 
