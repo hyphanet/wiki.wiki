@@ -1,6 +1,6 @@
 _Tasks that Freenet Developers see as the most important to increase Freenet adoption._
 
-* Fix a release-blocker from the "Roadmap":Roadmap
+* Fix a release-blocker for 8.0 from the "Roadmap":Roadmap
 
 * Polish / removing some of the one thousand papercuts (small tasks)
 ** Freemail does not work with changed IP/Port used via Proxy
