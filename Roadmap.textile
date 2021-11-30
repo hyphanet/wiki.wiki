@@ -2,7 +2,7 @@
 
 h1(#section). 0.8
 
-h2(#features_that_we_cannot_possibly_release_without). Features that we cannot possibly release without
+h2(#features_that_we_cannot_possibly_release_without). Features that we cannot possibly release without (release-blockers)
 
 <dl>
 <dt>Fix the installers</dt>
