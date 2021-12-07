@@ -10,6 +10,7 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 
 * Polish / removing some of the one thousand papercuts (small tasks)
 ** Freemail does not work with changed IP/Port used via Proxy
+** Freemail forgets that it was called to send a new message if you have to login first
 ** jfniki does not work with changed IP/Port used via Proxy
 
 * Decentralized programming
