@@ -98,7 +98,7 @@ h2(#already_implemented). Already implemented
 
 <dl>
 <dt>✔ Fix the Pitch Black attack</dt>
-<dd>This is essential if there is going to be any serious use of darknet. Oskar has a proposal but nobody has simulated it yet. See bug 3919. Might be worth trying to get something published once this is sorted out.</dd>
+<dd>This is essential if there is going to be any serious use of darknet. Oskar has a proposal but nobody has simulated it yet. See bug 3919. Might be worth trying to get something published once this is sorted out. *Fixed in 1490 to 1492* </dd>
 </dl>
 
 
@@ -186,11 +186,6 @@ h2(#likely_features). Likely features
 <dl>
 <dt>Integrate Freemail</dt>
 <dd>We need better integrated Freemail, so you can send a private reply to a public message.</dd>
-</dl>
-
-<dl>
-<dt>Fix the Pitch Black attack</dt>
-<dd>This should have already been fixed.</dd>
 </dl>
 
 <dl>
