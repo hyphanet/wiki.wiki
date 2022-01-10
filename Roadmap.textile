@@ -58,7 +58,7 @@ h2(#already_implemented). Already implemented
 </dl>
 
 <dl>
-<dt>"Passive requests":Passive-Request</dt>
+<dt>✔ "Passive requests":Passive-Request</dt>
 <dd>Essential in the long term for scalable chat applications, but also a big enhancement in themselves. *ULPRs are implemented, other types could be useful in future.*</dd>
 </dl>
 
