@@ -57,6 +57,11 @@ h2(#already_implemented). Already implemented
 <dd>Sajack's branches support filtering these common, open audio/video formats. These have been merged into next.</dd>
 </dl>
 
+<dl>
+<dt>"Passive requests":Passive-Request</dt>
+<dd>Essential in the long term for scalable chat applications, but also a big enhancement in themselves. *ULPRs are implemented, other types could be useful in future.*</dd>
+</dl>
+
 h2(#features_we_could_merge). Features we could merge
 
 <dl>
@@ -236,12 +241,12 @@ h2(#likely_features_1). Likely features
 
 <dl>
 <dt>"Passive requests":Passive-Request</dt>
-<dd>Essential in the long term for scalable chat applications, but also a big enhancement in themselves.</dd>
+<dd>Essential in the long term for scalable chat applications, but also a big enhancement in themselves. *ULPRs are implemented, other types could be useful.*</dd>
 </dl>
 
 <dl>
 <dt>"Long-term requests":Long-term_requests</dt>
-<dd>An extension of passive requests, allowing for data to move while the originator is offline. Strongly dependant on capacity based load management. Big step towards "HardStego":HardStego i.e. non-real-time transports.</dd>
+<dd>An extension of passive requests, allowing for data to move while the originator is offline similar to Delay Tolerant Networking. Strongly dependant on capacity based load management. Big step towards "HardStego":HardStego i.e. non-real-time transports.</dd>
 </dl>
 
 <dl>
