@@ -2,7 +2,7 @@
 
 The main channel is [#freenet](https://web.libera.chat/?nick=FollowRabbit|?#freenet) on [[libera.chat|https://www.libera.chat/]].
 
-Off topic conversation: [#freenet-chat](irc://irc.freenode.net/#freenet-chat)
+Off topic conversation: [#freenet-chat](https://web.libera.chat/?nick=FollowRabbit|?#freenet-chat)
 
 Non-English: [#freenet-fr](https://web.libera.chat/?nick=FollowRabbit|?#freenet-fr) | [#freenet-se](https://web.libera.chat/?nick=FollowRabbit|?#freenet-se) | [#freenet-de](https://web.libera.chat/?nick=FollowRabbit|?#freenet-de)
 
