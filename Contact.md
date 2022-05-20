@@ -1,10 +1,10 @@
 ## IRC channels
 
-The main channel is [#freenet](irc://irc.freenode.net/#freenet) on [[freenode IRC|http://www.freenode.net/]].
+The main channel is [#freenet](https://web.libera.chat/?nick=FollowRabbit|?#freenet) on [[libera.chat|https://www.libera.chat/]].
 
 Off topic conversation: [#freenet-chat](irc://irc.freenode.net/#freenet-chat)
 
-Non-English: [#freenet-fr](irc://irc.freenode.net/#freenet-fr) | [#freenet-se](irc://irc.freenode.net/#freenet-se) | [#freenet-de](irc://irc.freenode.net/#freenet-de)
+Non-English: [#freenet-fr](https://web.libera.chat/?nick=FollowRabbit|?#freenet-fr) | [#freenet-se](https://web.libera.chat/?nick=FollowRabbit|?#freenet-se) | [#freenet-de](https://web.libera.chat/?nick=FollowRabbit|?#freenet-de)
 
 ## Mailing lists
 
