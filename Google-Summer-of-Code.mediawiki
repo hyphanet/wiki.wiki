@@ -13,6 +13,7 @@ Please do not be limited by the below list. Your own proposals will be considere
 To succeed in your project, you will have get it released, so plan small enough.
 
 <noinclude>
+* <big>'''[[Google-Summer-of-Code-2021|2021]]'''</big>
 * <big>'''[[Google-Summer-of-Code-2016|2016]]'''</big>
 * [[Google-Summer-of-Code-2016|2015]]
 * [[Google-Summer-of-Code-2014|2014]]
