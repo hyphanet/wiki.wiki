@@ -10,8 +10,7 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 ** Add a simple beta&#45;channel for each release by choosing a separate update key with a sitename derived from the next release
 
 * Polish / removing some of the one thousand papercuts (small tasks)
-** Freemail does not work with changed IP/Port used via Proxy
-** Freemail forgets that it was called to send a new message if you have to login first
+** Freemail forgets that it was called to send a new message if you have to login first: make it forward to the original link after login
 ** jfniki does not work with changed IP/Port used via Proxy
 
 * Decentralized programming
@@ -24,7 +23,7 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 ** webm with vp9 (direct streaming) or av1 (stream on demand)
 
 * Plugin furbishing: Freemail, Keepalive, Freereader, Shoeshop, Floghelper, Flircp, and JFniki need work to make the workflows enjoyable
-** Freemail does not work if Freenet is used as a proxy.
+** Add SSK-Splitfile support to KeepAlive. Example-File (to it with KeyUtils)): SSK@h3kHfe67fKIt-G71rbf1B0CDdXW0dtzjWjrL9D0-TQk,OXMHVbz33zanji-FdHRcTaMZj4Cx9gn-Ce5vkwLIgVw,AQACAAE/theradiocc-000.mp3
 ** Port plugin buildsystem to gradle
 *** "https://www.mail-archive.com/devl@freenetproject.org/msg55177.html":https://www.mail-archive.com/devl@freenetproject.org/msg55177.html
 *** "https://www.mail-archive.com/devl@freenetproject.org/msg55180.html":https://www.mail-archive.com/devl@freenetproject.org/msg55180.html
