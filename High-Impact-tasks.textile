@@ -36,6 +36,7 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 
 * Program or browser-plugin to follow freenet:CHK@…-Links (and freenet:SSK@ and freenet:USK@…) by requesting them from the node.
 ** Same for magnets, i.e. magnet:?xt=urn:freenet:CHK:…
+** As a starting point, see "freenetbrowser":https://github.com/freenet/browser
 ** The browser-plugin depends on "allow-listing the schema (issue)":https://bugzilla.mozilla.org/show_bug.cgi?id=1687099
 
 * Stream-into-Freenet GUI
