@@ -53,6 +53,8 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 
 * Simplify updating and changing dependencies over Freenet: Currently this is a manual, error-prone process which relies on manually patching wrapper-files and blocks at least one pull-request.
 
-* Make the noderef parser work *always*, even if linebreaks are lost, unicode is mis-escaped, or email uses 7-bit ASCII encoding.
+* Make the noderef parser work *always*, even if linebreaks are lost, unicode is mis-escaped, or email uses 7-bit ASCII encoding in an inline PGP message.
+
+* Allow disguising Freenet traffic as HTTP3 udp packets. See transport plugins and steganography for pointers.
 
 Also see the more abstract [[Ideas]] and the suggestions of tasks for [[Google-Summer-of-Code-2021]].
