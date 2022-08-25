@@ -1,6 +1,6 @@
 A list of projects built on top of Freenet, their descriptions and developers.
 
-You can use [[FCPv2]] (the Freenet client protocol) to build your own.
+You can use **[[FCPv2]] (the Freenet client protocol)** to build your own.
 
 The ones which are not labeled as official are the ones which we would be interested in new developers working on the most. Please consider helping us with those!
 
