@@ -34,7 +34,7 @@ information.
 
 = Participating on Freenet =
 === Create & publish a Freesite ===
-Freesites are created by either using a HTML authoring tool, and then uploading your Freesite using [[jSite]], or by using a plugin such as [[FlogHelper]] to create a personal flog (Freenet blog).  If you wish to create a Freesite using HTML and then upload it, there are a few useful guidelines and conventions that should be followed.
+Freesites are created by either building a simple site directly in Freenet with the [[Sharesite]] plugin, using a HTML authoring tool, and then uploading your Freesite using [[jSite]] or freesitemgr from [[https://github.com/freenet/pyFreenet|pyFreenet]], or by using the plugin [[FlogHelper]] to create a personal flog (Freenet blog).  If you wish to create a Freesite using HTML and then upload it, there are a few useful guidelines and conventions that should be followed.
 
 # Create an [[activelink]] image and place in the root folder of your Freesite.  When used, activelinks can speed up Freesite retrieval, and help increase data retention on the Freenet network.
 # Use a title for your Freesite that is meaningful as many Freesite indexes list sites by title.
