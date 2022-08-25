@@ -47,7 +47,7 @@ Freesites are created by either building a simple site directly in Freenet with 
 :: <small>'''Location:''' USK@...AAE/myfreesite/4/</small>
 :: <small>'''Activelink:''' USK@...AAE/myfreesite/4/activelink.png</small>
 :: <small>'''Description:''' This is my freesite.  There are many like it, but this one is mine.</small>
-:: <small>'''Categories:''' animal husbandry,artificial insemination,food preparation</small>
+:: <small>'''Categories:''' animal husbandry,food preparation</small>
 
 === Chat With Other Freenet Users ===
 One very popular plugin is [[Sone]].
