@@ -1,4 +1,4 @@
-Sharesite makes it easy to publish and update in Freenet.
+Sharesite is a Freenet plugin which makes it easy to publish and update in Freenet.
 
 = Feature highlights =
 
@@ -11,7 +11,7 @@ Sharesite makes it easy to publish and update in Freenet.
 *    Small and stable Freenet plugin with no external dependencies
 *    only uploads during a fixed but randomly chosen UTC hour to mask your activity profile
 
-If you want to create multi-page freesites, check out jSite, pyFreenet or FlogHelper instead.
+If you want to create multi-page freesites, check out [[jSite]], pyFreenet or [[FlogHelper]] instead.
 
 = Get Sharesite =
 
