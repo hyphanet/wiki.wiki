@@ -1,0 +1,22 @@
+= Sharesite =
+
+Sharesite makes it easy to publish and update in Freenet.
+
+Feature highlights:
+
+*    Creating a freesite is as simple as posting on a forum
+*    Collects all included links in a plaintext keylist linked at the bottom
+*    Automatically includes a bookmark link and a link to the source
+*    Includes a simple backup utility, and can restore recently deleted sites
+*    Can use a separately uploaded activelink
+*    Is accessible from Freenet’s main menu
+*    Small and stable Freenet plugin with no external dependencies
+*    only uploads during a fixed but randomly chosen UTC hour to mask your activity profile
+
+If you want to create multi-page freesites, check out jSite, pyFreenet or FlogHelper instead.
+
+Sharesite is an official plugin: if it is not already active in your Freenet node, install it from http://127.0.0.1:8888/plugins/
+
+[https://github.com/freenet/plugin-sharesite/ Sharesite code repository]
+
+[http://127.0.0.1:8888/freenet:USK@dCnkUL22fAmKbKg-Cftx9j2m4IwyWB0QbGoiq1RSLP8,4d1TDqwRr4tYlsubLrQK~c4h0~FtmE-OXCDmFiI8BB4,AQACAAE/Sharesite/36/ Sharesite Information website in Freenet]
