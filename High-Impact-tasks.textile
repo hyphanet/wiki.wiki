@@ -1,6 +1,10 @@
 _Tasks that Freenet Developers see as the most important to increase Freenet adoption._
 
+h2. Goal: Release Freenet 8.0
+
 * Fix a release-blocker for 8.0 from the "Roadmap":Roadmap
+
+h2. Goal: Simplify Installing
 
 * Packaging
 ** Create a Debian package (most impactful)
@@ -9,24 +13,22 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 ** Create a Guix package (ArneBab can mentor that)
 ** Add a simple beta&#45;channel for each release by choosing a separate update key with a sitename derived from the next release
 
-* Polish / removing some of the one thousand papercuts (small tasks)
-** Freemail forgets that it was called to send a new message if you have to login first: make it forward to the original link after login
-** jfniki does not work with changed IP/Port used via Proxy
+h2. Goal: Improve the Core User Experience
 
-* Decentralized programming
-** Finish porting infocalypse to python3 so it can be used again "https://hg.sr.ht/~arnebab/infocalypse/browse":https://hg.sr.ht/~arnebab/infocalypse/browse
-** Improve upon the WoT integration started by operhiem1 "https://github.com/ArneBab/plugin-Infocalypse-WebUI":https://github.com/ArneBab/plugin-Infocalypse-WebUI
+* Revamp Freenet initial page: On first install add help sections and useful links, list official plugins
+* Cleanup inconsistencies in the web User Interface.
+
+h2. Goal: Enable realtime video streaming
 
 * Content filters for modern codecs can make Freenet viable for realtime streaming
 ** improve the existing ogg theora/vorbis filter: Currently filtered videos have annoying stuttering that is not present in unfiltered videos. See "https://freenet.mantishub.io/view.php?id=7163":https://freenet.mantishub.io/view.php?id=7163
-** ogg opus (this reduces the needed bandwidth enough to enable live streaming of audio, see "How to stream into Freenet":https://www.draketo.de/software/stream-over-freenet )
+** ogg opus (this reduces the needed bandwidth enough to enable live streaming of audio from a single node, see "How to stream into Freenet":https://www.draketo.de/software/stream-over-freenet )
 ** webm with vp9 (direct streaming) or av1 (stream on demand)
 
-* Plugin furbishing: Freemail, Keepalive, Freereader, Shoeshop, Floghelper, Flircp, and JFniki need work to make the workflows enjoyable
-** Add SSK-Splitfile support to KeepAlive. Example-File (to check it with KeyUtils)): SSK@h3kHfe67fKIt-G71rbf1B0CDdXW0dtzjWjrL9D0-TQk,OXMHVbz33zanji-FdHRcTaMZj4Cx9gn-Ce5vkwLIgVw,AQACAAE/theradiocc-000.mp3
-** Port plugin buildsystem to gradle (more complex to get right than it sounds!)
-*** "https://www.mail-archive.com/devl@freenetproject.org/msg55177.html":https://www.mail-archive.com/devl@freenetproject.org/msg55177.html
-*** "https://www.mail-archive.com/devl@freenetproject.org/msg55180.html":https://www.mail-archive.com/devl@freenetproject.org/msg55180.html
+* Stream-into-Freenet GUI
+** For starters (without GUI), see "https://github.com/freenet/generate-media-site/":https://github.com/freenet/generate-media-site/ 
+
+h2. Goal: Improve Freenet on Android
 
 * Freenet Mobile "https://github.com/freenet-mobile/app":https://github.com/freenet-mobile/app
 ** Mobile node: ref exchange as with "https://github.com/ArneBab/Icicle":https://github.com/ArneBab/Icicle
@@ -34,28 +36,42 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 ** Improve FreeChat, FOSS messenger that uses Freenet "https://github.com/DennisRein/free-chat-2":https://github.com/DennisRein/free-chat-2
 ** Spread via Messengers (WhatsApp, Signal, Telegram, Threema, DeltaChat, ...)
 
+h2. Goal: Make Advanced Features Easy to Use
+
+* Plugin furbishing: Freemail, Keepalive, Freereader, Shoeshop, Floghelper, Flircp, and JFniki need work to make the workflows enjoyable
+** Add SSK-Splitfile support to KeepAlive. Example-File (to check it with KeyUtils)): SSK@h3kHfe67fKIt-G71rbf1B0CDdXW0dtzjWjrL9D0-TQk,OXMHVbz33zanji-FdHRcTaMZj4Cx9gn-Ce5vkwLIgVw,AQACAAE/theradiocc-000.mp3
+** Port plugin buildsystem to gradle (more complex to get right than it sounds!)
+*** "https://www.mail-archive.com/devl@freenetproject.org/msg55177.html":https://www.mail-archive.com/devl@freenetproject.org/msg55177.html
+*** "https://www.mail-archive.com/devl@freenetproject.org/msg55180.html":https://www.mail-archive.com/devl@freenetproject.org/msg55180.html
+** make jfniki work with changed IP/Port used via Proxy
+** make freemail forward to the original link after login: Freemail forgets that it was called to send a new message if you have to login first
+
+h2. Goal: Integrate Freenet with the clearnet
+
 * Program or browser-plugin to follow freenet:CHK@…-Links (and freenet:SSK@ and freenet:USK@…) by requesting them from the node.
 ** Same for magnets, i.e. magnet:?xt=urn:freenet:CHK:…
 ** As a starting point, see "freenetbrowser":https://github.com/freenet/browser
 ** The browser-plugin depends on "allow-listing the schema (issue)":https://bugzilla.mozilla.org/show_bug.cgi?id=1687099
 
-* Stream-into-Freenet GUI
-** For starters (without GUI), see "https://github.com/freenet/generate-media-site/":https://github.com/freenet/generate-media-site/ 
+h2. Goal: Improve Developer Support
 
-
-* Revamp F2F workflow, see insights here: "https://www.reddit.com/r/Freenet/comments/lblvdq/how_would_you_improve_freenet/gm2yrxs":https://www.reddit.com/r/Freenet/comments/lblvdq/how_would_you_improve_freenet/gm2yrxs
-** Create invite-only friend-communication workflow among darknet friends (mobile first): read + publish as regular, sharing links and chatting via n2ntm
+* Decentralized programming
+** Finish porting infocalypse to python3 so it can be used again "https://hg.sr.ht/~arnebab/infocalypse/browse":https://hg.sr.ht/~arnebab/infocalypse/browse
+** Improve upon the WoT integration started by operhiem1 "https://github.com/ArneBab/plugin-Infocalypse-WebUI":https://github.com/ArneBab/plugin-Infocalypse-WebUI
 
 * REST API for consuming on UI/apps
 ** See "https://github.com/Bombe/fresta":https://github.com/Bombe/fresta
 ** Add API documentation (essential) with Open API, examples and documentation
 
-* Revamp Freenet initial page: On first install add help sections and useful links, list official plugins
-
 * Simplify updating and changing dependencies over Freenet: Currently this is a manual, error-prone process which relies on manually patching wrapper-files and blocks at least one pull-request.
+
+h2. Goal: Improve Privacy and Security
+
+* Allow disguising Freenet traffic as HTTP3 udp packets. See transport plugins and steganography for pointers.
 
 * Make the noderef parser work *always*, even if linebreaks are lost, unicode is mis-escaped, or email uses 7-bit ASCII encoding in an inline PGP message.
 
-* Allow disguising Freenet traffic as HTTP3 udp packets. See transport plugins and steganography for pointers.
+* Revamp F2F workflow, see insights here: "https://www.reddit.com/r/Freenet/comments/lblvdq/how_would_you_improve_freenet/gm2yrxs":https://www.reddit.com/r/Freenet/comments/lblvdq/how_would_you_improve_freenet/gm2yrxs
+** Create invite-only friend-communication workflow among darknet friends (mobile first): read + publish as regular, sharing links and chatting via n2ntm
 
 Also see the more abstract [[Ideas]] and the suggestions of tasks for [[Google-Summer-of-Code-2021]].
