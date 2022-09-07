@@ -43,8 +43,9 @@ h2. Goal: Make Advanced Features Easy to Use
 ** Port plugin buildsystem to gradle (more complex to get right than it sounds!)
 *** "https://www.mail-archive.com/devl@freenetproject.org/msg55177.html":https://www.mail-archive.com/devl@freenetproject.org/msg55177.html
 *** "https://www.mail-archive.com/devl@freenetproject.org/msg55180.html":https://www.mail-archive.com/devl@freenetproject.org/msg55180.html
-** make jfniki work with changed IP/Port used via Proxy
+** make jfniki work with changed IP/Port used via Proxy (when you set fred to act as proxy so your browser can only access Freenet)
 ** make freemail forward to the original link after login: Freemail forgets that it was called to send a new message if you have to login first
+** fix Spider (it currently breaks after a few inserts and needs a lot of resources)
 
 h2. Goal: Integrate Freenet with the clearnet
 
