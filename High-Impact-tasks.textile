@@ -17,6 +17,8 @@ h2. Goal: Improve the Core User Experience
 
 * Revamp Freenet initial page: On first install add help sections and useful links, list official plugins
 * Cleanup inconsistencies in the web User Interface.
+* Show user-alerts when you get a new Freemail (plugin), or a new Sone reply (plugin), or a new highlighting in FLIRCP (plugin).
+* Enable activating desktop-notifications for user-alerts, separated by type (node-to-node messages, plugin-messages, uploads, ...).
 
 h2. Goal: Enable realtime video streaming
 
