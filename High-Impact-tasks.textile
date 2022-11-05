@@ -3,6 +3,8 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 h2. Goal: Release Freenet 8.0
 
 * Fix a release-blocker for 8.0 from the "Roadmap":Roadmap
+** Fix fallback plugin-install from https
+** convert the CI from travis to another system to make it easy to contribute again
 
 h2. Goal: Simplify Installing
 
@@ -59,7 +61,7 @@ h2. Goal: Integrate Freenet with the clearnet
 h2. Goal: Improve Developer Support
 
 * Decentralized programming
-** Finish porting infocalypse to python3 so it can be used again "https://hg.sr.ht/~arnebab/infocalypse/browse":https://hg.sr.ht/~arnebab/infocalypse/browse
+** ✔ Finish porting infocalypse to python3 so it can be used again "https://hg.sr.ht/~arnebab/infocalypse/browse":https://hg.sr.ht/~arnebab/infocalypse/browse
 ** Improve upon the WoT integration started by operhiem1 "https://github.com/ArneBab/plugin-Infocalypse-WebUI":https://github.com/ArneBab/plugin-Infocalypse-WebUI
 
 * REST API for consuming on UI/apps
