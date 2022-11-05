@@ -61,7 +61,7 @@ h2. Goal: Integrate Freenet with the clearnet
 h2. Goal: Improve Developer Support
 
 * Decentralized programming
-** ✔ Finish porting infocalypse to python3 so it can be used again "https://hg.sr.ht/~arnebab/infocalypse/browse":https://hg.sr.ht/~arnebab/infocalypse/browse
+** ✔ Finish porting infocalypse to python3 so it can be used again "https://hg.sr.ht/~arnebab/infocalypse/browse":https://hg.sr.ht/~arnebab/infocalypse/browse https://github.com/freenet/infocalypse
 ** Improve upon the WoT integration started by operhiem1 "https://github.com/ArneBab/plugin-Infocalypse-WebUI":https://github.com/ArneBab/plugin-Infocalypse-WebUI
 
 * REST API for consuming on UI/apps
