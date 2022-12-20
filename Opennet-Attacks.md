@@ -3,7 +3,7 @@ The short version is: If you are using [[Opennet]] as opposed to [[Darknet]]:
 * You are vulnerable mainly to your peers.
 * So your opennet peers, as well as your friends, can do correlation attacks and probably find out what you are doing.
 * Therefore an attacker could connect to all opennet nodes and surveil all traffic fairly effectively.
-* But even if they don't have that (admittedly relatively low) level of resources, there are [[powerful attacks|Opennet-Attacks#Mobile_attacker_source_tracing]] involving waiting for a known insert and then slowly moving towards its originator based on the keys being inserted, which require much less resources.
+* But even if they don't have that (admittedly relatively low) level of resources, there are [[powerful attacks|Opennet-Attacks#Mobile_attacker_source_tracing]] involving waiting for a known insert and then slowly moving towards its originator based on the keys being inserted, which require much less resources (though when this was tested in practice, that try failed).
 * Plus, blocking opennet is fairly easy: All you have to do in the first instance is block the seednodes. If that's not enough, [[Node harvesting]] harvesting and blocking all opennet nodes is probably feasible, likely much cheaper than connecting to all nodes depending on your blocking hardware's capabilities. Denial of service attacks against the opennet bootstrapping mechanism ("announcement") are probably possible too.
 
 ## More detail
