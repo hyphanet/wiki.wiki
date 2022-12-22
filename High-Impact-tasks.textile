@@ -1,5 +1,7 @@
 _Tasks that Freenet Developers see as the most important to increase Freenet adoption._
 
+{toc}
+
 h2. Goal: Release Freenet 8.0
 
 * Fix a release-blocker for 8.0 from the "Roadmap":Roadmap
