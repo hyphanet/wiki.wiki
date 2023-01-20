@@ -13,7 +13,7 @@ h2. Goal: Simplify Installing
 * Packaging
 ** Create a Debian package (most impactful)
 *** "https://www.mail-archive.com/devl@freenetproject.org/msg49740.html":https://www.mail-archive.com/devl@freenetproject.org/msg49740.html
-*** A good starting point would be "https://github.com/freenet/debian":https://github.com/freenet/debian
+*** A good starting point would be "https://github.com/freenet/fred/pull/774":https://github.com/freenet/fred/pull/774
 ** Create a Guix package (ArneBab can mentor that)
 ** Add a simple beta&#45;channel for each release by choosing a separate update key with a sitename derived from the next release
 
