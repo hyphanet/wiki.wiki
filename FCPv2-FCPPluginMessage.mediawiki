@@ -1,4 +1,4 @@
-'''FCPPluginMessage''' will send a message to a loaded plugin.
+'''FCPPluginMessage''' will send a message to a loaded plugin.  For interfacing with older plugins see [[FCPv2 FCPPluginMessage (old)]]
 
 The plugin can reply to a message, and the reply will be returned as an [[FCPPluginReply]] to the FCP client that sent the original message.
 
