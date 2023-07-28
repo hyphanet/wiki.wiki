@@ -55,7 +55,7 @@ EndMessage
 |
 | This is for the client to be able to identify responses from the plugin, not the node.
 |-
-| Param.''parameter''
+| Param.''parameter''=''value''
 | Arbitrary parameter for the receiving plugin
 | No
 |
