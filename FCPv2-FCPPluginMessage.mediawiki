@@ -8,8 +8,9 @@ The plugin can reply to a message, and the reply will be returned as an [[FCPPlu
 FCPPluginMessage
 Identifier=fcp-plugin-message-123
 PluginName=com.example.plugin
-Parameter.Function=test
-Parameter.Test.Verbose=true
+Param.Command=test
+Param.Identifier=inner-plugin-message-123
+Param.Verbose=true
 EndMessage
 </pre>
 
@@ -26,7 +27,7 @@ EndMessage
 | Arbitrary text string
 | Yes 
 | 
-| This is for the client to be able to identify responses
+| This is for the client to be able to identify responses from the node, not the plugin.
 |-
 | PluginName
 | Main class name of the plugin
@@ -39,6 +40,18 @@ EndMessage
 | Yes, if the FCP message is terminated with “Data” instead of “EndMessage”
 | 
 | Length of the optional data that follows the message. Must be included if FCP message is terminated with “Data,” must not be included if FCP message is terminated with “EndMessage.”
+|-
+| Param.Command
+| Arbitrary text string
+| Yes
+|
+| e.g. Param.Command=Get The ''Get'' part is equivalent to the FCP message name, e.g. ClientHello, or FCPPluginMessage, and is specific to the plugin being addressed.
+|-
+| Param.Identifier
+| Arbitrary text string
+| Yes
+|
+| This is for the client to be able to identify responses from the plugin, not the node.
 |-
 | Param.''parameter''
 | Arbitrary parameter for the receiving plugin
