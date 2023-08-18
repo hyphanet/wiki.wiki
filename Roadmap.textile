@@ -37,7 +37,7 @@ h2(#already_implemented). Already implemented
 <dt>✔ Datastore I/O reduction.</dt>
 <dd>Specialised structure replacing bloom filters for the store: keeps a map of the first few bits of the key. This is implemented in the store-io branch which has not yet been deployed.</dd>
 <dt>✔ Freemail</dt>
-<dd>Zidel improved Freetalk to integrate with the Web of Trust, with shorter addresses, using CAPTCHAs to prevent spam, better performance and reliability, and have a web interface, for his "Google Summer of Code":Google_Summer_of_Code project.</dd>
+<dd>Zidel improved Freemail to integrate with the Web of Trust, with shorter addresses, using CAPTCHAs to prevent spam, better performance and reliability, and have a web interface, for his "Google Summer of Code":Google_Summer_of_Code project.</dd>
 <dt>✔ Removed db4o</dt>
 <dd>During summer 2014 toad ripped out db4o. This was deployed as purge-db4o in release 1468, with an urgent bugfix in 1469. This will need to be mandatory and there may still be rough edges to check on.</dd>
 <dt>✔ Multi-container freesites</dt>
