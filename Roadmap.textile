@@ -227,12 +227,12 @@ h2(#more_content_filters). More content filters
 
 <dl>
 <dt>More audio/video filters</dt>
-<dd>We need more content filters. Matroska/VP8 would be a good start. Unfortunately getting the documentation for H.264 is rather expensive, so we will probably stick with open formats for now, but VP8 is a huge improvement over Theora. Many organisations inserting video are able to re-encode it without too much trouble. Also, sajack's work includes the beginnings of a playback UI initially capable of streaming and which could be extended to play back only those parts we've downloaded i.e. skip segments that didn't download. We also need a filter for FLAC.</dd>
+<dd>We need more content filters. VP9, AV1, and opus would be a great improvement. Unfortunately getting the documentation for H.264 is rather expensive, so we will probably stick with open formats for now, but VP9 is a huge improvement over Theora. Many organisations inserting video are able to re-encode it without too much trouble. We also need a filter for FLAC.</dd>
 </dl>
 
 <dl>
 <dt>Other filters</dt>
-<dd>PDF files are really important for e.g. leaked documents. They are also potentially compromising on many different levels. A basic PDF filter sufficient for most purposes could probably be implemented relatively easily, although full support would be a fairly large project (the spec is monstrous!). OpenOffice files and so on might be a possibility but would be a big job. Javascript filtering is possible in theory, see the jobs page, but would be a huge task and not without residual risk.</dd>
+<dd>PDF files are really important for e.g. leaked documents. They are also potentially compromising on many different levels. A basic PDF filter sufficient for most purposes could probably be implemented relatively easily, although full support would be a fairly large project (the spec is monstrous!). OpenOffice files and so on might be a possibility but would be a big job.</dd>
 </dl>
 
 h1(#section_3). 0.10
@@ -246,7 +246,7 @@ h2(#likely_features_1). Likely features
 
 <dl>
 <dt>"Long-term requests":Long-term_requests</dt>
-<dd>An extension of passive requests, allowing for data to move while the originator is offline similar to Delay Tolerant Networking. Strongly dependant on capacity based load management. Big step towards "HardStego":HardStego i.e. non-real-time transports.</dd>
+<dd>An extension of passive requests, allowing for data to move while the originator is offline similar to Delay Tolerant Networking. Strongly dependent on capacity based load management. Big step towards "HardStego":HardStego i.e. non-real-time transports.</dd>
 </dl>
 
 <dl>
