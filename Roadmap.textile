@@ -107,7 +107,7 @@ h2(#already_implemented). Already implemented
 </dl>
 
 
-h2(#likely_features_darknet). Likely features: DARKNET!
+h2(#likely_features_darknet). Likely features: better DARKNET support!
 
 "tracking issue":https://bugs.freenetproject.org/view.php?id=4621
 
