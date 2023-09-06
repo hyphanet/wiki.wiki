@@ -6,8 +6,8 @@ h2(#features_that_we_cannot_possibly_release_without). Features that we cannot p
 
 
 <dl>
-<dt><strike>Fix fallback plugin-install from HTTPS</strike> Remove the dangerous and broken option to install plugins from clearnet</dt>
-<dd>The plugins aren't re-built and deployed somewhere they can be fetched. Fred should be able to download/install them over HTTPS.</dd>
+<dt><strike>Fix fallback plugin-install from HTTPS</strike> — Remove the dangerous and broken option to install plugins from clearnet</dt>
+<dd><strike>The plugins aren't re-built and deployed somewhere they can be fetched. Fred should be able to download/install them over HTTPS</strike> — these days required plugins are shipped directly with releases and verified before an update is installed, so HTTPS download is no longer required.</dd>
 </dl>
 
 <dl>
