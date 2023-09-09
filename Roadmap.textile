@@ -1,4 +1,4 @@
-(note that there is a very detailed roadmap in the bugtracker, but in quite outdated state: "https://freenet.mantishub.io/roadmap_page.php":https://freenet.mantishub.io/roadmap_page.php — note also the [[HighImpactTasks]] )
+(note that there is a very detailed roadmap in the bugtracker, but in quite outdated state: "https://freenet.mantishub.io/roadmap_page.php":https://freenet.mantishub.io/roadmap_page.php — note also the [[High-Impact-Tasks]] )
 
 h1(#section). 0.8
 
