@@ -11,7 +11,6 @@ Identifier=moohmeep
 PluginURL=HelloWorld
 URLType=official
 Store=true
-Source=https
 EndMessage
 </pre>
 
@@ -51,12 +50,4 @@ EndMessage
 | No
 | false
 | If true, the plugin url is written to config.
-|-
-| OfficialSource
-| [freenet,https]
-| No
-| ???
-| Means of obtaining an official plugin: 
-* freenet or HTTPS (from 1234/9b460c0, case insensitive)."freenet" is strongly recommended and is the default unless the network security level is LOW.
-* "https" may be faster and/or more reliable, but is traceable.
 |}
