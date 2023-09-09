@@ -7,12 +7,12 @@ h2(#features_that_we_cannot_possibly_release_without). Features that we cannot p
 
 <dl>
 <dt><strike>Fix fallback plugin-install from HTTPS</strike> — Remove the dangerous and broken option to install plugins from clearnet</dt>
-<dd><strike>The plugins aren't re-built and deployed somewhere they can be fetched. Fred should be able to download/install them over HTTPS</strike> — these days required plugins are shipped directly with releases and verified before an update is installed, so HTTPS download is no longer required.</dd>
+<dd><strike>The plugins aren't re-built and deployed somewhere they can be fetched. Fred should be able to download/install them over HTTPS</strike> — these days required plugins are shipped directly with releases and verified before an update is installed, so HTTPS download is no longer required. *Will be resolved once https://github.com/hyphanet/fred/pull/857 is merged.*</dd>
 </dl>
 
 <dl>
-<dt>Convert the CI from Travis (broken because travis shut it down) to another system</dt>
-<dd>Releasing a new numbered release is a means to attract new contributors. For that we should have the CI in place again to ease contributing. *Will be resolved once https://github.com/hyphanet/fred/pull/855 is merged.*</dd>
+<dt>✔ Convert the CI from Travis (broken because travis shut it down) to another system</dt>
+<dd>Releasing a new numbered release is a means to attract new contributors. For that we should have the CI in place again to ease contributing. *Resolved with https://github.com/hyphanet/fred/pull/855*</dd>
 </dl>
 
 h2(#already_implemented). Already implemented
