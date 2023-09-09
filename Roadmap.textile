@@ -54,7 +54,7 @@ h2(#already_implemented). Already implemented
 
 <dl>
 <dt>✔ Ogg Vorbis, Ogg Theora</dt>
-<dd>Sajack's branches support filtering these common, open audio/video formats. These have been merged into next.</dd>
+<dd>Sajack's branches support filtering these common, open audio/video formats..</dd>
 </dl>
 
 <dl>
