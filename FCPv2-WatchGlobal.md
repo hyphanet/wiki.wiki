@@ -10,8 +10,9 @@ EndMessage
 ```
 
 ## Fields
+
 | Field | Allowed Values | Default | Description |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | FCPVersion | 2.0 | The version of FCP being utilized for this connection. |
 | Node | Fred |
 | Enabled 	|[true,false] 	| true 	| Enables or disables global queue visibility. |
