@@ -68,7 +68,7 @@ Lines can be terminated with ''LF'' or ''CRLF'', but not a mixture of both. All 
 
 ==Messages==
 
-*This list is incomplete. All messages are defined in FCPMessage.create:* https://github.com/hyphanet/fred/blob/3f46abd2f4ff934ec866dd646578346eed89d01d/src/freenet/clients/fcp/FCPMessage.java#L75
+''This list is incomplete. All messages are defined in FCPMessage.create:'' https://github.com/hyphanet/fred/blob/3f46abd2f4ff934ec866dd646578346eed89d01d/src/freenet/clients/fcp/FCPMessage.java#L75
 
 {|class="wikitable" border="1"
 |+Summary list of messages
