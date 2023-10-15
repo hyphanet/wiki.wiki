@@ -13,7 +13,6 @@ EndMessage
 
 | Field | Allowed Values | Default | Description |
 | --- | --- | --- | --- |
-| Node | Fred |
 | Enabled 	|[true,false] 	| true 	| Enables or disables global queue visibility. |
 | VerbosityMask |	Bitmask 	|	All bits enabled 	| A bitmask to specify the level of messages. A value of 1 will only let through the basic completion and SimpleProgress messages. |
 
