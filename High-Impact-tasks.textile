@@ -5,17 +5,18 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 h2. Goal: Release Freenet 8.0
 
 * Fix a release-blocker for 8.0 from the "Roadmap":Roadmap
-** Fix fallback plugin-install from https
-** convert the CI from travis to another system to make it easy to contribute again
+** ✔ <strike>Fix fallback plugin-install from https</strike> — we removed that fallback. It was a threat to privacy and had not been useful since we switched to bundling essential plugins with the installer.
+** ✔ convert the CI from travis to another system to make it easy to contribute again — *Basic CI uses github actions now.*
+** Recover signing the Windows installer without the expired certificate from FPI.
 
 h2. Goal: Simplify Installing
 
 * Packaging
-* Packaging
 ** Create a Debian package (most impactful)
 *** ✔ Create Debian package for all changes
-*** Get the package into Debian** Create a Guix package (ArneBab can mentor that)
-** Add a simple beta&#45;channel for each release by choosing a separate update key with a sitename derived from the next release
+*** Get the package into Debian
+** Create a Guix package (ArneBab can mentor that)
+** Add a simple beta-channel for each release by choosing a separate update key with a sitename derived from the next release
 
 h2. Goal: Independently spreading Freenet
 
@@ -47,11 +48,12 @@ h2. Goal: Enable realtime video streaming
 
 * Content filters for modern codecs can make Freenet viable for realtime streaming
 ** improve the existing ogg theora/vorbis filter: Currently filtered videos have annoying stuttering that is not present in unfiltered videos. See "https://freenet.mantishub.io/view.php?id=7163":https://freenet.mantishub.io/view.php?id=7163
-** ogg opus (this reduces the needed bandwidth enough to enable live streaming of audio from a single node, see "How to stream into Freenet":https://www.draketo.de/software/stream-over-freenet )
+** ogg opus (this reduces the needed bandwidth enough to enable live streaming of audio from a single node, see "How to stream into Freenet":/USK@LHeuG-SU5ZvYQXTu8Y9mhjCYyQxB-m-W~ryElufr-2M,Ij9l0U1Wa~FQu7GFBf~ciwUbCwpTFv6mWZkS1YuoxQk,AQACAAE/arnebab-org/982/software/stream-over-freenet.html )
 ** webm with vp9 (direct streaming) or av1 (stream on demand)
 
 * Stream-into-Freenet GUI
 ** For starters (without GUI), see "https://github.com/freenet/generate-media-site/":https://github.com/freenet/generate-media-site/ 
+** Also see "Provide your own video channel via Freenet / Hyphanet":/USK@LHeuG-SU5ZvYQXTu8Y9mhjCYyQxB-m-W~ryElufr-2M,Ij9l0U1Wa~FQu7GFBf~ciwUbCwpTFv6mWZkS1YuoxQk,AQACAAE/arnebab-org/982/software/video-channel-hyphanet.html
 
 h2. Goal: Improve Freenet on Android
 
@@ -83,6 +85,9 @@ h2. Goal: Integrate Freenet with the clearnet
 *** First step: also parse web+freenet and ext+freenet to enable using those unrestricted schemas.
 
 h2. Goal: Improve Developer Support
+
+* Complete FCPv2 documentation: "Wiki: FCPv2":https://github.com/hyphanet/wiki/wiki/FCPv2
+** Starting point: update the Wiki contents to match the @*Message.java@ files in "src/freenet/clients/fcp":https://github.com/hyphanet/fred/tree/next/src/freenet/clients/fcp
 
 * Decentralized programming
 ** ✔ Finish porting infocalypse to python3 so it can be used again 
