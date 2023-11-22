@@ -5,7 +5,7 @@ _Tasks that Freenet Developers see as the most important to increase Freenet ado
 h2. Goal: Release Freenet 8.0
 
 * Fix a release-blocker for 8.0 from the "Roadmap":Roadmap
-** ✔ <strike>Fix fallback plugin-install from https</strike> — we removed that fallback. It was a threat to privacy and had not been useful since we switched to bundling essential plugins with the installer.
+** ✔ <strike>Fix fallback plugin-install from https</strike> — we removed that fallback. It could be a threat to privacy and had not been useful since we switched to bundling essential plugins with the installer.
 ** ✔ convert the CI from travis to another system to make it easy to contribute again — *Basic CI uses github actions now.*
 ** Recover signing the Windows installer without the expired certificate from FPI.
 
@@ -37,11 +37,11 @@ _This is the central step for highest resilience._
 
 h2. Goal: Improve the Core User Experience
 
-* Revamp Freenet initial page: On first install add help sections and useful links, list official plugins
+* ✔ Revamp Freenet initial page: On first install add help sections and useful links, list official plugins
 * Cleanup inconsistencies in the web User Interface.
 * Show user-alerts when you get a new Freemail (plugin), or a new Sone reply (plugin), or a new highlighting in FLIRCP (plugin).
 * Enable activating desktop-notifications for user-alerts, separated by type (node-to-node messages, plugin-messages, uploads, ...).
-* Add zstd as compression option to reduce the CPU load on nodes that actively download lost of textual data. See https://freenet.mantishub.io/view.php?id=7182
+* Add zstd as compression option to reduce the CPU load on nodes that actively download lots of textual data. See https://freenet.mantishub.io/view.php?id=7182
 * Fix the DefaultManifestPutter to avoid intermediate single-CHK redirects. Those affect both Spider and some regular uploads.
 
 h2. Goal: Enable realtime video streaming
@@ -82,18 +82,19 @@ h2. Goal: Integrate Freenet with the clearnet
 ** Same for magnets, i.e. magnet:?xt=urn:freenet:CHK:…
 ** As a starting point, see "freenetbrowser":https://github.com/freenet/browser
 ** The browser-plugin depends on "allow-listing the schema (issue)":https://bugzilla.mozilla.org/show_bug.cgi?id=1687099
-*** First step: also parse web+freenet and ext+freenet to enable using those unrestricted schemas.
+*** First step: also parse web+freenet and ext+freenet and web+hyphanet and ext+hyphanet to enable using those unrestricted schemas.
 
 h2. Goal: Improve Developer Support
 
 * Complete FCPv2 documentation: "Wiki: FCPv2":https://github.com/hyphanet/wiki/wiki/FCPv2
 ** Starting point: update the Wiki contents to match the @*Message.java@ files in "src/freenet/clients/fcp":https://github.com/hyphanet/fred/tree/next/src/freenet/clients/fcp
+* Document how to create a plugin with a web interface built with pebble templates and integrated into the fproxy menu, using FCPv2 to interact with the node.
 
 * Decentralized programming
 ** ✔ Finish porting infocalypse to python3 so it can be used again 
 *** "https://hg.sr.ht/~arnebab/infocalypse/browse":https://hg.sr.ht/~arnebab/infocalypse/browse 
 *** "https://github.com/freenet/infocalypse":https://github.com/freenet/infocalypse
-** Improve upon the WoT integration started by operhiem1 "https://github.com/ArneBab/plugin-Infocalypse-WebUI":https://github.com/ArneBab/plugin-Infocalypse-WebUI
+** Improve upon the WoT integration started by operhiem1 "https://github.com/hyphanet/plugin-DVCS-WebUI":https://github.com/hyphanet/plugin-DVCS-WebUI
 
 * REST API for consuming on UI/apps
 ** See "https://github.com/Bombe/fresta":https://github.com/Bombe/fresta
