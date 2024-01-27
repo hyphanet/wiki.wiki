@@ -34,6 +34,7 @@ _This is the central step for highest resilience._
 ** Simplify introducing friends to each other: select some peers, click “introduce”, they get messages for the contacts whether they want to connect.
 ** When adding a friend, ask to which peers the friend should be introduced.
 * Make the noderef parser work *always*, even if linebreaks are lost, unicode is mis-escaped, or email uses 7-bit ASCII encoding in an inline PGP message.
+* Increase the convenience of N2NTMs (node-to-node text messages) as a confidential way to keep in contact with real life friends. For a start, see "Add core operations interface WIP":https://github.com/hyphanet/fred/pull/846
 
 h2. Goal: Improve the Core User Experience
 
