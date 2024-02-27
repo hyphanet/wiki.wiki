@@ -74,7 +74,7 @@ It is also possible to have a more complex PutFailed: (this is an example, the s
 |}
 
 ==Insert Error Codes==
-'''(Always refer to [http://github.com/freenet/fred-staging/blob/master/src/freenet/client/InsertException.java#L120 the source code] for the most up to date list)'''
+'''(Always refer to [http://github.com/freenet/fred-staging/blob/master/src/freenet/client/InsertException.java#L170 the source code] for the most up to date list)'''
 
 {| class="sortable wikitable" border="1" cellspacing="0" cellpadding="4"
 ! Value !! Message
@@ -102,5 +102,9 @@ It is also possible to have a more complex PutFailed: (this is an example, the s
 |11 || Meta string used in the key (most probably '/')
 |-
 |12 || Invalid binary blob data supplied so cannot insert it
+|-
+|13 || Too many files in a directory in a site insert
+|-
+|14 || File being uploaded is bigger than maximum supported size
 |-
 |}
