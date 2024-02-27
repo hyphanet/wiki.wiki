@@ -26,7 +26,7 @@ Complex '''GetFailed''' messages are also possible; the format is identical to t
 |-
 |Code
 |Integer
-|Error code identifier.  See [[#Fetch Error Codes]]
+|Error code identifier.  See [[FCPv2-GetFailed#Fetch Error Codes|Fetch Error Codes]]
 |-
 |CodeDescription
 |<description of error code>
@@ -66,12 +66,12 @@ Complex '''GetFailed''' messages are also possible; the format is identical to t
 |-
 |RedirectURI
 |
-|[[URI]] to redirect to; only included for e.g. [[USK]]s where we want the client to update any links to the old URI to point to the new one; equivalent to HTTP 301>
+|[[URI]] to redirect to; only included for e.g. [[Updatable-Subspace-Key|USK]]s where we want the client to update any links to the old URI to point to the new one; equivalent to HTTP 301>
 |}
 
 
 ==Fetch Error Codes==
-'''(Always refer to [https://github.com/freenet/fred-staging/blob/master/src/freenet/client/FetchException.java#L397 the source code] for the most up to date list)'''
+'''(Always refer to [https://github.com/freenet/fred-staging/blob/master/src/freenet/client/FetchException.java#L403 the source code] for the most up to date list)'''
 
 {|class="sortable wikitable" border="1" cellspacing="0" cellpadding="4"
 ! Value !! Message
@@ -134,5 +134,19 @@ Complex '''GetFailed''' messages are also possible; the format is identical to t
 |-
 |29 || Requestor specified a list of allowed MIME types, and the key's type wasn't in the list
 |-
-|30 ||  A node killed the request because it had recently been tried and had [[Glossary#DNF|DNF]]ed 
+|30 || A node killed the request because it had recently been tried and had [[Glossary#DNF|DNF]]ed
+|-
+|31 || Content filtration has generally failed to produce clean data
+|-
+|32 || The content filter does not recognize this data type
+|-
+|33 || The content filter knows this data type is dangerous
+|-
+|34 || The metadata specified a hash but the data didn't match it
+|-
+|35 || FEC decode produced a block that doesn't match the data in the original splitfile
+|-
+|36 || For a filtered download to disk, the MIME type is incompatible with the extension, potentially resulting in data on disk filtered with one MIME type but accessed by the operating system with another MIME type. This is equivalent to it not being filtered at all i.e. potentially dangerous.
+|-
+|37 || Not enough disk space to start a download or the next stage of a download
 |}
