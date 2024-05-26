@@ -338,7 +338,7 @@ summary of data types used in FCP:
 ==Error Handling==
 
 ===Protocol Error Codes===
-See [[FCPv2/ProtocolError#Protocol Error Codes]].
+See [[FCPv2/ProtocolError#Error Codes]].
 
 ===Fetch Error Codes===
 See [[FCPv2/GetFailed#Fetch Error Codes]].
