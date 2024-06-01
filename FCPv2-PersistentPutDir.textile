@@ -1,0 +1,56 @@
+*PersistentPutDir* is the message from the node returned for a "ClientPutDiskDir":FCPv2/ClientPutDiskDir or "ClientPutComplexDir":FCPv2/ClientPutComplexDir message, or when the client sends a "ListPersistentRequests":FCPv2/ListPersistentRequests message. It is similar to "PersistentPut":FCPv2/PersistentPut, for obvious reasons.
+
+h2. Example
+
+pre. 
+PersistentPutDir
+Identifier=Insert-1
+URI=CHK@
+Verbosity=0
+PriorityClass=1
+Global=false
+MaxRetries=3
+Files.2.Filename=/root/something.txt
+Files.2.Name=something.txt
+Files.2.DataLength=5035
+Files.2.UploadFrom=disk
+Files.2.Metadata.ContentType=text/plain
+Files.0.Name=hello.txt
+Files.0.DataLength=6
+Files.0.UploadFrom=direct
+Files.0.Metadata.ContentType=text/plain
+Files.1.Name=goodbye.txt
+Files.1.DataLength=8
+Files.1.UploadFrom=direct
+Files.1.Metadata.ContentType=text/plain
+EndMessage
+
+h2. Fields
+
+|_.Field|_.Description|_.Type|_.Notes|
+|Identifier|The identifier of the original request|string||
+|URI|The URI of the original request|string||
+|PrivateURI|The private URI of the original request|string|only included when appropriate (i.e. for SSK and USK)|
+|Verbosity|The verbosity of the original request|number||
+|Persistence|The persistence setting of the insert|["connection", "forever", "reboot"]||
+|PriorityClass|The priority of the original request|number||
+|Global|Whether this request was put on the global queue|boolean||
+|PutDirType|The source of the insert|["disk", "complex"]||
+|CompatibilityMode|The compatibility mode of the insert|compatibility mode||
+|DefaultName|The name of the file to request when no filename is given|string||
+|Count|The number of files contained in this request|number||
+|ClientToken|A client-specific token for the request|string|only included when set in request|
+|Started|Whether the request has already started|boolean||
+|MaxRetries|The maximum number of retries|number||
+|DontCompress|Whether compression has been suppressed for this insert|boolean||
+|Codecs|The codecs used for compression specified in the insert|string|only included when set in request|
+|RealTime|Whether this insert has real-time priority|boolean||
+|SplitfileCryptoKey|The splitfile crypto key of this insert|string|only included when set in request|
+|_\4. The Files section is repeated for every file in the insert. _n_ starts at 0.|
+|Files._n_.Name|The name of file [_n_]|string||
+|Files._n_.UploadFrom|The source of the file|[“direct”, “disk”, “redirect”]||
+|Files._n_.TargetURI|The target of the redirect|string|only included when Files._n_.UploadFrom is “redirect”|
+|Files._n_.DataLength|The length of the data of file _n_|number|only included Files._n_.UploadFrom is not “redirect”|
+|Files._n_.Metadata.ContentType|The MIME type of file _n_|string|only included when set in request|
+|Files._n_.Filename|The name of the file on disk being inserted|string|only included when Files._n_.UploadFrom is “disk”|
+
