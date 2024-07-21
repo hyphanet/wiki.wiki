@@ -4,11 +4,6 @@ You can use **[[FCPv2]] (the Freenet client protocol)** to build your own.
 
 The ones which are not labeled as official are the ones which we would be interested in new developers working on the most. Please consider helping us with those!
 
-* [[Fundraising]]
-Of course the others deserve developers as well though. Software is never finished, and we can always find something for you to work on at any of the applications.
-
-(atm this is incomplete and possibly inaccurate)
-
 **NOTICE:** For viewing the links with addresses starting with "<http://127.0.0.1:8888>", you might have to install Freenet.
 
 Core
