@@ -11,8 +11,6 @@ Core
 
 - [ads](https://github.com/waldheinz/ads) - partial Haskell rewrite of fred. Lacks critically important security features. Not officially reviewed. [waldheinz](http://github.com/waldheinz)
 
-- [contrib](http://github.com/freenet/contrib-staging) - third-party libraries used by fred. [infinity0](http://github.com/infinity0), [nextgens](http://github.com/nextgens)
-
 - [[FOE]] - **F**reenet **O**SGi **e**xperiment . An [OSGi](https://en.wikipedia.org/wiki/OSGi) version of Freenet. Not officially reviewed. [saces](http://github.com/saces)
 
 - [[fred]] - **f**reenet **re**ference **d**aemon - the Freenet core itself. 
