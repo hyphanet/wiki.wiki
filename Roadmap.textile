@@ -43,7 +43,7 @@ h2(#already_implemented). Already implemented
 <dt>✔ Multi-container freesites</dt>
 <dd>Thanks saces. Finally merged for persistent requests in purge-db4o.</dd>
 <dt>✔ Make wrapper.jar updateable.</dt>
-<dd>This is implemented and apparently working in most cases (very old installs may have problems). Hence we have fixed some nasty bugs by updating the wrapper. It is planned eventually to split up freenet-ext.jar more fully.</dd>
+<dd>This is implemented and apparently working in most cases (very old installs may have problems). Hence we have fixed some nasty bugs by updating the wrapper.</dd>
 <dt>✔ fixed MP3 filter + audio tag.
 ✔ Optimisations to CPU, disk I/O
 ✔ Auto-update improvements</dt>
@@ -71,7 +71,7 @@ h2(#features_we_could_merge). Features we could merge
 
 <dl>
 <dt>RSS, ATOM and SVG filters</dt>
-<dd>Requires a new freenet-ext.jar with the JDOM library, but the code already exists. It may need testing though. The CSS filter by the same author required a lot of work to get polished and tested and working properly.</dd>
+<dd>May require JDOM library and updating old code. It may need testing though. The CSS filter by the same author required a lot of work to get polished and tested and working properly.</dd>
 </dl>
 
 <dl>
