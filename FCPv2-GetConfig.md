@@ -5,6 +5,7 @@ See [[ConfigData|FCPv2-ConfigData]] for the corresponding response.
 ### Example
 
     GetConfig
+    Identifier=get-config-0001
     WithCurrent=true
     WithDefaults=false
     WithSortOrder=true
