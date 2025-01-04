@@ -118,6 +118,10 @@ Almost all of the messages have an '''Identifier''' field, which identifies the 
 * [[FCPv2-RemovePersistentRequest|RemovePersistentRequest (RemoveRequest)]]
 * [[FCPv2-ModifyPersistentRequest|ModifyPersistentRequest]]
 ----
+* [[FCPv2-SendText|SendText]]
+* [[FCPv2-SendURI|SendURI]]
+* [[FCPv2-SendBookmark|SendBookmark]]
+----
 * [[FCPv2-Disconnect|Disconnect]]
 * [[FCPv2-Shutdown|Shutdown]]
 ----
