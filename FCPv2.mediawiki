@@ -115,7 +115,7 @@ Almost all of the messages have an '''Identifier''' field, which identifies the 
 * [[FCPv2-WatchGlobal|WatchGlobal]]
 * [[FCPv2-GetRequestStatus|GetRequestStatus]]
 * [[FCPv2-ListPersistentRequests|ListPersistentRequests]]
-* [[FCPv2-RemoveRequest|RemoveRequest & RemovePersistentRequest]]
+* [[FCPv2-RemovePersistentRequest|RemovePersistentRequest (RemoveRequest)]]
 * [[FCPv2-ModifyPersistentRequest|ModifyPersistentRequest]]
 ----
 * [[FCPv2-Disconnect|Disconnect]]
