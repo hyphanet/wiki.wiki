@@ -1,6 +1,6 @@
 **SubscribeUSK** creates a subscription to a USK, enabling an FCP client to be notified on updates.
 
-When updates for the subscribed USK are found, a [[SubscribedUSKUpdate|FCPv2-SubscribedUSKUpdate]] message is sent with details.
+Once the USK has been subscribed to, a [[SubscribedUSK|FCPv2-SubscribedUSK]] message is sent. When updates for the subscribed USK are found, a [[SubscribedUSKUpdate|FCPv2-SubscribedUSKUpdate]] message is sent with details.
 
 ### Example
 
