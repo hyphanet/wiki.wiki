@@ -11,7 +11,7 @@ If the peer node cannot be found, an [[UnknownNodeIdentifier|FCPv2-UnknownNodeId
     NodeIdentifier=other.node:1234
     Name=The GNU Public License
     URI=KSK@gpl.txt
-    HasAnActiveLink=false
+    HasAnActivelink=false
     DataLength=3
     Data
     GPL
