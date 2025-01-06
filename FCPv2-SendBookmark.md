@@ -24,6 +24,6 @@ If the peer node cannot be found, an [[UnknownNodeIdentifier|FCPv2-UnknownNodeId
 | NodeIdentifer | `<name>`/`<identity>`/`<ip>`:`<port>` | Yes | n/a | The identifier of the peer node to send the bookmark to. |
 | Name | any string | Yes | n/a | The name of the bookmark.
 | URI | a Hyphanet URI | Yes | n/a | The URI of the bookmark. |
-| HasAnActiveLink | [true, false] | No | false | Whether the site linked by `URI` has an active-link image. |
+| HasAnActivelink | [true, false] | No | false | Whether the site linked by `URI` has an active-link image. |
 | DataLength | integer \> 0 | only iff payload is used | none | The length of the message payload. |
 | \<payload\> | any UTF-8-encoded string | only iff `DataLength` is set | | The description of the bookmark. |
