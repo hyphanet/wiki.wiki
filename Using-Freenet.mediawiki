@@ -52,6 +52,12 @@ Freesites are created by either building a simple site directly in Freenet with 
 === Chat With Other Freenet Users ===
 One very popular plugin is [[Sone]].
 
+=== Upload a file ===
+Web console http://127.0.0.1:8888 header menu entry FILESHARING, Upload a file, click "Browse files..." or "Browse..." button to select file. Selected file will be immediately queued for uploading to the Freenet and distributed so anyone who has its key can view it. You can find the key on the Uploads page (FILESHARING, Uploads) to which you will be redirected. File can not be deleted by user, but it will be deleted automatically from a Freenet nodes, if it is not accessed for some time.
+
+=== Download a file ===
+Web console http://127.0.0.1:8888 header menu entry FILESHARING, Downloads, paste key(s) and click "Download" button. You may also use third party download manager like Fuqid or Frost-Next.
+
 = Good practices =
 === Backup, backup, backup! ===
 One of the unfortunate side effects of the anonymous, decentralized nature of Freenet is that there's no way to recover some types of lost data.  Because of this, it is wise to backup things that are irretrievable.  Below is a list of some of the common things to backup:
