@@ -64,4 +64,4 @@ If you want to help with the move, see the [[Migration]] page.
 
 * [Freenet website](https://www.freenetproject.org/)
 * [[Contact us|Contact]]
-* [Freenet on Github](https://www.github.com/freenet/)
+* [Freenet on Github](https://www.github.com/hyphanet/)
