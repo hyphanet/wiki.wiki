@@ -63,6 +63,7 @@ h2. Goal: Improve Freenet on Android
 ** Mobile node: spread via NFC and/or Bluetooth
 ** Improve FreeChat, FOSS messenger that uses Freenet "https://github.com/DennisRein/free-chat-2":https://github.com/DennisRein/free-chat-2
 ** Spread via Messengers (WhatsApp, Signal, Telegram, Threema, DeltaChat, ...)
+** Port "mycelink":https://github.com/hyphanet/mycelink_client
 
 h2. Goal: Make Advanced Features Easy to Use
 
