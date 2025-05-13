@@ -103,7 +103,8 @@ h2. Goal: Improve Developer Support
 ** See "https://github.com/Bombe/fresta":https://github.com/Bombe/fresta
 ** Add API documentation (essential) with Open API, examples and documentation
 
-* Simplify updating and changing dependencies over Freenet: Currently this is a manual, error-prone process which relies on manually patching wrapper-files and blocks at least one pull-request.
+* Simplify updating and changing dependencies over Freenet: Currently this is a manual, error-prone process which relies on manually patching wrapper-files
+** ✔ <strike>blocks at least one pull-request.</strike>
 
 h2. Goal: Improve Privacy and Security
 
