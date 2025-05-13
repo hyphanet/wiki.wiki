@@ -7,7 +7,7 @@ h2. Goal: Release Freenet 8.0
 * Fix a release-blocker for 8.0 from the "Roadmap":Roadmap
 ** ✔ <strike>Fix fallback plugin-install from https</strike> — we removed that fallback. It could be a threat to privacy and had not been useful since we switched to bundling essential plugins with the installer.
 ** ✔ convert the CI from travis to another system to make it easy to contribute again — *Basic CI uses github actions now.*
-** Recover signing the Windows installer without the expired certificate from FPI.
+** ✔ Recover signing the Windows installer without the expired certificate from FPI. — *Installer is now signed with SignPath, and reproducibility checked.*
 
 h2. Goal: Simplify Installing
 
