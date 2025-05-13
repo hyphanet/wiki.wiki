@@ -16,6 +16,9 @@ h2. Goal: Simplify Installing
 *** ✔ Create Debian package for all changes
 *** Get the package into Debian
 ** Create a Guix package (ArneBab can mentor that)
+** Create Arch package
+*** ✔ "AUR package":https://aur.archlinux.org/packages/freenet
+*** Update to 1501
 ** Add a simple beta-channel for each release by choosing a separate update key with a sitename derived from the next release
 
 h2. Goal: Independently spreading Freenet
