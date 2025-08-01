@@ -2,7 +2,22 @@ A plugin for Freenet that implements a social network (modeled after Facebook) o
 
 Sone requires the [[Web Of Trust]] plugin to discover other users, so make sure it is loaded before running Sone. The current version of Sone (**0.9.8**) requires at least version 1475 of Freenet!
 
-### FCP Interface
+
+## Hyphanet Links
+
+### Sone Homepage
+
+Contains pre-compiled binaries and usage informaiton
+
+http://127.0.0.1:8888/USK@nwa8lHa271k2QvJ8aa0Ov7IHAV-DFOCFgmDt3X6BpCI,DuQSUZiI~agF8c-6tjsFFGuZ8eICrzWCILB60nT8KKo,AQACAAE/sone/77/
+
+## External Links
+
+[Source code](https://github.com/Bombe/Sone)
+
+[Bug tracker](https://bugs.pterodactylus.net/)
+
+## FCP Interface
 
 Since version 0.6.5 Sone features an FCP interface that can be used by arbitrary applications to access Sone. As per usual, FCP requests to a plugin have to be sent using the [[FCPPluginMessage|FCPv2-FCPPluginMessage]] message, using a `PluginName` of `net.pterodactylus.sone.main.SonePlugin`.
 
@@ -202,16 +217,3 @@ The time (in milliseconds since Jan 1, 1970 UTC) the reply was written.
   
 The text of the reply.
 
-## Freenet Links
-
-#### Sone Homepage
-
-Contains pre-compiled binaries
-
-http://127.0.0.1:8888/USK@nwa8lHa271k2QvJ8aa0Ov7IHAV-DFOCFgmDt3X6BpCI,DuQSUZiI~agF8c-6tjsFFGuZ8eICrzWCILB60nT8KKo,AQACAAE/sone/77/
-
-## External Links
-
-[Source code](https://github.com/Bombe/Sone)
-
-[Bug tracker](https://bugs.pterodactylus.net/)
