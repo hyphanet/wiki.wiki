@@ -21,12 +21,6 @@ over the Freenet network.  See the [[Sone]] page for more information.
 [[Freemail]] is a plugin that provides email communication over the 
 Freenet network.  See the [[Freemail]] page for more information.
 
-=== Frost ===
-[[Frost]] is an external application that provides usenet style 
-communication and file sharing using the Freenet network.  While many 
-boards are under heavy DOS and spam attacks, some boards are still 
-reachable and thriving.  See [[Frost]] page for more information.
-
 === Freetalk ===
 [[Freetalk]] is a [[plugin]] that offers a forum style method of 
 communication over Freenet.  See the [[Freetalk]] page for more 
