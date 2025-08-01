@@ -21,11 +21,6 @@ over the Freenet network.  See the [[Sone]] page for more information.
 [[Freemail]] is a plugin that provides email communication over the 
 Freenet network.  See the [[Freemail]] page for more information.
 
-=== Freetalk ===
-[[Freetalk]] is a [[plugin]] that offers a forum style method of 
-communication over Freenet.  See the [[Freetalk]] page for more 
-information.
-
 = Participating on Freenet =
 === Create & publish a Freesite ===
 Freesites are created by either building a simple site directly in Freenet with the [[Sharesite]] plugin, using a HTML authoring tool, and then uploading your Freesite using [[jSite]] or freesitemgr from [https://github.com/freenet/pyFreenet pyFreenet], or by using the plugin [[FlogHelper]] to create a personal flog (Freenet blog).  If you wish to create a Freesite using HTML and then upload it, there are a few useful guidelines and conventions that should be followed.
