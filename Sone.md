@@ -3,14 +3,6 @@ A plugin for Freenet that implements a social network (modeled after Facebook) o
 Sone requires the [[Web Of Trust]] plugin to discover other users, so make sure it is loaded before running Sone. The current version of Sone (**0.9.8**) requires at least version 1475 of Freenet!
 
 
-## External Links
-
-[Setup-Guide](http://freesocial.draketo.de/sone_en.html)
-
-[Source code](https://github.com/Bombe/Sone)
-
-[Bug tracker](https://bugs.pterodactylus.net/)
-
 ## Hyphanet Links
 
 ### Sone Homepage
@@ -18,6 +10,16 @@ Sone requires the [[Web Of Trust]] plugin to discover other users, so make sure 
 Contains pre-compiled binaries and usage informaiton
 
 http://127.0.0.1:8888/USK@nwa8lHa271k2QvJ8aa0Ov7IHAV-DFOCFgmDt3X6BpCI,DuQSUZiI~agF8c-6tjsFFGuZ8eICrzWCILB60nT8KKo,AQACAAE/sone/77/
+
+
+
+## External Links
+
+[Setup-Guide](http://freesocial.draketo.de/sone_en.html)
+
+[Source code](https://github.com/Bombe/Sone)
+
+[Bug tracker](https://bugs.pterodactylus.net/)
 
 ## FCP Interface
 
