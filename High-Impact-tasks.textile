@@ -114,3 +114,5 @@ h2. Goal: Improve Privacy and Security
 * Allow disguising Freenet traffic as HTTP3 udp packets. See transport plugins and steganography for pointers.
 
 Also see the more abstract [[Ideas]] and the suggestions of tasks for [[Google-Summer-of-Code-2021]].
+
+!https://www.draketo.de/software/hyphanet-plan-progress.png(diagram of shortened names of the high impact tasks)!
