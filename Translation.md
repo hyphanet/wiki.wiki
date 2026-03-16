@@ -5,7 +5,7 @@ FProxy
 
 #### Transifex
 
-We have a [Transifex project](https://www.transifex.com/projects/p/freenet/).
+We have a [Transifex project](https://explore.transifex.com/otf/freenet/).
 
 #### Translating over Freenet
 
