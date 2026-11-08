@@ -177,6 +177,13 @@ After a '''ClientGet''' the node will respond with a [[FCPv2/PersistentGet|Persi
 |
 |Whether to fetch the data with the [[real-time flag]] set to realtime (true) or bulk (false). (since 1311)
 |-
+|IgnoreUSKDatehints
+|['''true''',false]
+|no
+|false
+|
+|If true, prevents the node from starting extra requests to look for hints as to the current USK edition as of the current [year], [year]-[month], [year]-[month]-[day], and [year]-WEEK-[week]. Only potentially useful if you know the edition of a USK you are fetching is the latest one.
+|-
 |InitialMetadata.DataLength
 |Length of the trailing field in bytes (long)
 |no
