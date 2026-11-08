@@ -241,6 +241,13 @@ A filename may be specified using the <code>TargetFilename</code> option. This i
 |
 |If >0, Freenet will try to return metadata smaller than the size given rather than a URI. This allows on-Freenet structures to have redundancy all the way up the pyramid, for instance Library's b-tree indexes. Instead of having a single CHK at the top, you have a small block of metadata which is included in the key referring to this key - which is a redundant splitfile, improving reliability. (From 1380)
 |-
+|IgnoreUSKDatehints
+|['''true''',false]
+|no
+|false
+|
+|If true, prevents the node from creating extra inserts upon the completion of a USK insert that provide hints as to the current edition as of the current [year], [year]-[month], [year]-[month]-[day], and [year]-WEEK-[week]. Only potentially useful if upadting a USK many times per day.
+|-
 |EndMessage
 |
 |
